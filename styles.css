@@ -94,14 +94,12 @@
   box-sizing: border-box;
 }
 
-/* Structural marker only: each section's real content sits in one .wrap child
-   (decorative/absolutely-positioned layers sit outside it); this is a label the
-   layout checker looks for, not a layout change. Excluded on .section-shell
-   itself: there .wrap only marks it as its own parent panel's required child,
-   and it still needs its normal box (block/grid) for the section-height system. */
-.wrap:not(.section-shell) {
-  display: contents;
-}
+/* Structural marker: each section's real content sits in one .wrap child
+   (decorative/absolutely-positioned layers sit outside it). It's a plain,
+   full-width block box by default, same as the content it holds used to be
+   positioned directly in its section - display:contents was tried here but
+   made .wrap invisible to the checker's own visibility test, so it's a real
+   box instead. */
 
 html {
   overflow-x: hidden;
@@ -252,6 +250,16 @@ main .hero.section-shell {
 
 .hero {
   display: grid;
+}
+
+.hero > .wrap {
+  display: flex;
+  height: 100%;
+}
+
+.hero-text {
+  width: 100%;
+  display: grid;
   grid-template-columns: 1fr 1fr;
   align-items: center;
   gap: clamp(36px, 5vw, 76px);
@@ -267,8 +275,8 @@ main .hero.section-shell {
 .project-label,
 .project-index,
 .project-footnote,
-.site-footer > span,
-.site-footer > a:last-of-type,
+.footer-legal > span,
+.footer-call a:last-of-type,
 .footer-media > span {
   font: 500 10px/1.5 var(--mono);
   letter-spacing: 0.09em;
@@ -1310,11 +1318,21 @@ h2 {
 
 .site-footer {
   min-height: 87px;
+  color: var(--muted);
+}
+
+.site-footer .wrap {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 18px;
-  color: var(--muted);
+}
+
+.footer-call,
+.footer-legal {
+  display: flex;
+  align-items: center;
+  gap: 18px;
 }
 
 .site-footer .wordmark {
@@ -1322,8 +1340,8 @@ h2 {
   font-size: 23px;
 }
 
-.site-footer > span,
-.site-footer > a:last-of-type,
+.footer-legal > span,
+.footer-call a:last-of-type,
 .footer-media > span {
   font-size: 8px;
 }
@@ -1350,6 +1368,9 @@ h2 {
 
   .hero {
     --h: 2;
+  }
+
+  .hero-text {
     grid-template-columns: 1fr;
     align-content: center;
   }

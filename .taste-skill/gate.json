@@ -1,20 +1,3086 @@
 {
+ "start": "2026-12-01T18:24:22.657Z",
+ "round": 0,
+ "idle": 2,
+ "errors": 0,
+ "status": "fail",
  "history": [
   {
-   "at": "2026-12-01T15:44:32.442Z",
+   "at": "2026-12-01T18:27:45.070Z",
+   "mode": "hook",
+   "host": "claude",
+   "status": "fail",
+   "fails": 81,
+   "round": 0,
+   "reused": false,
+   "stopHookActive": false,
+   "decision": "block",
+   "reason": "81 FAILs remain (not a round: the gate has not been run by hand in this build yet):"
+  },
+  {
+   "at": "2026-12-01T18:28:21.759Z",
+   "mode": "hook",
+   "host": "claude",
+   "status": "fail",
+   "fails": 81,
+   "round": 0,
+   "reused": true,
+   "stopHookActive": true,
+   "decision": "allow",
+   "reason": "nothing changed since the last block; this stop is allowed once without a round (a question to the user)"
+  },
+  {
+   "at": "2026-12-01T18:40:50.584Z",
+   "mode": "hook",
+   "host": "claude",
+   "status": "fail",
+   "fails": 81,
+   "round": 0,
+   "reused": true,
+   "stopHookActive": false,
+   "decision": "block",
+   "reason": "nothing changed, and 81 FAILs remain (not a round: the gate has not been run by hand in this build yet):"
+  },
+  {
+   "at": "2026-12-01T18:41:09.959Z",
+   "mode": "hook",
+   "host": "claude",
+   "status": "fail",
+   "fails": 81,
+   "round": 0,
+   "reused": true,
+   "stopHookActive": true,
+   "decision": "block",
+   "reason": "nothing changed, and 81 FAILs remain (not a round: the gate has not been run by hand in this build yet):"
+  },
+  {
+   "at": "2026-12-01T18:41:14.964Z",
+   "mode": "hook",
+   "host": "claude",
+   "status": "fail",
+   "fails": 81,
+   "round": 0,
+   "reused": true,
+   "stopHookActive": true,
+   "decision": "block",
+   "reason": "81 FAILs remain (not a round: the gate has not been run by hand in this build yet):"
+  },
+  {
+   "at": "2026-12-01T18:41:18.604Z",
+   "mode": "hook",
+   "host": "claude",
+   "status": "fail",
+   "fails": 81,
+   "round": 0,
+   "reused": true,
+   "stopHookActive": true,
+   "decision": "block",
+   "reason": "81 FAILs remain (not a round: the gate has not been run by hand in this build yet):"
+  },
+  {
+   "at": "2026-12-01T18:41:27.859Z",
+   "mode": "hook",
+   "host": "claude",
+   "status": "fail",
+   "fails": 81,
+   "round": 0,
+   "reused": true,
+   "stopHookActive": true,
+   "decision": "block",
+   "reason": "81 FAILs remain (not a round: the gate has not been run by hand in this build yet):"
+  },
+  {
+   "at": "2026-12-01T18:41:39.118Z",
+   "mode": "hook",
+   "host": "claude",
+   "status": "fail",
+   "fails": 81,
+   "round": 0,
+   "reused": true,
+   "stopHookActive": true,
+   "decision": "block",
+   "reason": "81 FAILs remain (not a round: the gate has not been run by hand in this build yet):"
+  },
+  {
+   "at": "2026-12-01T18:41:56.547Z",
    "mode": "hook",
    "host": "claude",
    "decision": "allow",
-   "reason": "no build is active here",
+   "reason": "blocked 7 times for this build before the gate was run by hand (7 in 6 hours here); stop allowed",
+   "stopHookActive": true
+  },
+  {
+   "at": "2026-12-01T18:45:57.789Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "blocked 7 times for this build before the gate was run by hand (7 in 6 hours here); stop allowed",
    "stopHookActive": false
   },
   {
-   "at": "2026-12-01T15:51:30.852Z",
+   "at": "2026-12-01T19:02:28.396Z",
    "mode": "hook",
    "host": "claude",
    "decision": "allow",
-   "reason": "no build is active here",
+   "reason": "blocked 7 times for this build before the gate was run by hand (7 in 6 hours here); stop allowed",
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-01T19:24:09.895Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "blocked 7 times for this build before the gate was run by hand (7 in 6 hours here); stop allowed",
    "stopHookActive": false
   }
- ]
+ ],
+ "max": 3,
+ "marker": {
+  "page": "index.html",
+  "url": null,
+  "root": null,
+  "kind": "software",
+  "category": "software developer portfolio",
+  "primary": "Contact me",
+  "rounds": 3,
+  "start": "2026-12-01T18:24:22.657Z",
+  "by": "gate.mjs --start"
+ },
+ "roundKey": "75d19234817f3aeb:da39a3ee",
+ "roundFree": true,
+ "idleFree": true,
+ "blockKey": "75d19234817f3aeb:da39a3ee",
+ "fp": "75d19234817f3aeb",
+ "page": "index.html",
+ "found": {
+  "fails": [
+   {
+    "check": "flush",
+    "where": "section#home > div.wrap > span.dot-grid.dot-grid--bottom",
+    "msg": "its last line sits 0px above the lower edge of section#home, where the ground changes to section#work",
+    "fix": "give the section its padding at the edge where the ground changes (the closing call keeps a clear gap above the footer)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "flush"
+    ],
+    "wheres": [
+     "section#home > div.wrap > span.dot-grid.dot-grid--bottom"
+    ]
+   },
+   {
+    "check": "off-viewport",
+    "where": "section#work > div.wrap > svg.rails",
+    "msg": "runs 50px off the right side of the screen",
+    "fix": "keep it inside the screen at this width: let it shrink, wrap or stack",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "off-viewport"
+    ],
+    "wheres": [
+     "section#work > div.wrap > svg.rails"
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "div.feature-grid.feature-grid--bento > figure.feature-card.feature-card--featured > div.feature-media > video.feature-screenshot.feature-video",
+    "msg": "starts \"opacity\" (0.2 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "div.feature-grid.feature-grid--bento > figure.feature-card.feature-card--featured > div.feature-media > video.feature-screenshot.feature-video"
+    ]
+   },
+   {
+    "check": "no-visual",
+    "where": "section#skills \"skills\"",
+    "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "no-visual"
+    ],
+    "wheres": [
+     "section#skills \"skills\""
+    ]
+   },
+   {
+    "check": "same-action",
+    "where": "nav#site-nav > a.button.button-outline \"Contact me →\"",
+    "msg": "\"Contact me →\" appears 3 times in different looks: pill, outline #e8ebf0 and square, fill #e8ebf0",
+    "fix": "draw one action the same way everywhere (only the nav copy may be one size smaller)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "same-action"
+    ],
+    "wheres": [
+     "nav#site-nav > a.button.button-outline \"Contact me →\""
+    ]
+   },
+   {
+    "check": "copy-fact",
+    "where": "section#home > div.wrap > div.hero-copy > h1.sweep-title \"Gift is a full-stack developer building \"",
+    "msg": "the first screen holds no number, price, date, place, platform or genre",
+    "fix": "put one hard fact from the brief on the first screen: a number, a price, a date, the place, the platforms it runs on or a game's genre; take it from the brief or remove the claim",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "copy-fact"
+    ],
+    "wheres": [
+     "section#home > div.wrap > div.hero-copy > h1.sweep-title \"Gift is a full-stack developer building \""
+    ]
+   },
+   {
+    "check": "copy-headings",
+    "where": "section#work > div.wrap > div.code-heading > h2 \"projects\"",
+    "msg": "\"projects\" names no product, part, place or section (6 headings like it; at most one brand line per page) (and 5 more like it: \"Intelligent Ube Triage S\", \"Inside the platform.\", \"IsKonek\", \"Inside IsKonek.\", ...)",
+    "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "copy-headings"
+    ],
+    "wheres": [
+     "section#work > div.wrap > div.code-heading > h2 \"projects\""
+    ]
+   },
+   {
+    "check": "off-grid",
+    "where": "header.site-header.nav > a.wordmark > span \".\"",
+    "msg": "left edge at 98.5px, 18.5px off the page margin at 80px (24 elements, like a.wordmark)",
+    "fix": "move it onto the page margin, or the column edge its section uses",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "off-grid"
+    ],
+    "wheres": [
+     "header.site-header.nav > a.wordmark > span \".\""
+    ]
+   },
+   {
+    "check": "off-grid",
+    "where": "footer.site-footer.section-shell > a.wordmark > span \".\"",
+    "msg": "left edge at 94px, 14px off the page margin at 80px (24 elements, like a.wordmark)",
+    "fix": "move it onto the page margin, or the column edge its section uses",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "off-grid"
+    ],
+    "wheres": [
+     "footer.site-footer.section-shell > a.wordmark > span \".\""
+    ]
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#home / section#work",
+    "msg": "120px between these sections, -73% against the median 450px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-gaps"
+    ],
+    "wheres": [
+     "section#home / section#work"
+    ]
+   },
+   {
+    "check": "empty-area",
+    "where": "main > div.page-panel.page-panel--about:nth-of-type(3) \"contacts\"",
+    "msg": "68% of the section is empty: 96px above its first content, 96px of empty rows between its content, 352px under its last (a.button.button-dark), 9% beside content that covers under half the container, in its 900px of rows (WARN over 35%, FAIL over 50%)",
+    "fix": "fill the section: a picture or a second column beside the words, or more of its own content; the section stays one or two screens tall (T-height)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "empty-area"
+    ],
+    "wheres": [
+     "main > div.page-panel.page-panel--about:nth-of-type(3) \"contacts\""
+    ]
+   },
+   {
+    "check": "focus-visible",
+    "where": "article#project-abiio > div.project-details:nth-of-type(2) > div.project-links:nth-of-type(3) > a.button.button-dark:nth-of-type(1) \"View live demo\"",
+    "msg": "Tab stop 8, a \"View live demo\": the focus lands on something you cannot see",
+    "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "focus-visible"
+    ],
+    "wheres": [
+     "article#project-abiio > div.project-details:nth-of-type(2) > div.project-links:nth-of-type(3) > a.button.button-dark:nth-of-type(1) \"View live demo\""
+    ]
+   },
+   {
+    "check": "focus-visible",
+    "where": "div.feature-grid.feature-grid--bento:nth-of-type(2) > figure.feature-card.feature-card--featured:nth-of-type(2) > div.feature-media > button.feature-video-toggle \"Pause video\"",
+    "msg": "Tab stop 10, button \"Pause video\": the focus lands on something you cannot see",
+    "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "focus-visible"
+    ],
+    "wheres": [
+     "div.feature-grid.feature-grid--bento:nth-of-type(2) > figure.feature-card.feature-card--featured:nth-of-type(2) > div.feature-media > button.feature-video-toggle \"Pause video\""
+    ]
+   },
+   {
+    "check": "focus-visible",
+    "where": "article.project-card.project-card--ube > div.project-details:nth-of-type(2) > div.project-links:nth-of-type(3) > a.button.button-dark:nth-of-type(1) \"View live app\"",
+    "msg": "Tab stop 11, a \"View live app\": the focus lands on something you cannot see",
+    "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "focus-visible"
+    ],
+    "wheres": [
+     "article.project-card.project-card--ube > div.project-details:nth-of-type(2) > div.project-links:nth-of-type(3) > a.button.button-dark:nth-of-type(1) \"View live app\""
+    ]
+   },
+   {
+    "check": "focus-visible",
+    "where": "article.project-card.project-card--iskonek > div.project-details:nth-of-type(2) > div.project-links:nth-of-type(3) > a.button.button-dark \"View live app\"",
+    "msg": "Tab stop 13, a \"View live app\": the focus lands on something you cannot see",
+    "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "focus-visible"
+    ],
+    "wheres": [
+     "article.project-card.project-card--iskonek > div.project-details:nth-of-type(2) > div.project-links:nth-of-type(3) > a.button.button-dark \"View live app\""
+    ]
+   },
+   {
+    "check": "hero-enter",
+    "where": "section#home",
+    "msg": "the hero does not enter on load: no data-enter on the hero and no head line setting html.m-enter (motion.md, The hero's entrance)",
+    "fix": "put data-enter on the hero <section> and keep the head line from starter.html that sets html.m-enter",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "hero-enter"
+    ],
+    "wheres": [
+     "section#home"
+    ]
+   },
+   {
+    "check": "moment-none",
+    "where": "(the page)",
+    "msg": "a software page (--type) deals no moment: every kind carries one, two on a long page (moments.md)",
+    "fix": "deal one (moments.mjs pick --page software) and mount it in its own section",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "moment-none"
+    ],
+    "wheres": [
+     "(the page)"
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "footer.site-footer.section-shell \"G. © 2026 Gift Moses Perez BEAM ME UP ↑ \"",
+    "msg": "the section is 87px tall (0.1 screens), 813px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+    "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height"
+    ],
+    "wheres": [
+     "footer.site-footer.section-shell \"G. © 2026 Gift Moses Perez BEAM ME UP ↑ \""
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "main > div.page-panel.page-panel--hero \"PHOTO PLACEHOLDER YOUR PORTRAIT assets/p\"",
+    "msg": "the section starts at 82px, 82px below the screen grid (0 x 900px): sections start on whole screens (SR-2)",
+    "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height"
+    ],
+    "wheres": [
+     "main > div.page-panel.page-panel--hero \"PHOTO PLACEHOLDER YOUR PORTRAIT assets/p\""
+    ]
+   },
+   {
+    "check": "one-section",
+    "where": "footer.site-footer.section-shell \"G. © 2026 Gift Moses Perez BEAM ME UP ↑ \"",
+    "msg": "the screen at scroll 8187px (the top of section 8) shows 87px of section 8 and the content of 2 sections, over 24px each beside section 7: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+    "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "one-section"
+    ],
+    "wheres": [
+     "footer.site-footer.section-shell \"G. © 2026 Gift Moses Perez BEAM ME UP ↑ \""
+    ]
+   },
+   {
+    "check": "one-section",
+    "where": "section#work \"projects 01 / 03 LIVE DEMO / THE STOREFR\"",
+    "msg": "the screen at scroll 82px (the top of section 1) shows 82px of section 2 beside section 1: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+    "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "one-section"
+    ],
+    "wheres": [
+     "section#work \"projects 01 / 03 LIVE DEMO / THE STOREFR\""
+    ]
+   },
+   {
+    "check": "one-section",
+    "where": "main > div.page-panel.page-panel--hero \"PHOTO PLACEHOLDER YOUR PORTRAIT assets/p\"",
+    "msg": "a <div> sits directly in <main>: every part of <main> is a <section> (SR-4)",
+    "fix": "put every block of <main> in a <section>, and give a band its own section instead of a ground inside one",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "one-section"
+    ],
+    "wheres": [
+     "main > div.page-panel.page-panel--hero \"PHOTO PLACEHOLDER YOUR PORTRAIT assets/p\""
+    ]
+   },
+   {
+    "check": "one-section",
+    "where": "main > div.page-panel.page-panel--about:nth-of-type(2) \"about-me Hello, I’m Gift. I enjoy taking\"",
+    "msg": "a <div> sits directly in <main>: every part of <main> is a <section> (SR-4)",
+    "fix": "put every block of <main> in a <section>, and give a band its own section instead of a ground inside one",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "one-section"
+    ],
+    "wheres": [
+     "main > div.page-panel.page-panel--about:nth-of-type(2) \"about-me Hello, I’m Gift. I enjoy taking\""
+    ]
+   },
+   {
+    "check": "one-section",
+    "where": "main > div.page-panel.page-panel--about:nth-of-type(3) \"contacts AVAILABLE FOR OPPORTUNITIES Tha\"",
+    "msg": "a <div> sits directly in <main>: every part of <main> is a <section> (SR-4)",
+    "fix": "put every block of <main> in a <section>, and give a band its own section instead of a ground inside one",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "one-section"
+    ],
+    "wheres": [
+     "main > div.page-panel.page-panel--about:nth-of-type(3) \"contacts AVAILABLE FOR OPPORTUNITIES Tha\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "section#home \"PHOTO PLACEHOLDER YOUR PORTRAIT assets/p\"",
+    "msg": "the hero's .wrap holds 0 children, 0 of them .hero-text: one .hero-text and at most one strip (SR-6)",
+    "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "section#home \"PHOTO PLACEHOLDER YOUR PORTRAIT assets/p\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "section#work \"projects 01 / 03 LIVE DEMO / THE STOREFR\"",
+    "msg": "the section needs exactly one in-flow child .wrap (it has 0 in-flow children, 0 .wrap) (SR-6)",
+    "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "section#work \"projects 01 / 03 LIVE DEMO / THE STOREFR\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "section#project-uberated \"PROJECT 02 / 03 UPLB / NEXTGENAGRIHACKAT\"",
+    "msg": "the section needs exactly one in-flow child .wrap (it has 0 in-flow children, 0 .wrap) (and 3 more like it: \"PROJECT 03 / 03 UPLB ICS\", \"skills Laravel PHP React\", \"G. © 2026 Gift Moses Per\") (SR-6)",
+    "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "section#project-uberated \"PROJECT 02 / 03 UPLB / NEXTGENAGRIHACKAT\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "article#project-abiio > div.project-details > div.project-stack > span:nth-of-type(1) \"Laravel\"",
+    "msg": "3 text blocks start on a left line at x 811, 731px from the container's left: text starts on the container's left, or on one split line (x 623, 732, 841) (also \"Backend\", \"Database\") (SR-6)",
+    "fix": "start the text on the container's left, or on the one split line every split shares",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "article#project-abiio > div.project-details > div.project-stack > span:nth-of-type(1) \"Laravel\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "article#project-abiio > div.project-details > div.project-label \"E-COMMERCE · FULL-STACK\"",
+    "msg": "12 text blocks start on a left line at x 796, 716px from the container's left: text starts on the container's left, or on one split line (x 623, 732, 841) (also \"ABIIO SHOP\", \"An e-commerce platform I built d\", \"01\") (SR-6)",
+    "fix": "start the text on the container's left, or on the one split line every split shares",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "article#project-abiio > div.project-details > div.project-label \"E-COMMERCE · FULL-STACK\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "section#home > div.wrap > div.hero-copy > h1.sweep-title \"Gift is a full-stack developer building \"",
+    "msg": "the h1 starts 676px right of the container's left: every h1 and h2 starts on it, 2px either way (and 5 more like it: x 162, \"projects\", \"skills\") (SR-6)",
+    "fix": "start the text on the container's left, or on the one split line every split shares",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "section#home > div.wrap > div.hero-copy > h1.sweep-title \"Gift is a full-stack developer building \""
+    ]
+   },
+   {
+    "check": "row-lines",
+    "where": "section#work > div.wrap > section.project-features > div.feature-grid.feature-grid--bento \"SCREENSHOT PLACEHOLDER PRODUCT PAGE prod\"",
+    "msg": "a row of 2 items: its items are 470/219px tall, not one height (2px either way) (SR-7)",
+    "fix": "start the row's first item on the container's left line and end its last on the right line, every item one height",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "row-lines"
+    ],
+    "wheres": [
+     "section#work > div.wrap > section.project-features > div.feature-grid.feature-grid--bento \"SCREENSHOT PLACEHOLDER PRODUCT PAGE prod\""
+    ]
+   },
+   {
+    "check": "row-lines",
+    "where": "section#project-iskonek > div.wrap > section.project-features > div.feature-grid.feature-grid--bento \"WALKTHROUGH VIDEO PLACEHOLDER JOB POSTIN\"",
+    "msg": "a row of 2 items: its items are 470/219px tall, not one height (2px either way) (SR-7)",
+    "fix": "start the row's first item on the container's left line and end its last on the right line, every item one height",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "row-lines"
+    ],
+    "wheres": [
+     "section#project-iskonek > div.wrap > section.project-features > div.feature-grid.feature-grid--bento \"WALKTHROUGH VIDEO PLACEHOLDER JOB POSTIN\""
+    ]
+   },
+   {
+    "check": "split-pair",
+    "where": "section#about > div.wrap > div.about-grid \"Hello, I’m Gift. I enjoy taking a produc\"",
+    "msg": "the two columns of the split start 42px apart at the top (centred on each other): a split's columns are top-aligned, 8px either way (SR-8)",
+    "fix": "top-align both columns of the split (align-items: start)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "split-pair"
+    ],
+    "wheres": [
+     "section#about > div.wrap > div.about-grid \"Hello, I’m Gift. I enjoy taking a produc\""
+    ]
+   },
+   {
+    "check": "split-pair",
+    "where": "article#project-abiio \"LIVE DEMO / THE STOREFRONT built this on\"",
+    "msg": "the two columns of the split start 40px apart at the top: a split's columns are top-aligned, 8px either way (SR-8)",
+    "fix": "top-align both columns of the split (align-items: start)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "split-pair"
+    ],
+    "wheres": [
+     "article#project-abiio \"LIVE DEMO / THE STOREFRONT built this on\""
+    ]
+   },
+   {
+    "check": "split-pair",
+    "where": "section#project-uberated > div.wrap > article.project-card.project-card--ube \"UPLB / NEXTGENAGRIHACKATHON MVP hackatho\"",
+    "msg": "the two columns of the split start 40px apart at the top: a split's columns are top-aligned, 8px either way (and 1 more like it: \"UPLB ICS / ALUMNI NETWOR\") (SR-8)",
+    "fix": "top-align both columns of the split (align-items: start)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "split-pair"
+    ],
+    "wheres": [
+     "section#project-uberated > div.wrap > article.project-card.project-card--ube \"UPLB / NEXTGENAGRIHACKATHON MVP hackatho\""
+    ]
+   },
+   {
+    "check": "split-pair",
+    "where": "section#project-iskonek > div.wrap > article.project-card.project-card--iskonek \"UPLB ICS / ALUMNI NETWORK database + pro\"",
+    "msg": "the split's left column starts with a picture or a box, not text: text left, the visual right, on every split (SR-8)",
+    "fix": "put the text in the left column and the visual in the right, on every split",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "split-pair"
+    ],
+    "wheres": [
+     "section#project-iskonek > div.wrap > article.project-card.project-card--iskonek \"UPLB ICS / ALUMNI NETWORK database + pro\""
+    ]
+   },
+   {
+    "check": "overlap-text",
+    "where": "article#project-abiio > div.project-visual > div.project-window",
+    "msg": "lies over the text \"LIVE DEMO / THE STOREFRONT\" (div.project-visual > span.project-index)",
+    "fix": "move the box off the text (or the text off the box)",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "overlap-text"
+    ],
+    "wheres": [
+     "article#project-abiio > div.project-visual > div.project-window"
+    ]
+   },
+   {
+    "check": "button-styles",
+    "where": "(the page)",
+    "msg": "3 button styles on the page: square, outline #252c37 x1 (\"Toggle navigation\"); pill, outline #e8ebf0 x2 (\"Contact me →\"); square, fill #e8ebf0 x4 (\"View live demo ↗\")",
+    "fix": "one primary and one secondary button: one shape, one height per size, one label size",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "button-styles"
+    ],
+    "wheres": [
+     "(the page)"
+    ]
+   },
+   {
+    "check": "same-action",
+    "where": "div.wrap > div.hero-copy > div.hero-actions > a.button.button-outline \"Contact me →\"",
+    "msg": "\"Contact me →\" appears 2 times in different looks: pill, outline #e8ebf0 and square, fill #e8ebf0",
+    "fix": "draw one action the same way everywhere (only the nav copy may be one size smaller)",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "same-action"
+    ],
+    "wheres": [
+     "div.wrap > div.hero-copy > div.hero-actions > a.button.button-outline \"Contact me →\""
+    ]
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#contact / footer.site-footer.section-shell",
+    "msg": "101px between these sections, -73% against the median 374px of gaps at a change of ground",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-gaps"
+    ],
+    "wheres": [
+     "section#contact / footer.site-footer.section-shell"
+    ]
+   },
+   {
+    "check": "fold-action",
+    "where": "div.wrap > div.hero-copy > div.hero-actions > a.button.button-outline",
+    "msg": "the hero's main button \"Contact me →\" starts 329px below the first screen (844px tall): it is not seen on load",
+    "fix": "bring the hero's buttons onto the first screen: a shorter headline or line, the picture under the buttons",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "fold-action"
+    ],
+    "wheres": [
+     "div.wrap > div.hero-copy > div.hero-actions > a.button.button-outline"
+    ]
+   },
+   {
+    "check": "empty-area",
+    "where": "main > div.page-panel.page-panel--hero \"Gift is a full-stack developer building \"",
+    "msg": "58% of the section is empty: 480px above its first content, 464px under its last (a.button.button-outline), in its 1619px of rows (WARN over 35%, FAIL over 50%)",
+    "fix": "fill the section: a picture or a second column beside the words, or more of its own content; the section stays one or two screens tall (T-height)",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "empty-area"
+    ],
+    "wheres": [
+     "main > div.page-panel.page-panel--hero \"Gift is a full-stack developer building \""
+    ]
+   },
+   {
+    "check": "edge-right",
+    "where": "div.page-panel.page-panel--hero div.hero-visual \"PHOTO PLACEHOLDER YOUR PORTRAIT \"",
+    "msg": "ends at x 684; the right line is 1360",
+    "fix": "end it on the .wrap right line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-right"
+    ],
+    "wheres": [
+     "div.page-panel.page-panel--hero div.hero-visual \"PHOTO PLACEHOLDER YOUR PORTRAIT \""
+    ]
+   },
+   {
+    "check": "edge-right",
+    "where": "div.page-panel.page-panel--hero figure.profile-card.profile-card--tilted \"PHOTO PLACEHOLDER YOUR PORTRAIT \"",
+    "msg": "ends at x 684; the right line is 1360",
+    "fix": "end it on the .wrap right line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-right"
+    ],
+    "wheres": [
+     "div.page-panel.page-panel--hero figure.profile-card.profile-card--tilted \"PHOTO PLACEHOLDER YOUR PORTRAIT \""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "div.page-panel.page-panel--hero div.hero-copy \"AVAILABLE FOR OPPORTUNITIES Gift\"",
+    "msg": "starts at x 756; the lines are 80 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "div.page-panel.page-panel--hero div.hero-copy \"AVAILABLE FOR OPPORTUNITIES Gift\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "div.page-panel.page-panel--hero p.eyebrow \"AVAILABLE FOR OPPORTUNITIES\"",
+    "msg": "starts at x 756; the lines are 80 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "div.page-panel.page-panel--hero p.eyebrow \"AVAILABLE FOR OPPORTUNITIES\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "div.page-panel.page-panel--hero h1.sweep-title \"Gift is a full-stack developer b\"",
+    "msg": "starts at x 756; the lines are 80 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "div.page-panel.page-panel--hero h1.sweep-title \"Gift is a full-stack developer b\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "div.page-panel.page-panel--hero p.hero-intro \"Hey, I’m Gift — a full-stack dev\"",
+    "msg": "starts at x 756; the lines are 80 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "div.page-panel.page-panel--hero p.hero-intro \"Hey, I’m Gift — a full-stack dev\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#work h2 \"projects\"",
+    "msg": "starts at x 162; the lines are 80 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#work h2 \"projects\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#work p.section-aside \"01 / 03\"",
+    "msg": "starts at x 745.8; the lines are 80 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#work p.section-aside \"01 / 03\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#work h3.sweep-title \"ABIIO SHOP\"",
+    "msg": "starts at x 796; the lines are 80 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#work h3.sweep-title \"ABIIO SHOP\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#work p.project-description \"An e-commerce platform I built d\"",
+    "msg": "starts at x 796; the lines are 80 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#work p.project-description \"An e-commerce platform I built d\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#work p.hand-note.hand-note--tour \"watch the checkout do its thing\"",
+    "msg": "starts at x 1114.8; the lines are 80 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#work p.hand-note.hand-note--tour \"watch the checkout do its thing\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#work figure.feature-card \"SCREENSHOT PLACEHOLDER PRODUCT P\"",
+    "msg": "starts at x 944; the lines are 80 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#work figure.feature-card \"SCREENSHOT PLACEHOLDER PRODUCT P\""
+    ]
+   },
+   {
+    "check": "edge-right",
+    "where": "#work figure.feature-card.feature-card--featured \"WALKTHROUGH VIDEO PLACEHOLDER CH\"",
+    "msg": "ends at x 912; the right line is 1360",
+    "fix": "end it on the .wrap right line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-right"
+    ],
+    "wheres": [
+     "#work figure.feature-card.feature-card--featured \"WALKTHROUGH VIDEO PLACEHOLDER CH\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#work figure.feature-card \"SCREENSHOT PLACEHOLDER ADMIN DAS\"",
+    "msg": "starts at x 944; the lines are 80 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#work figure.feature-card \"SCREENSHOT PLACEHOLDER ADMIN DAS\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#project-uberated h3.sweep-title \"Intelligent Ube Triage System\"",
+    "msg": "starts at x 796; the lines are 80 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#project-uberated h3.sweep-title \"Intelligent Ube Triage System\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#project-uberated p.project-description \"A computer-vision-powered ube tr\"",
+    "msg": "starts at x 796; the lines are 80 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#project-uberated p.project-description \"A computer-vision-powered ube tr\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#project-uberated p.hand-note.hand-note--tour \"a team effort, start to finish\"",
+    "msg": "starts at x 1137.5; the lines are 80 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#project-uberated p.hand-note.hand-note--tour \"a team effort, start to finish\""
+    ]
+   },
+   {
+    "check": "edge-right",
+    "where": "#project-uberated figure.feature-card \"SCREENSHOT PLACEHOLDER GRADING T\"",
+    "msg": "ends at x 485.3; the right line is 1360",
+    "fix": "end it on the .wrap right line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-right"
+    ],
+    "wheres": [
+     "#project-uberated figure.feature-card \"SCREENSHOT PLACEHOLDER GRADING T\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#project-uberated figure.feature-card \"SCREENSHOT PLACEHOLDER MARKETPLA\"",
+    "msg": "starts at x 954.7; the lines are 80 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#project-uberated figure.feature-card \"SCREENSHOT PLACEHOLDER MARKETPLA\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#project-iskonek h3.sweep-title \"IsKonek\"",
+    "msg": "starts at x 796; the lines are 80 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#project-iskonek h3.sweep-title \"IsKonek\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#project-iskonek p.project-description \"An alumni platform for the UPLB \"",
+    "msg": "starts at x 796; the lines are 80 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#project-iskonek p.project-description \"An alumni platform for the UPLB \""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#project-iskonek p.hand-note.hand-note--tour \"the big one: job posts.\"",
+    "msg": "starts at x 1191.2; the lines are 80 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#project-iskonek p.hand-note.hand-note--tour \"the big one: job posts.\""
+    ]
+   },
+   {
+    "check": "edge-right",
+    "where": "#project-iskonek figure.feature-card.feature-card--featured \"WALKTHROUGH VIDEO PLACEHOLDER JO\"",
+    "msg": "ends at x 912; the right line is 1360",
+    "fix": "end it on the .wrap right line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-right"
+    ],
+    "wheres": [
+     "#project-iskonek figure.feature-card.feature-card--featured \"WALKTHROUGH VIDEO PLACEHOLDER JO\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#project-iskonek figure.feature-card \"SCREENSHOT PLACEHOLDER PROFILE P\"",
+    "msg": "starts at x 944; the lines are 80 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#project-iskonek figure.feature-card \"SCREENSHOT PLACEHOLDER PROFILE P\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#project-iskonek figure.feature-card \"SCREENSHOT PLACEHOLDER COMMUNICA\"",
+    "msg": "starts at x 944; the lines are 80 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#project-iskonek figure.feature-card \"SCREENSHOT PLACEHOLDER COMMUNICA\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#skills h2 \"skills\"",
+    "msg": "starts at x 162; the lines are 80 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#skills h2 \"skills\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "div.page-panel.page-panel--about h2 \"about-me\"",
+    "msg": "starts at x 162; the lines are 80 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "div.page-panel.page-panel--about h2 \"about-me\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "div.page-panel.page-panel--about figure.profile-card.profile-card--wide \"PHOTO PLACEHOLDER YOUR PORTRAIT \"",
+    "msg": "starts at x 748; the lines are 80 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "div.page-panel.page-panel--about figure.profile-card.profile-card--wide \"PHOTO PLACEHOLDER YOUR PORTRAIT \""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "div.page-panel.page-panel--about h2 \"contacts\"",
+    "msg": "starts at x 162; the lines are 80 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "div.page-panel.page-panel--about h2 \"contacts\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "div.page-panel.page-panel--about p \"Message me here\"",
+    "msg": "starts at x 1126.4; the lines are 80 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "div.page-panel.page-panel--about p \"Message me here\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "div.page-panel.page-panel--about ul \"gift-perez gift.perezfs@gmail.co\"",
+    "msg": "starts at x 1126.4; the lines are 80 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "div.page-panel.page-panel--about ul \"gift-perez gift.perezfs@gmail.co\""
+    ]
+   },
+   {
+    "check": "one-sided",
+    "where": "div.page-panel.page-panel--hero div.page-panel.page-panel--hero \"PHOTO PLACEHOLDER YOUR PORTRAIT \"",
+    "msg": "its visuals end at x 684, short of the right line 1360",
+    "fix": "let the row reach both .wrap edges",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "one-sided"
+    ],
+    "wheres": [
+     "div.page-panel.page-panel--hero div.page-panel.page-panel--hero \"PHOTO PLACEHOLDER YOUR PORTRAIT \""
+    ]
+   },
+   {
+    "check": "lines",
+    "where": "page",
+    "msg": "headings and leads start on 2 lines (x 756, 162); the page has 80 and one split line",
+    "fix": "put the block on the .wrap lines or the grid columns",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "lines"
+    ],
+    "wheres": [
+     "page"
+    ]
+   },
+   {
+    "check": "sparse",
+    "where": "#skills section.skills-section.section-shell \"skills Laravel PHP React TypeScr\"",
+    "msg": "its content fills 49% of its screen; merge it or give it its visual (0.55 is the aim)",
+    "fix": "fill the section or make it a screen shorter",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "sparse"
+    ],
+    "wheres": [
+     "#skills section.skills-section.section-shell \"skills Laravel PHP React TypeScr\""
+    ]
+   },
+   {
+    "check": "hero-fold",
+    "where": "#work section.work-section.section-shell \"projects 01 / 03 LIVE DEMO / THE\"",
+    "msg": "starts at y 900, not under the nav",
+    "fix": "the hero fills the first screen alone, its button inside it",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "hero-fold"
+    ],
+    "wheres": [
+     "#work section.work-section.section-shell \"projects 01 / 03 LIVE DEMO / THE\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#work p.hand-note.hand-note--card \"built this one solo.\"",
+    "msg": "starts at x 232.3; the lines are 24 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#work p.hand-note.hand-note--card \"built this one solo.\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#project-uberated p.hand-note.hand-note--card \"hackathon build.\"",
+    "msg": "starts at x 233; the lines are 24 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#project-uberated p.hand-note.hand-note--card \"hackathon build.\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#project-iskonek p.hand-note.hand-note--card \"database + profiles = me.\"",
+    "msg": "starts at x 187.9; the lines are 24 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#project-iskonek p.hand-note.hand-note--card \"database + profiles = me.\""
+    ]
+   },
+   {
+    "check": "screen-height",
+    "where": "#project-uberated section.work-section.section-shell \"PROJECT 02 / 03 UPLB / NEXTGENAG\"",
+    "msg": "2129px, 2.52 screens; a section is exactly one or two (--h), or on a phone at least one that its content fills",
+    "fix": "make the section exactly one or two screens (--h: 1 or 2)",
+    "widths": [
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "screen-height"
+    ],
+    "wheres": [
+     "#project-uberated section.work-section.section-shell \"PROJECT 02 / 03 UPLB / NEXTGENAG\""
+    ]
+   }
+  ],
+  "warns": [
+   {
+    "check": "flush",
+    "where": "footer.site-footer.section-shell > a.wordmark > span \".\"",
+    "msg": "its first line sits 27px under the top edge of footer.site-footer.section-shell, where the ground changes",
+    "fix": "give the section its padding at the edge where the ground changes (the closing call keeps a clear gap above the footer)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-headline",
+    "where": "section#home > div.wrap > div.hero-copy > h1.sweep-title \"Gift is a full-stack developer building \"",
+    "msg": "the h1 has 12 words (2 to 8 read at a glance)",
+    "fix": "put the category noun in the h1 (and who it is for, or where), in 2 to 8 words",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-buttons",
+    "where": "div.wrap > div.about-grid > div.about-copy > a.button.button-outline \"More on GitHub →\"",
+    "msg": "\"More on GitHub →\" does not start with a verb (book, buy, try, start, get, see...)",
+    "fix": "label buttons with a verb and what the visitor gets (\"Book a room\", \"Start free trial\")",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "col-edge",
+    "where": "article#project-abiio > div.project-details \"built this one solo. E-COMMERCE · FULL-S\"",
+    "msg": "the second column starts at 3 places: 720px (section#work, section#project-uberated, section#project-iskonek), 748px (section#about), 1101px (section#contact)",
+    "fix": "start the second column of every split on the same one or two grid columns",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "body-size",
+    "where": "div.wrap > div.about-grid > div.about-copy > p:nth-of-type(2) \"I enjoy taking a product from the first \"",
+    "msg": "7 of 7 paragraphs of running text are set under 16px (14, 15px)",
+    "fix": "set running text at 16px or more",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#contact / footer.site-footer.section-shell",
+    "msg": "uneven space at the edge of a band: 27px outside its edge, 367px inside it (the space on either side of a change of ground reads as one gap only when the two match)",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "photo-set",
+    "where": "div.about-visual > figure.profile-card.profile-card--wide > div.feature-media.profile-photo > img.feature-screenshot \"profile_2.jpg\"",
+    "msg": "8 photographs in more than one look: lightness from 0.32 to 0.96; saturation from 0.03 to 0.78; the odd one out is profile_2.jpg",
+    "fix": "grade the photographs to one look (light, colour, warmth), or replace the odd one out",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "photo-credit",
+    "where": "(the page text)",
+    "msg": "1 library source (placehold): the page credits placehold; confirm each shows the client's own product, place or people",
+    "fix": "confirm the library photograph shows the client's own product, place or people; otherwise replace it",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "nav#site-nav > a:nth-of-type(1) \"Work\"",
+    "msg": "\"Work\" opens a section headed \"projects\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "empty-area",
+    "where": "main > div.page-panel.page-panel--hero \"Gift is a full-stack developer building \"",
+    "msg": "40% of the section is empty: 192px above its first content, 144px under its last (span.profile-shade), in its 818px of rows (WARN over 35%, FAIL over 50%)",
+    "fix": "fill the section: a picture or a second column beside the words, or more of its own content; the section stays one or two screens tall (T-height)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "empty-area",
+    "where": "main > div.page-panel.page-panel--about:nth-of-type(2) \"about-me\"",
+    "msg": "44% of the section is empty: 96px above its first content, 304px under its last (span.profile-shade), in its 900px of rows (WARN over 35%, FAIL over 50%)",
+    "fix": "fill the section: a picture or a second column beside the words, or more of its own content; the section stays one or two screens tall (T-height)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "skip-link",
+    "where": "header.site-header.nav > a.wordmark \"Gift Moses Perez, home\"",
+    "msg": "the first Tab stop is \"Gift Moses Perez, home\", not a skip link: a keyboard user tabs through the whole nav on every visit",
+    "fix": "add the starter's skip link as the header's first child: <a class=\"skip-link\" href=\"#top\">Skip to content</a>",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "share-meta",
+    "where": "head",
+    "msg": "the head lacks og:title, og:description, og:image, twitter:card: a shared link shows no picture or title of its own",
+    "fix": "copy the head block of starter.html: og tags, twitter:card, the icon and theme-color (references/system.md, Head)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-air",
+    "where": "section#project-uberated / section#project-iskonek",
+    "msg": "515px of air between the content of these two sections: 128-480px (64-600px WARN) (every gap out of the band at 1440px, top to bottom: 515px after \"PROJECT 02 / 03 UPLB\", 496px after \"skills Laravel PHP R\") (SR-3)",
+    "fix": "keep 128-480px of air between the content of neighbouring sections (112-420px on a phone): the sections' padding (--padt, --padb)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-air",
+    "where": "section#skills / main > div.page-panel.page-panel--about:nth-of-type(2)",
+    "msg": "496px of air between the content of these two sections: 128-480px (64-600px WARN) (SR-3)",
+    "fix": "keep 128-480px of air between the content of neighbouring sections (112-420px on a phone): the sections' padding (--padt, --padb)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-air",
+    "where": "main > div.page-panel.page-panel--about:nth-of-type(3) \"contacts AVAILABLE FOR OPPORTUNITIES Tha\"",
+    "msg": "the content fills 45.8% of the section's height (413 of 900px): 55% or more (40% WARN) (SR-3)",
+    "fix": "fill the section to 55%: more content, a picture or a background layer, or merge it into the section above as its last block",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-air",
+    "where": "section#skills \"skills Laravel PHP React TypeScript Post\"",
+    "msg": "the content fills 49.3% of the section's height (444 of 900px): 55% or more (40% WARN) (SR-3)",
+    "fix": "fill the section to 55%: more content, a picture or a background layer, or merge it into the section above as its last block",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-air",
+    "where": "main > div.page-panel.page-panel--about:nth-of-type(2) \"about-me Hello, I’m Gift. I enjoy taking\"",
+    "msg": "the content fills 50.2% of the section's height (452 of 900px): 55% or more (40% WARN) (SR-3)",
+    "fix": "fill the section to 55%: more content, a picture or a background layer, or merge it into the section above as its last block",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "tap-size",
+    "where": "header.site-header.nav > a.wordmark \"G.\"",
+    "msg": "a 25x29px tap target: under the 44px a phone needs",
+    "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box",
+    "widths": [
+     390,
+     320
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "tap-size",
+    "where": "article#project-abiio > div.project-details > div.project-links > a.text-link \"Source code ↗\"",
+    "msg": "a 82x15px tap target: under the 44px a phone needs",
+    "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box",
+    "widths": [
+     390,
+     320
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "tap-size",
+    "where": "footer.site-footer.section-shell > a.wordmark \"G .\"",
+    "msg": "a 18x44px tap target: under the 44px a phone needs",
+    "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box",
+    "widths": [
+     390,
+     320
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "fold-cut",
+    "where": "section#home > div.wrap > div.hero-copy > p.eyebrow \"AVAILABLE FOR OPPORTUNITIES\"",
+    "msg": "a line of the hero text is sliced by the bottom of the first screen",
+    "fix": "size the hero so the heading ends above the fold, or starts below it",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "body-size",
+    "where": "section#home > div.wrap > div.hero-copy > p.hero-intro \"Hey, I’m Gift — a full-stack developer w\"",
+    "msg": "4 of 4 paragraphs of running text are set under 16px (14, 15px)",
+    "fix": "set running text at 16px or more",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#home / section#work",
+    "msg": "567px between these sections, +52% against the median 374px of gaps at a change of ground",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "photo-set",
+    "where": "div.hero-visual > figure.profile-card.profile-card--tilted > div.feature-media.profile-photo > img.feature-screenshot \"profile.jpg\"",
+    "msg": "10 photographs in more than one look: lightness from 0.32 to 0.98; saturation from 0.07 to 0.76; the odd one out is profile.jpg",
+    "fix": "grade the photographs to one look (light, colour, warmth), or replace the odd one out",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "photo-weight",
+    "where": "article.project-card.project-card--ube > div.project-visual.ube-project-visual > div.project-window > img \"home.png\"",
+    "msg": "2 photographs are 3x or more wider than drawn on the phone, with no srcset: home.png is 1669px (1763 KB, lazy) for a 304px frame; on a phone it arrives late and its frame shows only its ground until then",
+    "fix": "give each photograph srcset and sizes (a 800px and a 1600px file), or a smaller file: the frame never shows empty",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "visual-caption",
+    "where": "div.wrap > article.project-card.project-card--ube > div.project-visual.ube-project-visual > span.project-index \"UPLB / NEXTGENAGRIHACKATHON MVP\"",
+    "msg": "a muted 8px line of 1 row sits 11px under the picture home.png: it reads as a caption: \"UPLB / NEXTGENAGRIHACKATHON MVP\"; no caption or description under any image, render or visual (house rule)",
+    "fix": "take the line away: no caption or description under, over or on any image, render or visual; a licence credit goes in one footer line",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-numbered",
+    "msg": "7 step numbers",
+    "fix": "number only steps that happen in order (references/copy-tells.md)",
+    "widths": [],
+    "from": "copy",
+    "where": "(the copy)",
+    "exact": false
+   },
+   {
+    "check": "copy-eyebrows",
+    "msg": "7 eyebrow or kicker labels",
+    "fix": "one or two a page; a heading that names the thing needs no label over it (references/copy-tells.md)",
+    "widths": [],
+    "from": "copy",
+    "where": "(the copy)",
+    "exact": false
+   }
+  ],
+  "crashed": [],
+  "seconds": {
+   "consistency": 164,
+   "layout": 16
+  }
+ },
+ "open": [
+  {
+   "check": "flush",
+   "where": "section#home > div.wrap > span.dot-grid.dot-grid--bottom",
+   "msg": "its last line sits 0px above the lower edge of section#home, where the ground changes to section#work",
+   "fix": "give the section its padding at the edge where the ground changes (the closing call keeps a clear gap above the footer)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "flush"
+   ],
+   "wheres": [
+    "section#home > div.wrap > span.dot-grid.dot-grid--bottom"
+   ]
+  },
+  {
+   "check": "off-viewport",
+   "where": "section#work > div.wrap > svg.rails",
+   "msg": "runs 50px off the right side of the screen",
+   "fix": "keep it inside the screen at this width: let it shrink, wrap or stack",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "off-viewport"
+   ],
+   "wheres": [
+    "section#work > div.wrap > svg.rails"
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "div.feature-grid.feature-grid--bento > figure.feature-card.feature-card--featured > div.feature-media > video.feature-screenshot.feature-video",
+   "msg": "starts \"opacity\" (0.2 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "div.feature-grid.feature-grid--bento > figure.feature-card.feature-card--featured > div.feature-media > video.feature-screenshot.feature-video"
+   ]
+  },
+  {
+   "check": "no-visual",
+   "where": "section#skills \"skills\"",
+   "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+   "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "no-visual"
+   ],
+   "wheres": [
+    "section#skills \"skills\""
+   ]
+  },
+  {
+   "check": "same-action",
+   "where": "nav#site-nav > a.button.button-outline \"Contact me →\"",
+   "msg": "\"Contact me →\" appears 3 times in different looks: pill, outline #e8ebf0 and square, fill #e8ebf0",
+   "fix": "draw one action the same way everywhere (only the nav copy may be one size smaller)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "same-action"
+   ],
+   "wheres": [
+    "nav#site-nav > a.button.button-outline \"Contact me →\""
+   ]
+  },
+  {
+   "check": "copy-fact",
+   "where": "section#home > div.wrap > div.hero-copy > h1.sweep-title \"Gift is a full-stack developer building \"",
+   "msg": "the first screen holds no number, price, date, place, platform or genre",
+   "fix": "put one hard fact from the brief on the first screen: a number, a price, a date, the place, the platforms it runs on or a game's genre; take it from the brief or remove the claim",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "copy-fact"
+   ],
+   "wheres": [
+    "section#home > div.wrap > div.hero-copy > h1.sweep-title \"Gift is a full-stack developer building \""
+   ]
+  },
+  {
+   "check": "copy-headings",
+   "where": "section#work > div.wrap > div.code-heading > h2 \"projects\"",
+   "msg": "\"projects\" names no product, part, place or section (6 headings like it; at most one brand line per page) (and 5 more like it: \"Intelligent Ube Triage S\", \"Inside the platform.\", \"IsKonek\", \"Inside IsKonek.\", ...)",
+   "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "copy-headings"
+   ],
+   "wheres": [
+    "section#work > div.wrap > div.code-heading > h2 \"projects\""
+   ]
+  },
+  {
+   "check": "off-grid",
+   "where": "header.site-header.nav > a.wordmark > span \".\"",
+   "msg": "left edge at 98.5px, 18.5px off the page margin at 80px (24 elements, like a.wordmark)",
+   "fix": "move it onto the page margin, or the column edge its section uses",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "off-grid"
+   ],
+   "wheres": [
+    "header.site-header.nav > a.wordmark > span \".\""
+   ]
+  },
+  {
+   "check": "off-grid",
+   "where": "footer.site-footer.section-shell > a.wordmark > span \".\"",
+   "msg": "left edge at 94px, 14px off the page margin at 80px (24 elements, like a.wordmark)",
+   "fix": "move it onto the page margin, or the column edge its section uses",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "off-grid"
+   ],
+   "wheres": [
+    "footer.site-footer.section-shell > a.wordmark > span \".\""
+   ]
+  },
+  {
+   "check": "section-gaps",
+   "where": "section#home / section#work",
+   "msg": "120px between these sections, -73% against the median 450px",
+   "fix": "use one gap between sections (all within 25% of each other)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-gaps"
+   ],
+   "wheres": [
+    "section#home / section#work"
+   ]
+  },
+  {
+   "check": "empty-area",
+   "where": "main > div.page-panel.page-panel--about:nth-of-type(3) \"contacts\"",
+   "msg": "68% of the section is empty: 96px above its first content, 96px of empty rows between its content, 352px under its last (a.button.button-dark), 9% beside content that covers under half the container, in its 900px of rows (WARN over 35%, FAIL over 50%)",
+   "fix": "fill the section: a picture or a second column beside the words, or more of its own content; the section stays one or two screens tall (T-height)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "empty-area"
+   ],
+   "wheres": [
+    "main > div.page-panel.page-panel--about:nth-of-type(3) \"contacts\""
+   ]
+  },
+  {
+   "check": "focus-visible",
+   "where": "article#project-abiio > div.project-details:nth-of-type(2) > div.project-links:nth-of-type(3) > a.button.button-dark:nth-of-type(1) \"View live demo\"",
+   "msg": "Tab stop 8, a \"View live demo\": the focus lands on something you cannot see",
+   "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "focus-visible"
+   ],
+   "wheres": [
+    "article#project-abiio > div.project-details:nth-of-type(2) > div.project-links:nth-of-type(3) > a.button.button-dark:nth-of-type(1) \"View live demo\""
+   ]
+  },
+  {
+   "check": "focus-visible",
+   "where": "div.feature-grid.feature-grid--bento:nth-of-type(2) > figure.feature-card.feature-card--featured:nth-of-type(2) > div.feature-media > button.feature-video-toggle \"Pause video\"",
+   "msg": "Tab stop 10, button \"Pause video\": the focus lands on something you cannot see",
+   "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "focus-visible"
+   ],
+   "wheres": [
+    "div.feature-grid.feature-grid--bento:nth-of-type(2) > figure.feature-card.feature-card--featured:nth-of-type(2) > div.feature-media > button.feature-video-toggle \"Pause video\""
+   ]
+  },
+  {
+   "check": "focus-visible",
+   "where": "article.project-card.project-card--ube > div.project-details:nth-of-type(2) > div.project-links:nth-of-type(3) > a.button.button-dark:nth-of-type(1) \"View live app\"",
+   "msg": "Tab stop 11, a \"View live app\": the focus lands on something you cannot see",
+   "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "focus-visible"
+   ],
+   "wheres": [
+    "article.project-card.project-card--ube > div.project-details:nth-of-type(2) > div.project-links:nth-of-type(3) > a.button.button-dark:nth-of-type(1) \"View live app\""
+   ]
+  },
+  {
+   "check": "focus-visible",
+   "where": "article.project-card.project-card--iskonek > div.project-details:nth-of-type(2) > div.project-links:nth-of-type(3) > a.button.button-dark \"View live app\"",
+   "msg": "Tab stop 13, a \"View live app\": the focus lands on something you cannot see",
+   "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "focus-visible"
+   ],
+   "wheres": [
+    "article.project-card.project-card--iskonek > div.project-details:nth-of-type(2) > div.project-links:nth-of-type(3) > a.button.button-dark \"View live app\""
+   ]
+  },
+  {
+   "check": "hero-enter",
+   "where": "section#home",
+   "msg": "the hero does not enter on load: no data-enter on the hero and no head line setting html.m-enter (motion.md, The hero's entrance)",
+   "fix": "put data-enter on the hero <section> and keep the head line from starter.html that sets html.m-enter",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "hero-enter"
+   ],
+   "wheres": [
+    "section#home"
+   ]
+  },
+  {
+   "check": "moment-none",
+   "where": "(the page)",
+   "msg": "a software page (--type) deals no moment: every kind carries one, two on a long page (moments.md)",
+   "fix": "deal one (moments.mjs pick --page software) and mount it in its own section",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "moment-none"
+   ],
+   "wheres": [
+    "(the page)"
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "footer.site-footer.section-shell \"G. © 2026 Gift Moses Perez BEAM ME UP ↑ \"",
+   "msg": "the section is 87px tall (0.1 screens), 813px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+   "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height"
+   ],
+   "wheres": [
+    "footer.site-footer.section-shell \"G. © 2026 Gift Moses Perez BEAM ME UP ↑ \""
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "main > div.page-panel.page-panel--hero \"PHOTO PLACEHOLDER YOUR PORTRAIT assets/p\"",
+   "msg": "the section starts at 82px, 82px below the screen grid (0 x 900px): sections start on whole screens (SR-2)",
+   "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height"
+   ],
+   "wheres": [
+    "main > div.page-panel.page-panel--hero \"PHOTO PLACEHOLDER YOUR PORTRAIT assets/p\""
+   ]
+  },
+  {
+   "check": "one-section",
+   "where": "footer.site-footer.section-shell \"G. © 2026 Gift Moses Perez BEAM ME UP ↑ \"",
+   "msg": "the screen at scroll 8187px (the top of section 8) shows 87px of section 8 and the content of 2 sections, over 24px each beside section 7: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+   "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "one-section"
+   ],
+   "wheres": [
+    "footer.site-footer.section-shell \"G. © 2026 Gift Moses Perez BEAM ME UP ↑ \""
+   ]
+  },
+  {
+   "check": "one-section",
+   "where": "section#work \"projects 01 / 03 LIVE DEMO / THE STOREFR\"",
+   "msg": "the screen at scroll 82px (the top of section 1) shows 82px of section 2 beside section 1: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+   "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "one-section"
+   ],
+   "wheres": [
+    "section#work \"projects 01 / 03 LIVE DEMO / THE STOREFR\""
+   ]
+  },
+  {
+   "check": "one-section",
+   "where": "main > div.page-panel.page-panel--hero \"PHOTO PLACEHOLDER YOUR PORTRAIT assets/p\"",
+   "msg": "a <div> sits directly in <main>: every part of <main> is a <section> (SR-4)",
+   "fix": "put every block of <main> in a <section>, and give a band its own section instead of a ground inside one",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "one-section"
+   ],
+   "wheres": [
+    "main > div.page-panel.page-panel--hero \"PHOTO PLACEHOLDER YOUR PORTRAIT assets/p\""
+   ]
+  },
+  {
+   "check": "one-section",
+   "where": "main > div.page-panel.page-panel--about:nth-of-type(2) \"about-me Hello, I’m Gift. I enjoy taking\"",
+   "msg": "a <div> sits directly in <main>: every part of <main> is a <section> (SR-4)",
+   "fix": "put every block of <main> in a <section>, and give a band its own section instead of a ground inside one",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "one-section"
+   ],
+   "wheres": [
+    "main > div.page-panel.page-panel--about:nth-of-type(2) \"about-me Hello, I’m Gift. I enjoy taking\""
+   ]
+  },
+  {
+   "check": "one-section",
+   "where": "main > div.page-panel.page-panel--about:nth-of-type(3) \"contacts AVAILABLE FOR OPPORTUNITIES Tha\"",
+   "msg": "a <div> sits directly in <main>: every part of <main> is a <section> (SR-4)",
+   "fix": "put every block of <main> in a <section>, and give a band its own section instead of a ground inside one",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "one-section"
+   ],
+   "wheres": [
+    "main > div.page-panel.page-panel--about:nth-of-type(3) \"contacts AVAILABLE FOR OPPORTUNITIES Tha\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "section#home \"PHOTO PLACEHOLDER YOUR PORTRAIT assets/p\"",
+   "msg": "the hero's .wrap holds 0 children, 0 of them .hero-text: one .hero-text and at most one strip (SR-6)",
+   "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "section#home \"PHOTO PLACEHOLDER YOUR PORTRAIT assets/p\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "section#work \"projects 01 / 03 LIVE DEMO / THE STOREFR\"",
+   "msg": "the section needs exactly one in-flow child .wrap (it has 0 in-flow children, 0 .wrap) (SR-6)",
+   "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "section#work \"projects 01 / 03 LIVE DEMO / THE STOREFR\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "section#project-uberated \"PROJECT 02 / 03 UPLB / NEXTGENAGRIHACKAT\"",
+   "msg": "the section needs exactly one in-flow child .wrap (it has 0 in-flow children, 0 .wrap) (and 3 more like it: \"PROJECT 03 / 03 UPLB ICS\", \"skills Laravel PHP React\", \"G. © 2026 Gift Moses Per\") (SR-6)",
+   "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "section#project-uberated \"PROJECT 02 / 03 UPLB / NEXTGENAGRIHACKAT\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "article#project-abiio > div.project-details > div.project-stack > span:nth-of-type(1) \"Laravel\"",
+   "msg": "3 text blocks start on a left line at x 811, 731px from the container's left: text starts on the container's left, or on one split line (x 623, 732, 841) (also \"Backend\", \"Database\") (SR-6)",
+   "fix": "start the text on the container's left, or on the one split line every split shares",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "article#project-abiio > div.project-details > div.project-stack > span:nth-of-type(1) \"Laravel\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "article#project-abiio > div.project-details > div.project-label \"E-COMMERCE · FULL-STACK\"",
+   "msg": "12 text blocks start on a left line at x 796, 716px from the container's left: text starts on the container's left, or on one split line (x 623, 732, 841) (also \"ABIIO SHOP\", \"An e-commerce platform I built d\", \"01\") (SR-6)",
+   "fix": "start the text on the container's left, or on the one split line every split shares",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "article#project-abiio > div.project-details > div.project-label \"E-COMMERCE · FULL-STACK\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "section#home > div.wrap > div.hero-copy > h1.sweep-title \"Gift is a full-stack developer building \"",
+   "msg": "the h1 starts 676px right of the container's left: every h1 and h2 starts on it, 2px either way (and 5 more like it: x 162, \"projects\", \"skills\") (SR-6)",
+   "fix": "start the text on the container's left, or on the one split line every split shares",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "section#home > div.wrap > div.hero-copy > h1.sweep-title \"Gift is a full-stack developer building \""
+   ]
+  },
+  {
+   "check": "row-lines",
+   "where": "section#work > div.wrap > section.project-features > div.feature-grid.feature-grid--bento \"SCREENSHOT PLACEHOLDER PRODUCT PAGE prod\"",
+   "msg": "a row of 2 items: its items are 470/219px tall, not one height (2px either way) (SR-7)",
+   "fix": "start the row's first item on the container's left line and end its last on the right line, every item one height",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "row-lines"
+   ],
+   "wheres": [
+    "section#work > div.wrap > section.project-features > div.feature-grid.feature-grid--bento \"SCREENSHOT PLACEHOLDER PRODUCT PAGE prod\""
+   ]
+  },
+  {
+   "check": "row-lines",
+   "where": "section#project-iskonek > div.wrap > section.project-features > div.feature-grid.feature-grid--bento \"WALKTHROUGH VIDEO PLACEHOLDER JOB POSTIN\"",
+   "msg": "a row of 2 items: its items are 470/219px tall, not one height (2px either way) (SR-7)",
+   "fix": "start the row's first item on the container's left line and end its last on the right line, every item one height",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "row-lines"
+   ],
+   "wheres": [
+    "section#project-iskonek > div.wrap > section.project-features > div.feature-grid.feature-grid--bento \"WALKTHROUGH VIDEO PLACEHOLDER JOB POSTIN\""
+   ]
+  },
+  {
+   "check": "split-pair",
+   "where": "section#about > div.wrap > div.about-grid \"Hello, I’m Gift. I enjoy taking a produc\"",
+   "msg": "the two columns of the split start 42px apart at the top (centred on each other): a split's columns are top-aligned, 8px either way (SR-8)",
+   "fix": "top-align both columns of the split (align-items: start)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "split-pair"
+   ],
+   "wheres": [
+    "section#about > div.wrap > div.about-grid \"Hello, I’m Gift. I enjoy taking a produc\""
+   ]
+  },
+  {
+   "check": "split-pair",
+   "where": "article#project-abiio \"LIVE DEMO / THE STOREFRONT built this on\"",
+   "msg": "the two columns of the split start 40px apart at the top: a split's columns are top-aligned, 8px either way (SR-8)",
+   "fix": "top-align both columns of the split (align-items: start)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "split-pair"
+   ],
+   "wheres": [
+    "article#project-abiio \"LIVE DEMO / THE STOREFRONT built this on\""
+   ]
+  },
+  {
+   "check": "split-pair",
+   "where": "section#project-uberated > div.wrap > article.project-card.project-card--ube \"UPLB / NEXTGENAGRIHACKATHON MVP hackatho\"",
+   "msg": "the two columns of the split start 40px apart at the top: a split's columns are top-aligned, 8px either way (and 1 more like it: \"UPLB ICS / ALUMNI NETWOR\") (SR-8)",
+   "fix": "top-align both columns of the split (align-items: start)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "split-pair"
+   ],
+   "wheres": [
+    "section#project-uberated > div.wrap > article.project-card.project-card--ube \"UPLB / NEXTGENAGRIHACKATHON MVP hackatho\""
+   ]
+  },
+  {
+   "check": "split-pair",
+   "where": "section#project-iskonek > div.wrap > article.project-card.project-card--iskonek \"UPLB ICS / ALUMNI NETWORK database + pro\"",
+   "msg": "the split's left column starts with a picture or a box, not text: text left, the visual right, on every split (SR-8)",
+   "fix": "put the text in the left column and the visual in the right, on every split",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "split-pair"
+   ],
+   "wheres": [
+    "section#project-iskonek > div.wrap > article.project-card.project-card--iskonek \"UPLB ICS / ALUMNI NETWORK database + pro\""
+   ]
+  },
+  {
+   "check": "overlap-text",
+   "where": "article#project-abiio > div.project-visual > div.project-window",
+   "msg": "lies over the text \"LIVE DEMO / THE STOREFRONT\" (div.project-visual > span.project-index)",
+   "fix": "move the box off the text (or the text off the box)",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "overlap-text"
+   ],
+   "wheres": [
+    "article#project-abiio > div.project-visual > div.project-window"
+   ]
+  },
+  {
+   "check": "button-styles",
+   "where": "(the page)",
+   "msg": "3 button styles on the page: square, outline #252c37 x1 (\"Toggle navigation\"); pill, outline #e8ebf0 x2 (\"Contact me →\"); square, fill #e8ebf0 x4 (\"View live demo ↗\")",
+   "fix": "one primary and one secondary button: one shape, one height per size, one label size",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "button-styles"
+   ],
+   "wheres": [
+    "(the page)"
+   ]
+  },
+  {
+   "check": "same-action",
+   "where": "div.wrap > div.hero-copy > div.hero-actions > a.button.button-outline \"Contact me →\"",
+   "msg": "\"Contact me →\" appears 2 times in different looks: pill, outline #e8ebf0 and square, fill #e8ebf0",
+   "fix": "draw one action the same way everywhere (only the nav copy may be one size smaller)",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "same-action"
+   ],
+   "wheres": [
+    "div.wrap > div.hero-copy > div.hero-actions > a.button.button-outline \"Contact me →\""
+   ]
+  },
+  {
+   "check": "section-gaps",
+   "where": "section#contact / footer.site-footer.section-shell",
+   "msg": "101px between these sections, -73% against the median 374px of gaps at a change of ground",
+   "fix": "use one gap between sections (all within 25% of each other)",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-gaps"
+   ],
+   "wheres": [
+    "section#contact / footer.site-footer.section-shell"
+   ]
+  },
+  {
+   "check": "fold-action",
+   "where": "div.wrap > div.hero-copy > div.hero-actions > a.button.button-outline",
+   "msg": "the hero's main button \"Contact me →\" starts 329px below the first screen (844px tall): it is not seen on load",
+   "fix": "bring the hero's buttons onto the first screen: a shorter headline or line, the picture under the buttons",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "fold-action"
+   ],
+   "wheres": [
+    "div.wrap > div.hero-copy > div.hero-actions > a.button.button-outline"
+   ]
+  },
+  {
+   "check": "empty-area",
+   "where": "main > div.page-panel.page-panel--hero \"Gift is a full-stack developer building \"",
+   "msg": "58% of the section is empty: 480px above its first content, 464px under its last (a.button.button-outline), in its 1619px of rows (WARN over 35%, FAIL over 50%)",
+   "fix": "fill the section: a picture or a second column beside the words, or more of its own content; the section stays one or two screens tall (T-height)",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "empty-area"
+   ],
+   "wheres": [
+    "main > div.page-panel.page-panel--hero \"Gift is a full-stack developer building \""
+   ]
+  },
+  {
+   "check": "edge-right",
+   "where": "div.page-panel.page-panel--hero div.hero-visual \"PHOTO PLACEHOLDER YOUR PORTRAIT \"",
+   "msg": "ends at x 684; the right line is 1360",
+   "fix": "end it on the .wrap right line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-right"
+   ],
+   "wheres": [
+    "div.page-panel.page-panel--hero div.hero-visual \"PHOTO PLACEHOLDER YOUR PORTRAIT \""
+   ]
+  },
+  {
+   "check": "edge-right",
+   "where": "div.page-panel.page-panel--hero figure.profile-card.profile-card--tilted \"PHOTO PLACEHOLDER YOUR PORTRAIT \"",
+   "msg": "ends at x 684; the right line is 1360",
+   "fix": "end it on the .wrap right line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-right"
+   ],
+   "wheres": [
+    "div.page-panel.page-panel--hero figure.profile-card.profile-card--tilted \"PHOTO PLACEHOLDER YOUR PORTRAIT \""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "div.page-panel.page-panel--hero div.hero-copy \"AVAILABLE FOR OPPORTUNITIES Gift\"",
+   "msg": "starts at x 756; the lines are 80 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "div.page-panel.page-panel--hero div.hero-copy \"AVAILABLE FOR OPPORTUNITIES Gift\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "div.page-panel.page-panel--hero p.eyebrow \"AVAILABLE FOR OPPORTUNITIES\"",
+   "msg": "starts at x 756; the lines are 80 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "div.page-panel.page-panel--hero p.eyebrow \"AVAILABLE FOR OPPORTUNITIES\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "div.page-panel.page-panel--hero h1.sweep-title \"Gift is a full-stack developer b\"",
+   "msg": "starts at x 756; the lines are 80 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "div.page-panel.page-panel--hero h1.sweep-title \"Gift is a full-stack developer b\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "div.page-panel.page-panel--hero p.hero-intro \"Hey, I’m Gift — a full-stack dev\"",
+   "msg": "starts at x 756; the lines are 80 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "div.page-panel.page-panel--hero p.hero-intro \"Hey, I’m Gift — a full-stack dev\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#work h2 \"projects\"",
+   "msg": "starts at x 162; the lines are 80 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#work h2 \"projects\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#work p.section-aside \"01 / 03\"",
+   "msg": "starts at x 745.8; the lines are 80 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#work p.section-aside \"01 / 03\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#work h3.sweep-title \"ABIIO SHOP\"",
+   "msg": "starts at x 796; the lines are 80 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#work h3.sweep-title \"ABIIO SHOP\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#work p.project-description \"An e-commerce platform I built d\"",
+   "msg": "starts at x 796; the lines are 80 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#work p.project-description \"An e-commerce platform I built d\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#work p.hand-note.hand-note--tour \"watch the checkout do its thing\"",
+   "msg": "starts at x 1114.8; the lines are 80 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#work p.hand-note.hand-note--tour \"watch the checkout do its thing\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#work figure.feature-card \"SCREENSHOT PLACEHOLDER PRODUCT P\"",
+   "msg": "starts at x 944; the lines are 80 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#work figure.feature-card \"SCREENSHOT PLACEHOLDER PRODUCT P\""
+   ]
+  },
+  {
+   "check": "edge-right",
+   "where": "#work figure.feature-card.feature-card--featured \"WALKTHROUGH VIDEO PLACEHOLDER CH\"",
+   "msg": "ends at x 912; the right line is 1360",
+   "fix": "end it on the .wrap right line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-right"
+   ],
+   "wheres": [
+    "#work figure.feature-card.feature-card--featured \"WALKTHROUGH VIDEO PLACEHOLDER CH\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#work figure.feature-card \"SCREENSHOT PLACEHOLDER ADMIN DAS\"",
+   "msg": "starts at x 944; the lines are 80 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#work figure.feature-card \"SCREENSHOT PLACEHOLDER ADMIN DAS\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#project-uberated h3.sweep-title \"Intelligent Ube Triage System\"",
+   "msg": "starts at x 796; the lines are 80 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#project-uberated h3.sweep-title \"Intelligent Ube Triage System\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#project-uberated p.project-description \"A computer-vision-powered ube tr\"",
+   "msg": "starts at x 796; the lines are 80 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#project-uberated p.project-description \"A computer-vision-powered ube tr\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#project-uberated p.hand-note.hand-note--tour \"a team effort, start to finish\"",
+   "msg": "starts at x 1137.5; the lines are 80 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#project-uberated p.hand-note.hand-note--tour \"a team effort, start to finish\""
+   ]
+  },
+  {
+   "check": "edge-right",
+   "where": "#project-uberated figure.feature-card \"SCREENSHOT PLACEHOLDER GRADING T\"",
+   "msg": "ends at x 485.3; the right line is 1360",
+   "fix": "end it on the .wrap right line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-right"
+   ],
+   "wheres": [
+    "#project-uberated figure.feature-card \"SCREENSHOT PLACEHOLDER GRADING T\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#project-uberated figure.feature-card \"SCREENSHOT PLACEHOLDER MARKETPLA\"",
+   "msg": "starts at x 954.7; the lines are 80 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#project-uberated figure.feature-card \"SCREENSHOT PLACEHOLDER MARKETPLA\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#project-iskonek h3.sweep-title \"IsKonek\"",
+   "msg": "starts at x 796; the lines are 80 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#project-iskonek h3.sweep-title \"IsKonek\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#project-iskonek p.project-description \"An alumni platform for the UPLB \"",
+   "msg": "starts at x 796; the lines are 80 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#project-iskonek p.project-description \"An alumni platform for the UPLB \""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#project-iskonek p.hand-note.hand-note--tour \"the big one: job posts.\"",
+   "msg": "starts at x 1191.2; the lines are 80 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#project-iskonek p.hand-note.hand-note--tour \"the big one: job posts.\""
+   ]
+  },
+  {
+   "check": "edge-right",
+   "where": "#project-iskonek figure.feature-card.feature-card--featured \"WALKTHROUGH VIDEO PLACEHOLDER JO\"",
+   "msg": "ends at x 912; the right line is 1360",
+   "fix": "end it on the .wrap right line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-right"
+   ],
+   "wheres": [
+    "#project-iskonek figure.feature-card.feature-card--featured \"WALKTHROUGH VIDEO PLACEHOLDER JO\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#project-iskonek figure.feature-card \"SCREENSHOT PLACEHOLDER PROFILE P\"",
+   "msg": "starts at x 944; the lines are 80 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#project-iskonek figure.feature-card \"SCREENSHOT PLACEHOLDER PROFILE P\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#project-iskonek figure.feature-card \"SCREENSHOT PLACEHOLDER COMMUNICA\"",
+   "msg": "starts at x 944; the lines are 80 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#project-iskonek figure.feature-card \"SCREENSHOT PLACEHOLDER COMMUNICA\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#skills h2 \"skills\"",
+   "msg": "starts at x 162; the lines are 80 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#skills h2 \"skills\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "div.page-panel.page-panel--about h2 \"about-me\"",
+   "msg": "starts at x 162; the lines are 80 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "div.page-panel.page-panel--about h2 \"about-me\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "div.page-panel.page-panel--about figure.profile-card.profile-card--wide \"PHOTO PLACEHOLDER YOUR PORTRAIT \"",
+   "msg": "starts at x 748; the lines are 80 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "div.page-panel.page-panel--about figure.profile-card.profile-card--wide \"PHOTO PLACEHOLDER YOUR PORTRAIT \""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "div.page-panel.page-panel--about h2 \"contacts\"",
+   "msg": "starts at x 162; the lines are 80 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "div.page-panel.page-panel--about h2 \"contacts\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "div.page-panel.page-panel--about p \"Message me here\"",
+   "msg": "starts at x 1126.4; the lines are 80 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "div.page-panel.page-panel--about p \"Message me here\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "div.page-panel.page-panel--about ul \"gift-perez gift.perezfs@gmail.co\"",
+   "msg": "starts at x 1126.4; the lines are 80 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "div.page-panel.page-panel--about ul \"gift-perez gift.perezfs@gmail.co\""
+   ]
+  },
+  {
+   "check": "one-sided",
+   "where": "div.page-panel.page-panel--hero div.page-panel.page-panel--hero \"PHOTO PLACEHOLDER YOUR PORTRAIT \"",
+   "msg": "its visuals end at x 684, short of the right line 1360",
+   "fix": "let the row reach both .wrap edges",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "one-sided"
+   ],
+   "wheres": [
+    "div.page-panel.page-panel--hero div.page-panel.page-panel--hero \"PHOTO PLACEHOLDER YOUR PORTRAIT \""
+   ]
+  },
+  {
+   "check": "lines",
+   "where": "page",
+   "msg": "headings and leads start on 2 lines (x 756, 162); the page has 80 and one split line",
+   "fix": "put the block on the .wrap lines or the grid columns",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "lines"
+   ],
+   "wheres": [
+    "page"
+   ]
+  },
+  {
+   "check": "sparse",
+   "where": "#skills section.skills-section.section-shell \"skills Laravel PHP React TypeScr\"",
+   "msg": "its content fills 49% of its screen; merge it or give it its visual (0.55 is the aim)",
+   "fix": "fill the section or make it a screen shorter",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "sparse"
+   ],
+   "wheres": [
+    "#skills section.skills-section.section-shell \"skills Laravel PHP React TypeScr\""
+   ]
+  },
+  {
+   "check": "hero-fold",
+   "where": "#work section.work-section.section-shell \"projects 01 / 03 LIVE DEMO / THE\"",
+   "msg": "starts at y 900, not under the nav",
+   "fix": "the hero fills the first screen alone, its button inside it",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "hero-fold"
+   ],
+   "wheres": [
+    "#work section.work-section.section-shell \"projects 01 / 03 LIVE DEMO / THE\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#work p.hand-note.hand-note--card \"built this one solo.\"",
+   "msg": "starts at x 232.3; the lines are 24 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#work p.hand-note.hand-note--card \"built this one solo.\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#project-uberated p.hand-note.hand-note--card \"hackathon build.\"",
+   "msg": "starts at x 233; the lines are 24 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#project-uberated p.hand-note.hand-note--card \"hackathon build.\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#project-iskonek p.hand-note.hand-note--card \"database + profiles = me.\"",
+   "msg": "starts at x 187.9; the lines are 24 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#project-iskonek p.hand-note.hand-note--card \"database + profiles = me.\""
+   ]
+  },
+  {
+   "check": "screen-height",
+   "where": "#project-uberated section.work-section.section-shell \"PROJECT 02 / 03 UPLB / NEXTGENAG\"",
+   "msg": "2129px, 2.52 screens; a section is exactly one or two (--h), or on a phone at least one that its content fills",
+   "fix": "make the section exactly one or two screens (--h: 1 or 2)",
+   "widths": [
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "screen-height"
+   ],
+   "wheres": [
+    "#project-uberated section.work-section.section-shell \"PROJECT 02 / 03 UPLB / NEXTGENAG\""
+   ]
+  }
+ ],
+ "waived": [],
+ "warnCount": 29,
+ "at": "2026-12-01T18:41:39.123Z",
+ "session": "e1bcd9d5-19d9-443c-89e6-263351c23acd"
 }

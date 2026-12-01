@@ -107,9 +107,9 @@
     </header>
 
     <main>
-      <div class="page-panel page-panel--hero">
-        <section class="hero section-shell wrap" id="home">
-          <div class="wrap">
+      <section class="hero section-shell wrap page-panel page-panel--hero" id="home">
+        <div class="wrap">
+        <div class="hero-text">
           <span class="dot-grid dot-grid--top" aria-hidden="true"></span>
           <span class="dot-grid dot-grid--middle" aria-hidden="true"></span>
           <div class="hero-visual">
@@ -154,9 +154,9 @@
             </div>
           </div>
           <span class="dot-grid dot-grid--bottom" aria-hidden="true"></span>
-          </div>
-        </section>
-      </div>
+        </div>
+        </div>
+      </section>
 
       <section class="work-section section-shell" id="work" style="--h: 2">
         <div class="wrap">
@@ -529,9 +529,8 @@
         </div>
       </section>
 
-      <div class="page-panel page-panel--about">
-        <section class="about-section section-shell wrap" id="about">
-          <div class="wrap">
+      <section class="about-section section-shell wrap page-panel page-panel--about" id="about">
+        <div class="wrap">
           <div class="code-heading code-heading--inset">
             <svg class="bow-mark" aria-hidden="true" focusable="false"><use href="#icon-bow" /></svg>
             <h2>about-me</h2>
@@ -587,11 +586,9 @@
           </div>
           </div>
         </section>
-      </div>
 
-      <div class="page-panel page-panel--about">
-        <section class="contact-section section-shell wrap" id="contact">
-          <div class="wrap">
+      <section class="contact-section section-shell wrap page-panel page-panel--about" id="contact">
+        <div class="wrap">
           <div class="code-heading code-heading--short">
             <svg class="bow-mark" aria-hidden="true" focusable="false"><use href="#icon-bow" /></svg>
             <h2>contacts</h2>
@@ -625,21 +622,26 @@
           </div>
           </div>
         </section>
-      </div>
     </main>
 
     <footer class="site-footer section-shell closing">
-      <a class="wordmark" href="#home">G<span>.</span></a>
-      <span>© 2026 Gift Moses Perez</span>
-      <a href="#home">BEAM ME UP ↑</a>
-      <div class="footer-media">
-        <span>MEDIA</span>
-        <a class="icon-link" href="https://github.com/gift-perez" target="_blank" rel="noreferrer" aria-label="GitHub profile">
-          <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-github" /></svg>
-        </a>
-        <a class="icon-link" href="mailto:gift.perezfs@gmail.com" aria-label="Email Gift">
-          <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-email" /></svg>
-        </a>
+      <div class="wrap">
+        <div class="footer-call">
+          <a class="wordmark" href="#home">G<span>.</span></a>
+          <a href="#home">BEAM ME UP ↑</a>
+        </div>
+        <div class="footer-legal">
+          <span>© 2026 Gift Moses Perez</span>
+          <div class="footer-media">
+            <span>MEDIA</span>
+            <a class="icon-link" href="https://github.com/gift-perez" target="_blank" rel="noreferrer" aria-label="GitHub profile">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-github" /></svg>
+            </a>
+            <a class="icon-link" href="mailto:gift.perezfs@gmail.com" aria-label="Email Gift">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-email" /></svg>
+            </a>
+          </div>
+        </div>
       </div>
     </footer>
   </body>
