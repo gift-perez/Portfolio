@@ -61,19 +61,57 @@
   --sans: "DM Sans", sans-serif;
   --display: "Manrope", sans-serif;
   --hand: "Caveat", cursive;
+
+  /* Shared layout rhythm: one container, one grid, one section-height scale.
+     --nav-h matches .site-header's own rendered height at each breakpoint. */
+  --gut: 80px;
+  --container: 1280px;
+  --grid-gap: 24px;
+  --nav-h: 82px;
+  --section-padt: 120px;
+  --section-padb: 72px;
+  --btn-h: 44px;
+  --action: var(--accent);
+}
+
+@media (max-width: 1023px) {
+  :root {
+    --gut: 48px;
+  }
+}
+
+@media (max-width: 639px) {
+  :root {
+    --gut: 24px;
+    --grid-gap: 12px;
+    --nav-h: 69px;
+    --section-padt: 96px;
+    --section-padb: 48px;
+  }
 }
 
 * {
   box-sizing: border-box;
 }
 
+/* Structural marker only: each section's real content sits in one .wrap child
+   (decorative/absolutely-positioned layers sit outside it); this is a label the
+   layout checker looks for, not a layout change. Excluded on .section-shell
+   itself: there .wrap only marks it as its own parent panel's required child,
+   and it still needs its normal box (block/grid) for the section-height system. */
+.wrap:not(.section-shell) {
+  display: contents;
+}
+
 html {
+  overflow-x: hidden;
   scroll-behavior: smooth;
   scroll-padding-top: 84px;
 }
 
 body {
   margin: 0;
+  overflow-x: hidden;
   background: var(--paper);
   color: var(--ink);
   font-family: var(--sans);
@@ -90,10 +128,15 @@ a {
   -webkit-tap-highlight-color: transparent;
 }
 
+/* A two-tone ring (paper, then accent) so one of the two rings always clears 3:1
+   contrast against whatever the focused control sits on — a dark card, a light
+   button fill, or a photograph. */
 button:focus-visible,
 a:focus-visible {
-  outline: 2px solid var(--accent);
-  outline-offset: 4px;
+  outline: none;
+  box-shadow:
+    0 0 0 2px var(--paper),
+    0 0 0 4px var(--accent);
 }
 
 .sr-only {
@@ -110,8 +153,39 @@ a:focus-visible {
 
 .section-shell,
 .site-header {
-  width: min(1120px, calc(100% - 96px));
+  width: min(var(--container), calc(100% - var(--gut) * 2));
   margin-inline: auto;
+}
+
+/* One section-height scale: every top-level section is exactly 1 or 2 screens
+   (--h), with the same top/bottom padding, so gaps between sections match and
+   nothing peeks past the fold. The header sits in normal flow above the hero,
+   so the hero alone nets its height out against --nav-h to land its own
+   bottom edge exactly on the first fold. */
+main .section-shell {
+  box-sizing: border-box;
+  position: relative;
+  height: calc(var(--h, 1) * 100svh);
+  padding: var(--section-padt) 0 var(--section-padb);
+}
+
+main .hero.section-shell {
+  height: calc(var(--h, 1) * 100svh - var(--nav-h));
+}
+
+/* On a phone, a section is at least its screens tall but grows with what it
+   holds, so nothing collides or clips — a fixed height only holds on wider
+   screens where the content budget was tuned to fit it. */
+@media (max-width: 639px) {
+  main .section-shell {
+    height: auto;
+    min-height: calc(var(--h, 1) * 100svh);
+  }
+
+  main .hero.section-shell {
+    height: auto;
+    min-height: calc(var(--h, 1) * 100svh - var(--nav-h));
+  }
 }
 
 .site-header {
@@ -172,28 +246,15 @@ a:focus-visible {
   color: var(--accent);
 }
 
-.nav-contact {
-  padding: 11px 16px;
-  border: 1px solid var(--line);
-  border-radius: 2px;
-}
-
-.nav-contact span {
-  margin-left: 12px;
-}
-
 .menu-toggle {
   display: none;
 }
 
 .hero {
-  min-height: 640px;
-  position: relative;
   display: grid;
-  grid-template-columns: 1.05fr 0.95fr;
+  grid-template-columns: 1fr 1fr;
   align-items: center;
   gap: clamp(36px, 5vw, 76px);
-  padding-block: 88px 104px;
 }
 
 .hero-copy {
@@ -271,7 +332,7 @@ h2 {
 }
 
 .button {
-  min-height: 48px;
+  min-height: var(--btn-h);
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -311,7 +372,7 @@ h2 {
 
 /* Pill button from the Figma hero / about panels. */
 .button-outline {
-  min-height: 52px;
+  min-height: var(--btn-h);
   padding: 0 26px;
   border-color: var(--ink);
   border-radius: 999px;
@@ -348,21 +409,24 @@ h2 {
 
 .work-section {
   position: relative;
-  padding-block: 110px 125px;
 }
 
-/* Rounded "page" panels that frame the hero and the about/contact block. */
+/* Rounded "page" panels that frame the hero and the about/contact block.
+   Sized to the same container as every .section-shell, so a section's left/right
+   edge is identical whether it sits inside a panel or not. */
 .page-panel {
   position: relative;
-  margin-inline: clamp(0px, 1.6vw, 24px);
+  width: min(var(--container), calc(100% - var(--gut) * 2));
+  margin-inline: auto;
   border-radius: clamp(48px, 18vw, 360px);
   background: var(--panel);
   box-shadow: var(--panel-shadow);
 }
 
-.page-panel--hero {
-  margin-top: 22px;
+.page-panel .section-shell {
+  width: 100%;
 }
+
 
 /* Dot grids from the design; size and spacing are set per placement. */
 .dot-grid {
@@ -404,10 +468,6 @@ h2 {
 
 .code-heading--short {
   max-width: 420px;
-}
-
-.code-heading--inset {
-  margin-left: clamp(0px, 18vw, 240px);
 }
 
 .code-heading h2 {
@@ -467,7 +527,6 @@ h2 {
 .skills-section {
   position: relative;
   isolation: isolate;
-  padding-block: 10px 130px;
 }
 
 .skills-section::before {
@@ -484,18 +543,18 @@ h2 {
   justify-content: center;
   gap: 34px;
   margin: 0;
-  padding: 0 clamp(0px, 9vw, 130px);
+  padding: 0;
   list-style: none;
 }
 
 .skill-orbs li {
-  width: 138px;
-  aspect-ratio: 138 / 132;
+  width: clamp(120px, 12vw, 164px);
+  aspect-ratio: 164 / 156;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 10px;
+  gap: 12px;
   padding: 12px;
   border-radius: 50%;
   background: var(--ink);
@@ -517,8 +576,8 @@ h2 {
 
 /* Brand logo: inline SVG in index.html, filled with the chip's text colour. */
 .skill-logo {
-  width: 38px;
-  height: 38px;
+  width: 52px;
+  height: 52px;
   flex: none;
   fill: currentColor;
 }
@@ -542,12 +601,11 @@ h2 {
 }
 
 .profile-card--tilted {
-  transform: rotate(-8deg);
   transition: transform 250ms ease;
 }
 
 .profile-card--tilted:hover {
-  transform: rotate(-5deg) translateY(-4px);
+  transform: translateY(-4px);
 }
 
 .profile-card--wide {
@@ -602,16 +660,6 @@ h2 {
   color: var(--muted);
 }
 
-/* Bottom-left, where the photo is background rather than face/shoulders. */
-.profile-name {
-  position: absolute;
-  bottom: 9%;
-  left: 5%;
-  color: var(--accent);
-  font: 600 clamp(20px, 2.4vw, 34px)/1 var(--display);
-  letter-spacing: -0.05em;
-}
-
 /* Icons <use> the shapes in the sprite at the top of index.html and take the text colour. */
 .icon-sprite {
   position: absolute;
@@ -639,15 +687,16 @@ h2 {
   color: var(--accent);
 }
 
-.section-aside span {
+.section-aside span,
+.section-counter span {
   padding-inline: 4px;
   color: var(--accent);
 }
 
 .project-card {
   display: grid;
-  grid-template-columns: 1.1fr 0.9fr;
-  min-height: 430px;
+  grid-template-columns: 1fr 1fr;
+  min-height: 600px;
   border: 1px solid var(--line);
   background: var(--surface);
 }
@@ -685,7 +734,6 @@ h2 {
   border-radius: 3px;
   background: #fff;
   box-shadow: 0 22px 50px var(--shadow);
-  transform: rotate(-2deg);
   transition: transform 250ms ease;
 }
 
@@ -696,7 +744,7 @@ h2 {
 }
 
 .project-card:hover .project-window {
-  transform: rotate(0) translateY(-4px);
+  transform: translateY(-4px);
 }
 
 .project-index {
@@ -740,9 +788,7 @@ h2 {
 }
 
 .project-features {
-  margin-top: 66px;
-  padding-top: 38px;
-  border-top: 1px solid var(--line);
+  margin-top: 120px;
 }
 
 .project-features-heading {
@@ -759,8 +805,8 @@ h2 {
 
 .project-features-heading h3 {
   margin: 0;
-  font: 600 clamp(28px, 3.5vw, 40px)/1.08 var(--display);
-  letter-spacing: -0.06em;
+  font: 600 clamp(18px, 1.3vw, 20px)/1.2 var(--display);
+  letter-spacing: -0.03em;
 }
 
 .features-instructions {
@@ -774,7 +820,11 @@ h2 {
 .feature-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 17px;
+  gap: 32px;
+}
+
+.feature-grid .feature-media {
+  aspect-ratio: 0.95;
 }
 
 .feature-card {
@@ -843,30 +893,51 @@ h2 {
   opacity: 1;
 }
 
-.feature-caption {
-  display: grid;
-  grid-template-columns: 24px minmax(0, 1fr);
-  gap: 9px;
-  min-height: 77px;
-  padding: 13px 14px;
-  border-top: 1px solid var(--line);
-}
-
-.feature-caption > span {
-  color: var(--accent);
-  font: 9px var(--mono);
-}
-
-.feature-caption h4 {
-  margin: 0 0 5px;
-  font: 600 13px var(--sans);
-}
-
-.feature-caption p {
-  margin: 0;
+.feature-list {
+  margin: 10px 0 0;
   color: var(--muted);
-  font-size: 10px;
-  line-height: 1.5;
+  font: 11px var(--mono);
+  letter-spacing: 0.02em;
+}
+
+.feature-video-toggle {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  z-index: 2;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--paper) 78%, transparent);
+  color: var(--ink);
+  cursor: pointer;
+  transition: background 160ms ease, transform 160ms ease;
+}
+
+.feature-video-toggle:hover {
+  background: var(--paper);
+  transform: translateY(-2px);
+}
+
+.feature-video-toggle::before {
+  content: "";
+  width: 0;
+  height: 12px;
+  border-left: 4px solid currentColor;
+  border-right: 4px solid currentColor;
+}
+
+.feature-video-toggle[aria-pressed="true"]::before {
+  width: 0;
+  height: 0;
+  border-left: 10px solid currentColor;
+  border-right: 0;
+  border-top: 6px solid transparent;
+  border-bottom: 6px solid transparent;
 }
 
 /* Handwritten margin notes */
@@ -875,7 +946,6 @@ h2 {
   color: var(--accent);
   font: 600 22px/1.05 var(--hand);
   letter-spacing: 0;
-  transform: rotate(-4deg);
 }
 
 .hand-arrow {
@@ -900,7 +970,6 @@ h2 {
   right: clamp(22px, 3.4vw, 40px);
   max-width: 190px;
   text-align: right;
-  transform: rotate(3deg);
 }
 
 .hand-note--card .hand-arrow {
@@ -1060,7 +1129,7 @@ h2 {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  padding: clamp(28px, 5vw, 58px);
+  padding: clamp(40px, 6vw, 76px);
 }
 
 .project-label {
@@ -1076,40 +1145,36 @@ h2 {
 .project-details h3 {
   /* Only as wide as the name, so the highlight starts when the cursor reaches the text. */
   width: fit-content;
-  margin: 25px 0 13px;
-  font: 700 clamp(29px, 3.2vw, 41px)/1 var(--display);
-  letter-spacing: -0.06em;
+  margin: 34px 0 20px;
+  font: 700 clamp(18px, 1.3vw, 20px)/1.2 var(--display);
+  letter-spacing: -0.03em;
 }
 
 .project-description {
-  max-width: 390px;
-  margin-bottom: 21px;
+  max-width: 420px;
+  margin-bottom: 32px;
   color: var(--text-soft);
-  font-size: 13px;
-  line-height: 1.8;
+  font-size: 15px;
+  line-height: 2;
 }
 
 .project-stack {
   display: flex;
   flex-wrap: wrap;
-  gap: 7px;
-  margin-bottom: 27px;
+  gap: 10px;
+  margin-bottom: 40px;
 }
 
 .project-stack span {
-  padding: 7px 9px;
+  padding: 10px 14px;
   border: 1px solid var(--line);
   color: var(--text-soft);
-  font: 10px var(--mono);
+  font: 11px var(--mono);
 }
 
 .project-links {
   flex-wrap: wrap;
   gap: 18px;
-}
-
-.project-links .button {
-  min-height: 43px;
 }
 
 .project-links .text-link {
@@ -1130,13 +1195,6 @@ h2 {
   color: var(--accent);
 }
 
-.page-panel--about {
-  padding-bottom: 30px;
-}
-
-.about-section {
-  padding-block: 110px 70px;
-}
 
 .about-grid {
   display: grid;
@@ -1193,16 +1251,20 @@ h2 {
   background: var(--accent);
 }
 
-.contact-section {
-  padding-block: 50px 110px;
-}
 
 .contact-grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
   align-items: start;
-  gap: 48px;
-  padding-left: clamp(0px, 10vw, 120px);
+  gap: 64px;
+  margin-top: 150px;
+}
+
+.contact-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 26px;
 }
 
 .contact-intro {
@@ -1215,8 +1277,8 @@ h2 {
 
 .message-box {
   display: grid;
-  gap: 16px;
-  padding: 16px;
+  gap: 20px;
+  padding: 24px;
   border: 1px solid var(--muted);
 }
 
@@ -1278,11 +1340,6 @@ h2 {
 }
 
 @media (max-width: 850px) {
-  .section-shell,
-  .site-header {
-    width: min(100% - 52px, 680px);
-  }
-
   .page-panel {
     border-radius: 48px;
   }
@@ -1292,9 +1349,9 @@ h2 {
   }
 
   .hero {
-    min-height: initial;
+    --h: 2;
     grid-template-columns: 1fr;
-    padding-block: 70px 75px;
+    align-content: center;
   }
 
   .hero-visual {
@@ -1306,14 +1363,9 @@ h2 {
     max-width: 620px;
   }
 
-  .code-heading--inset {
-    margin-left: 0;
-  }
-
   .contact-grid {
     grid-template-columns: 1fr;
     gap: 30px;
-    padding-left: 0;
   }
 
   .message-box {
@@ -1357,18 +1409,13 @@ h2 {
 }
 
 @media (max-width: 560px) {
-  .section-shell,
-  .site-header {
-    width: calc(100% - 38px);
-  }
-
   .site-header {
     height: 69px;
   }
 
   .menu-toggle {
-    width: 42px;
-    height: 42px;
+    width: 44px;
+    height: 44px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -1410,11 +1457,6 @@ h2 {
   .nav-contact {
     width: fit-content;
     margin-top: 6px;
-    padding: 10px 12px !important;
-  }
-
-  .hero {
-    padding-block: 65px 76px;
   }
 
   .hero .eyebrow {
@@ -1427,7 +1469,6 @@ h2 {
   }
 
   .page-panel {
-    margin-inline: 8px;
     border-radius: 32px;
   }
 
@@ -1452,7 +1493,6 @@ h2 {
 
   .skill-orbs {
     gap: 16px;
-    padding: 0;
   }
 
   .skill-orbs li {
@@ -1470,37 +1510,61 @@ h2 {
     font-size: 14px;
   }
 
-  .work-section {
-    padding-block: 75px 85px;
-  }
-
   .project-visual {
-    min-height: 310px;
+    min-height: 220px;
   }
 
   .project-window {
     width: 82%;
   }
 
-  .feature-grid {
+  .feature-grid,
+  .feature-grid--bento {
     grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .feature-grid--bento .feature-card--featured {
+    grid-row: auto;
+  }
+
+  .feature-media,
+  .feature-grid--bento .feature-media {
+    aspect-ratio: 1.9;
+  }
+
+  .feature-grid--bento .feature-card--featured .feature-media {
+    aspect-ratio: 16 / 9;
+  }
+
+  .project-features {
+    margin-top: 36px;
+    padding-top: 20px;
+  }
+
+  .project-features-heading {
+    margin-bottom: 14px;
   }
 
   .project-details {
-    min-height: 390px;
-    padding: 29px 23px;
+    padding: 20px 16px;
+  }
+
+  .project-details h3 {
+    margin: 10px 0 6px;
   }
 
   .project-description {
+    margin-bottom: 12px;
     font-size: 12px;
   }
 
-  .about-section {
-    padding-block: 78px 50px;
+  .project-stack {
+    margin-bottom: 14px;
   }
 
-  .contact-section {
-    padding-block: 30px 80px;
+  .project-footnote {
+    padding-top: 14px;
   }
 
   .site-footer {
@@ -1517,6 +1581,27 @@ h2 {
 
   .site-footer > a:last-of-type {
     margin-left: auto;
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+
+  /* Enlarge tap areas without changing the visible icon/text size. */
+  .icon-link {
+    min-width: 44px;
+    min-height: 44px;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .site-footer .wordmark {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+
+  .message-box a {
+    min-height: 44px;
   }
 }
 

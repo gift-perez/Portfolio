@@ -26,22 +26,6 @@ document.querySelectorAll("img.feature-screenshot").forEach((image) => {
   if (image.complete) updatePlaceholder();
 });
 
-// "View CV" points at assets/cv.pdf. Until that file exists, show the button as
-// "coming soon" instead of sending recruiters to a 404.
-const cvLink = document.querySelector("[data-cv-link]");
-if (cvLink) {
-  const markCvMissing = () => {
-    cvLink.setAttribute("aria-disabled", "true");
-    cvLink.removeAttribute("href");
-    cvLink.textContent = "CV coming soon";
-  };
-  fetch(cvLink.href, { method: "HEAD" })
-    .then((response) => {
-      if (!response.ok) markCvMissing();
-    })
-    .catch(markCvMissing);
-}
-
 // Feature walkthrough videos: nothing downloads until a clip scrolls into view.
 // Clips autoplay (muted) while visible and pause when scrolled away. For people who
 // prefer reduced motion, clips never autoplay — they get a first frame and play controls.

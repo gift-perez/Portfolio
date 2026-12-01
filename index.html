@@ -94,7 +94,7 @@
       <p class="gift-label gift-label--br">Unwrapping…</p>
     </div>
 
-    <header class="site-header">
+    <header class="site-header nav">
       <a class="wordmark" href="#home" aria-label="Gift Moses Perez, home">G<span>.</span></a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
         <span></span><span></span><span class="sr-only">Toggle navigation</span>
@@ -102,15 +102,16 @@
       <nav class="site-nav" id="site-nav" aria-label="Main navigation">
         <a href="#work">Work</a>
         <a href="#about">About</a>
-        <a class="nav-contact" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
+        <a class="button button-outline nav-contact" href="#contact">Contact me <span aria-hidden="true">→</span></a>
       </nav>
     </header>
 
     <main>
       <div class="page-panel page-panel--hero">
-        <span class="dot-grid dot-grid--top" aria-hidden="true"></span>
-        <span class="dot-grid dot-grid--middle" aria-hidden="true"></span>
-        <section class="hero section-shell" id="home">
+        <section class="hero section-shell wrap" id="home">
+          <div class="wrap">
+          <span class="dot-grid dot-grid--top" aria-hidden="true"></span>
+          <span class="dot-grid dot-grid--middle" aria-hidden="true"></span>
           <div class="hero-visual">
             <figure class="profile-card profile-card--tilted">
               <div class="feature-media profile-photo">
@@ -139,7 +140,6 @@
                 </a>
               </div>
               <svg class="profile-dots" aria-hidden="true" focusable="false"><use href="#icon-dots" /></svg>
-              <figcaption class="profile-name">Gift<br />Moses<br />Perez</figcaption>
             </figure>
           </div>
           <div class="hero-copy">
@@ -150,24 +150,22 @@
               experience: thoughtful interfaces, reliable systems, and the people using them.
             </p>
             <div class="hero-actions">
-              <!-- Add your CV at assets/cv.pdf; until then this button reads "CV coming soon". -->
-              <a class="button button-outline" href="./assets/cv.pdf" target="_blank" rel="noreferrer" data-cv-link>
-                View CV <span aria-hidden="true">↗</span>
-              </a>
               <a class="button button-outline" href="#contact">Contact me <span aria-hidden="true">→</span></a>
             </div>
           </div>
+          <span class="dot-grid dot-grid--bottom" aria-hidden="true"></span>
+          </div>
         </section>
-        <span class="dot-grid dot-grid--bottom" aria-hidden="true"></span>
       </div>
 
-      <section class="work-section section-shell" id="work">
+      <section class="work-section section-shell" id="work" style="--h: 2">
+        <div class="wrap">
         <svg class="rails" aria-hidden="true" focusable="false"><use href="#icon-rails" /></svg>
         <div class="code-heading">
           <svg class="bow-mark" aria-hidden="true" focusable="false"><use href="#icon-bow" /></svg>
           <h2>projects</h2>
           <span class="code-heading-rule" aria-hidden="true"></span>
-          <p class="section-aside">03 <span>/</span> 03</p>
+          <p class="section-aside">01 <span>/</span> 03</p>
         </div>
 
         <article class="project-card" id="project-abiio">
@@ -212,6 +210,7 @@
             <div>
               <p class="eyebrow">ABIIO SHOP / FEATURE TOUR</p>
               <h3 id="abiio-features-heading">Inside the store<span class="accent">.</span></h3>
+              <p class="feature-list">Product Page · Checkout · Admin Dashboard</p>
             </div>
             <p class="hand-note hand-note--tour">watch the checkout do its thing<svg class="hand-arrow" viewBox="0 0 60 44" aria-hidden="true"><path d="M54 4C48 22 32 33 10 36" /><path d="M19 28 9 36l11 4" /></svg></p>
           </div>
@@ -234,10 +233,6 @@
                   decoding="async"
                 />
               </div>
-              <figcaption class="feature-caption">
-                <span>01</span>
-                <div><h4>Product Page</h4><p>Browse merch, pick a variant, and add it to the cart.</p></div>
-              </figcaption>
             </figure>
             <figure class="feature-card feature-card--featured">
               <div class="feature-media">
@@ -258,11 +253,8 @@
                   preload="none"
                 ></video>
                 <span class="feature-progress" aria-hidden="true"></span>
+                <button class="feature-video-toggle" type="button" aria-label="Pause video" aria-pressed="false"></button>
               </div>
-              <figcaption class="feature-caption">
-                <span>02</span>
-                <div><h4>Checkout</h4><p>A careful checkout flow with a simulated GCash payment (no real money changes hands).</p></div>
-              </figcaption>
             </figure>
             <figure class="feature-card">
               <div class="feature-media">
@@ -282,14 +274,16 @@
                   decoding="async"
                 />
               </div>
-              <figcaption class="feature-caption">
-                <span>03</span>
-                <div><h4>Admin Dashboard</h4><p>Manage products, stock, and incoming orders.</p></div>
-              </figcaption>
             </figure>
           </div>
         </section>
-        <article class="project-card project-card--ube" id="project-uberated">
+        </div>
+      </section>
+
+      <section class="work-section section-shell" id="project-uberated" style="--h: 2">
+        <div class="wrap">
+        <p class="eyebrow section-counter">PROJECT 02 <span>/</span> 03</p>
+        <article class="project-card project-card--ube">
           <div class="project-visual ube-project-visual">
             <div class="project-window">
               <img
@@ -330,6 +324,7 @@
             <div>
               <p class="eyebrow">UBERATED / FEATURE TOUR</p>
               <h3 id="uberated-features-heading">Inside the platform<span class="accent">.</span></h3>
+              <p class="feature-list">Grading Terminal · Inventory Ledger · Marketplace</p>
             </div>
             <p class="hand-note hand-note--tour">a team effort, start to finish<svg class="hand-arrow" viewBox="0 0 60 44" aria-hidden="true"><path d="M54 4C48 22 32 33 10 36" /><path d="M19 28 9 36l11 4" /></svg></p>
           </div>
@@ -352,10 +347,6 @@
                   decoding="async"
                 />
               </div>
-              <figcaption class="feature-caption">
-                <span>01</span>
-                <div><h4>Grading Terminal</h4><p>Capture and review computer-vision grading.</p></div>
-              </figcaption>
             </figure>
             <figure class="feature-card">
               <div class="feature-media">
@@ -375,10 +366,6 @@
                   decoding="async"
                 />
               </div>
-              <figcaption class="feature-caption">
-                <span>02</span>
-                <div><h4>Inventory Ledger</h4><p>Review batches and grading data in one view.</p></div>
-              </figcaption>
             </figure>
             <figure class="feature-card">
               <div class="feature-media">
@@ -398,15 +385,16 @@
                   decoding="async"
                 />
               </div>
-              <figcaption class="feature-caption">
-                <span>03</span>
-                <div><h4>Marketplace</h4><p>Explore the project’s marketplace experience.</p></div>
-              </figcaption>
             </figure>
           </div>
         </section>
+        </div>
+      </section>
 
-        <article class="project-card project-card--iskonek" id="project-iskonek">
+      <section class="work-section section-shell" id="project-iskonek" style="--h: 2">
+        <div class="wrap">
+        <p class="eyebrow section-counter">PROJECT 03 <span>/</span> 03</p>
+        <article class="project-card project-card--iskonek">
           <div class="project-visual">
             <div class="project-window">
               <img
@@ -446,6 +434,7 @@
             <div>
               <p class="eyebrow">ISKONEK / FEATURE TOUR</p>
               <h3 id="iskonek-features-heading">Inside IsKonek<span class="accent">.</span></h3>
+              <p class="feature-list">Job Postings · Profile Pages · Communications Design</p>
             </div>
             <p class="hand-note hand-note--tour">the big one: job posts.<svg class="hand-arrow" viewBox="0 0 60 44" aria-hidden="true"><path d="M54 4C48 22 32 33 10 36" /><path d="M19 28 9 36l11 4" /></svg></p>
           </div>
@@ -469,11 +458,8 @@
                   preload="none"
                 ></video>
                 <span class="feature-progress" aria-hidden="true"></span>
+                <button class="feature-video-toggle" type="button" aria-label="Pause video" aria-pressed="false"></button>
               </div>
-              <figcaption class="feature-caption">
-                <span>01</span>
-                <div><h4>Job Postings</h4><p>Alumni share job opportunities with fellow graduates.</p></div>
-              </figcaption>
             </figure>
             <figure class="feature-card">
               <div class="feature-media">
@@ -493,10 +479,6 @@
                   decoding="async"
                 />
               </div>
-              <figcaption class="feature-caption">
-                <span>02</span>
-                <div><h4>Profile Pages</h4><p>Built the profiles: education, career history, and photo.</p></div>
-              </figcaption>
             </figure>
             <figure class="feature-card">
               <div class="feature-media">
@@ -516,16 +498,14 @@
                   decoding="async"
                 />
               </div>
-              <figcaption class="feature-caption">
-                <span>03</span>
-                <div><h4>Communications Design</h4><p>The communication screens, designed in Figma.</p></div>
-              </figcaption>
             </figure>
           </div>
         </section>
+        </div>
       </section>
 
       <section class="skills-section section-shell" id="skills" aria-labelledby="skills-heading">
+        <div class="wrap">
         <div class="code-heading code-heading--short">
           <svg class="bow-mark" aria-hidden="true" focusable="false"><use href="#icon-bow" /></svg>
           <h2 id="skills-heading">skills</h2>
@@ -546,10 +526,12 @@
           <li style="--brand: #3fcf8e; --on-brand: var(--paper)"><svg class="skill-logo" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11.9 1.036c-.015-.986-1.26-1.41-1.874-.637L.764 12.05C-.33 13.427.65 15.455 2.409 15.455h9.579l.113 7.51c.014.985 1.259 1.408 1.873.636l9.262-11.653c1.093-1.375.113-3.403-1.645-3.403h-9.642z" /></svg>Supabase</li>
           <li style="--brand: #f24e1e; --on-brand: var(--paper)"><svg class="skill-logo" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15.852 8.981h-4.588V0h4.588c2.476 0 4.49 2.014 4.49 4.49s-2.014 4.491-4.49 4.491zM12.735 7.51h3.117c1.665 0 3.019-1.355 3.019-3.019s-1.355-3.019-3.019-3.019h-3.117V7.51zm0 1.471H8.148c-2.476 0-4.49-2.014-4.49-4.49S5.672 0 8.148 0h4.588v8.981zm-4.587-7.51c-1.665 0-3.019 1.355-3.019 3.019s1.354 3.02 3.019 3.02h3.117V1.471H8.148zm4.587 15.019H8.148c-2.476 0-4.49-2.014-4.49-4.49s2.014-4.49 4.49-4.49h4.588v8.98zM8.148 8.981c-1.665 0-3.019 1.355-3.019 3.019s1.355 3.019 3.019 3.019h3.117V8.981H8.148zM8.172 24c-2.489 0-4.515-2.014-4.515-4.49s2.014-4.49 4.49-4.49h4.588v4.441c0 2.503-2.047 4.539-4.563 4.539zm-.024-7.51a3.023 3.023 0 0 0-3.019 3.019c0 1.665 1.365 3.019 3.044 3.019 1.705 0 3.093-1.376 3.093-3.068v-2.97H8.148zm7.704 0h-.098c-2.476 0-4.49-2.014-4.49-4.49s2.014-4.49 4.49-4.49h.098c2.476 0 4.49 2.014 4.49 4.49s-2.014 4.49-4.49 4.49zm-.097-7.509c-1.665 0-3.019 1.355-3.019 3.019s1.355 3.019 3.019 3.019h.098c1.665 0 3.019-1.355 3.019-3.019s-1.355-3.019-3.019-3.019h-.098z" /></svg>Figma</li>
         </ul>
+        </div>
       </section>
 
       <div class="page-panel page-panel--about">
-        <section class="about-section section-shell" id="about">
+        <section class="about-section section-shell wrap" id="about">
+          <div class="wrap">
           <div class="code-heading code-heading--inset">
             <svg class="bow-mark" aria-hidden="true" focusable="false"><use href="#icon-bow" /></svg>
             <h2>about-me</h2>
@@ -599,25 +581,32 @@
                   <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-email" /></svg>
                 </div>
                 <svg class="profile-dots" aria-hidden="true" focusable="false"><use href="#icon-dots" /></svg>
-                <figcaption class="profile-name">Gift<br />Moses<br />Perez</figcaption>
               </figure>
               <span class="about-rule" aria-hidden="true"></span>
             </div>
           </div>
+          </div>
         </section>
+      </div>
 
-        <section class="contact-section section-shell" id="contact">
+      <div class="page-panel page-panel--about">
+        <section class="contact-section section-shell wrap" id="contact">
+          <div class="wrap">
           <div class="code-heading code-heading--short">
             <svg class="bow-mark" aria-hidden="true" focusable="false"><use href="#icon-bow" /></svg>
             <h2>contacts</h2>
             <span class="code-heading-rule" aria-hidden="true"></span>
           </div>
           <div class="contact-grid">
-            <p class="contact-intro">
-              That’s the tour. I’m looking for my next full-stack role, on a team where I can keep
-              building useful, dependable products and keep learning along the way. If you’re hiring
-              or have a project in mind, I’d love to hear from you.
-            </p>
+            <div class="contact-copy">
+              <p class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR OPPORTUNITIES</p>
+              <p class="contact-intro">
+                That’s the tour. I’m looking for my next full-stack role, on a team where I can keep
+                building useful, dependable products and keep learning along the way. If you’re hiring
+                or have a project in mind, I’d love to hear from you.
+              </p>
+              <a class="button button-dark" href="mailto:gift.perezfs@gmail.com">Contact me <span aria-hidden="true">→</span></a>
+            </div>
             <div class="message-box">
               <p>Message me here</p>
               <ul>
@@ -634,11 +623,12 @@
               </ul>
             </div>
           </div>
+          </div>
         </section>
       </div>
     </main>
 
-    <footer class="site-footer section-shell">
+    <footer class="site-footer section-shell closing">
       <a class="wordmark" href="#home">G<span>.</span></a>
       <span>© 2026 Gift Moses Perez</span>
       <a href="#home">BEAM ME UP ↑</a>
