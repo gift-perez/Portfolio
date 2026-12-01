@@ -1,0 +1,16 @@
+[     642ms] [LOG] %cHey, you found the source 👋%c
+I'm G — this site is hand-built with plain HTML, CSS & JS.
+Like what you see? Let's build stuff: https://github.com/gift-perez font: 700 16px/1.6 Manrope, sans-serif; color: #f5a524; font: 13px/1.6 'DM Sans', sans-serif; color: inherit; @ http://127.0.0.1:8765/script.js:282
+[     688ms] [ERROR] Failed to load resource: the server responded with a status of 404 (File not found) @ http://127.0.0.1:8765/assets/cv.pdf:1
+[    1259ms] [LOG] %cHey, you found the source 👋%c
+I'm G — this site is hand-built with plain HTML, CSS & JS.
+Like what you see? Let's build stuff: https://github.com/gift-perez font: 700 16px/1.6 Manrope, sans-serif; color: #f5a524; font: 13px/1.6 'DM Sans', sans-serif; color: inherit; @ http://127.0.0.1:8765/script.js:282
+[    1350ms] [ERROR] Failed to load resource: the server responded with a status of 404 (File not found) @ http://127.0.0.1:8765/assets/cv.pdf:1
+[   24922ms] [LOG] %cHey, you found the source 👋%c
+I'm G — this site is hand-built with plain HTML, CSS & JS.
+Like what you see? Let's build stuff: https://github.com/gift-perez font: 700 16px/1.6 Manrope, sans-serif; color: #f5a524; font: 13px/1.6 'DM Sans', sans-serif; color: inherit; @ http://127.0.0.1:8765/script.js:282
+[   24981ms] [ERROR] Failed to load resource: the server responded with a status of 404 (File not found) @ http://127.0.0.1:8765/assets/cv.pdf:1
+[   33915ms] [LOG] %cHey, you found the source 👋%c
+I'm G — this site is hand-built with plain HTML, CSS & JS.
+Like what you see? Let's build stuff: https://github.com/gift-perez font: 700 16px/1.6 Manrope, sans-serif; color: #f5a524; font: 13px/1.6 'DM Sans', sans-serif; color: inherit; @ http://127.0.0.1:8765/script.js:282
+[   33974ms] [ERROR] Failed to load resource: the server responded with a status of 404 (File not found) @ http://127.0.0.1:8765/assets/cv.pdf:1

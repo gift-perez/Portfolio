@@ -1,0 +1,2783 @@
+{
+ "page": "C:\\Users\\Gift\\Documents\\Gift\\Portfolio\\portfolio\\index.html",
+ "url": "http://127.0.0.1:5200/index.html",
+ "at": "2026-12-01T15:41:13.024Z",
+ "out": "C:\\Users\\Gift\\Documents\\Gift\\Portfolio\\portfolio\\.taste-skill\\consistency",
+ "widths": [
+  {
+   "width": 1440,
+   "height": 900,
+   "screens": 8,
+   "held": 0,
+   "errors": [],
+   "findings": [
+    {
+     "check": "caption",
+     "sev": "FAIL",
+     "sel": "figure.feature-card:nth-of-type(3) > figcaption.feature-caption > div > p",
+     "text": "Manage products, stock, and incoming orders.",
+     "msg": "a caption that explains the picture (\"stock\")",
+     "stop": 2,
+     "crop": "1440-20-caption.jpg",
+     "fix": "no line under a picture: never how it was made, what it shows, what is missing or what will follow (credits: one footer line)"
+    },
+    {
+     "check": "fold-cut",
+     "sev": "FAIL",
+     "sel": "section#work > div.code-heading > h2",
+     "text": "projects",
+     "msg": "a 32px line is sliced by the bottom of the first screen (12px of it below the fold)",
+     "stop": 0,
+     "crop": "1440-01-fold-cut.jpg",
+     "fix": "size the hero so the heading ends above the fold, or starts below it"
+    },
+    {
+     "check": "loop-pause",
+     "sev": "FAIL",
+     "sel": "div.feature-grid.feature-grid--bento > figure.feature-card.feature-card--featured > div.feature-media > video.feature-screenshot.feature-video",
+     "text": "",
+     "stop": 15,
+     "msg": "still moving 6 s after it came on screen (71.3% of it changed in 2.6 s), with no pause button",
+     "crop": "1440-46-loop-pause.jpg",
+     "fix": "add a pause button to the visual, or stop the loop on its finished picture within 5 s"
+    },
+    {
+     "check": "no-visual",
+     "sev": "FAIL",
+     "sel": "section#skills",
+     "text": "skills",
+     "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+     "stop": 6,
+     "crop": "1440-30-no-visual.jpg",
+     "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits"
+    },
+    {
+     "check": "button-styles",
+     "sev": "FAIL",
+     "sel": "(the page)",
+     "text": "",
+     "stop": 0,
+     "msg": "3 button styles on the page: square, outline #252c37 x1 (\"Let's talk ↗\"); pill, outline #e8ebf0 x2 (\"Contact me →\"); square, fill #e8ebf0 x3 (\"View live demo ↗\")",
+     "crop": "1440-02-button-styles.jpg",
+     "fix": "one primary and one secondary button: one shape, one height per size, one label size"
+    },
+    {
+     "check": "cta",
+     "sev": "FAIL",
+     "sel": "main > div.page-panel.page-panel--hero > span.dot-grid.dot-grid--top",
+     "text": "",
+     "msg": "the hero has no button (the nav's does not count)",
+     "stop": 0,
+     "crop": "1440-03-cta.jpg",
+     "fix": "add the action: a button in the hero, one on every priced item, one in the closing section"
+    },
+    {
+     "check": "cta",
+     "sev": "FAIL",
+     "sel": "section#contact",
+     "text": "contacts",
+     "msg": "the last section before the footer ends with no button",
+     "stop": 7,
+     "crop": "1440-33-cta.jpg",
+     "fix": "add the action: a button in the hero, one on every priced item, one in the closing section"
+    },
+    {
+     "check": "copy-headings",
+     "sev": "FAIL",
+     "sel": "section#work > div.code-heading > h2",
+     "text": "projects",
+     "msg": "\"projects\" names no product, part, place or section (6 headings like it; at most one brand line per page) (and 5 more like it: \"Intelligent Ube Triage S\", \"Inside the platform.\", \"IsKonek\", \"Inside IsKonek.\", ...)",
+     "stop": 1,
+     "crop": "1440-15-copy-headings.jpg",
+     "fix": "name the thing in every heading: the product, a part, the place or a section noun"
+    },
+    {
+     "check": "heading-scale",
+     "sev": "FAIL",
+     "sel": "article#project-abiio > div.project-details > h3.sweep-title",
+     "text": "ABIIO SHOP",
+     "msg": "an h3 at 41px, as large as the smallest h2 (32px) or larger (and 2 more like it: \"Inside the store.\", \"Intelligent Ube Triage S\")",
+     "stop": 1,
+     "crop": "1440-16-heading-scale.jpg",
+     "fix": "size headings by level: the h1 largest, one size per level, each level below the one above"
+    },
+    {
+     "check": "off-grid",
+     "sev": "FAIL",
+     "sel": "section#home > div.hero-visual > figure.profile-card.profile-card--tilted",
+     "text": "PHOTO PLACEHOLDER YOUR PORTRAIT assets/profile.j",
+     "stop": 0,
+     "msg": "left edge at 137px, 23px off the page margin at 160px (17 elements, like a.wordmark)",
+     "crop": "1440-04-off-grid.jpg",
+     "fix": "move it onto the page margin, or the column edge its section uses"
+    },
+    {
+     "check": "off-grid",
+     "sev": "FAIL",
+     "sel": "header.site-header > a.wordmark > span",
+     "text": ".",
+     "stop": 0,
+     "msg": "left edge at 178.5px, 18.5px off the page margin at 160px (17 elements, like a.wordmark)",
+     "crop": "1440-05-off-grid.jpg",
+     "fix": "move it onto the page margin, or the column edge its section uses"
+    },
+    {
+     "check": "off-grid",
+     "sev": "FAIL",
+     "sel": "section#work > section.project-features:nth-of-type(2) > div.feature-grid > figure.feature-card:nth-of-type(3)",
+     "text": "SCREENSHOT PLACEHOLDER MARKETPLACE marketplace.p",
+     "stop": 3,
+     "msg": "left edge at 918px, 5px off a common edge of its section at 913px (4 elements)",
+     "crop": "1440-25-off-grid.jpg",
+     "fix": "move it onto the page margin, or the column edge its section uses"
+    },
+    {
+     "check": "off-grid",
+     "sev": "FAIL",
+     "sel": "footer.site-footer.section-shell > a.wordmark > span",
+     "text": ".",
+     "stop": 7,
+     "msg": "left edge at 174px, 14px off the page margin at 160px (17 elements, like a.wordmark)",
+     "crop": "1440-34-off-grid.jpg",
+     "fix": "move it onto the page margin, or the column edge its section uses"
+    },
+    {
+     "check": "tilt",
+     "sev": "FAIL",
+     "sel": "section#home > div.hero-visual > figure.profile-card.profile-card--tilted",
+     "text": "PHOTO PLACEHOLDER YOUR PORTRAIT assets/profile.j",
+     "msg": "rotated -8.0° (and 5 more like it: div.project-window, \"watch the checkout do it\", \"a team effort, start to \", div.project-window, ...)",
+     "stop": 0,
+     "crop": "1440-06-tilt.jpg",
+     "fix": "set it straight"
+    },
+    {
+     "check": "tilt",
+     "sev": "FAIL",
+     "sel": "article#project-abiio > div.project-details > p.hand-note.hand-note--card",
+     "text": "built this one solo!",
+     "msg": "rotated 3.0° (and 2 more like it: \"hackathon build!\", \"database + profiles = me\")",
+     "stop": 1,
+     "crop": "1440-17-tilt.jpg",
+     "fix": "set it straight"
+    },
+    {
+     "check": "section-gaps",
+     "sev": "FAIL",
+     "sel": "section#skills / section#about",
+     "text": "",
+     "stop": 6,
+     "msg": "276px between these sections, +83% against the median 151px of gaps at a change of ground",
+     "crop": "1440-31-section-gaps.jpg",
+     "fix": "use one gap between sections (all within 25% of each other)"
+    },
+    {
+     "check": "visual-caption",
+     "sev": "FAIL",
+     "sel": "section#home > div.hero-visual > figure.profile-card.profile-card--tilted > figcaption.profile-name",
+     "text": "Gift Moses Perez",
+     "msg": "a figcaption under the picture profile.jpg: \"Gift Moses Perez\"; no caption or description under any image, render or visual (house rule)",
+     "stop": 0,
+     "crop": "1440-07-visual-caption.jpg",
+     "fix": "take the line away: no caption or description under, over or on any image, render or visual; a licence credit goes in one footer line"
+    },
+    {
+     "check": "visual-caption",
+     "sev": "FAIL",
+     "sel": "section.project-features:nth-of-type(1) > div.feature-grid.feature-grid--bento > figure.feature-card:nth-of-type(1) > figcaption.feature-caption",
+     "text": "01 Product Page Browse merch, pick a variant, an",
+     "msg": "a figcaption under the picture product-page.png: \"01 Product Page Browse merch, pick a var...\"; no caption or description under any image, render or visual (house rule)",
+     "stop": 2,
+     "crop": "1440-21-visual-caption.jpg",
+     "fix": "take the line away: no caption or description under, over or on any image, render or visual; a licence credit goes in one footer line"
+    },
+    {
+     "check": "visual-caption",
+     "sev": "FAIL",
+     "sel": "section.project-features:nth-of-type(1) > div.feature-grid.feature-grid--bento > figure.feature-card.feature-card--featured > figcaption.feature-caption",
+     "text": "02 Checkout A careful checkout flow with a simul",
+     "msg": "a figcaption under the video: \"02 Checkout A careful checkout flow with...\"; no caption or description under any image, render or visual (house rule)",
+     "stop": 2,
+     "crop": "1440-22-visual-caption.jpg",
+     "fix": "take the line away: no caption or description under, over or on any image, render or visual; a licence credit goes in one footer line"
+    },
+    {
+     "check": "visual-caption",
+     "sev": "FAIL",
+     "sel": "section.project-features:nth-of-type(1) > div.feature-grid.feature-grid--bento > figure.feature-card:nth-of-type(3) > figcaption.feature-caption",
+     "text": "03 Admin Dashboard Manage products, stock, and i",
+     "msg": "a figcaption under the picture admin-dashboard.png: \"03 Admin Dashboard Manage products, stoc...\"; no caption or description under any image, render or visual (house rule)",
+     "stop": 2,
+     "crop": "1440-23-visual-caption.jpg",
+     "fix": "take the line away: no caption or description under, over or on any image, render or visual; a licence credit goes in one footer line"
+    },
+    {
+     "check": "visual-caption",
+     "sev": "FAIL",
+     "sel": "section.project-features:nth-of-type(2) > div.feature-grid > figure.feature-card:nth-of-type(1) > figcaption.feature-caption",
+     "text": "01 Grading Terminal Capture and review computer-",
+     "msg": "a figcaption under the picture grading-terminal.png: \"01 Grading Terminal Capture and review c...\"; no caption or description under any image, render or visual (house rule)",
+     "stop": 3,
+     "crop": "1440-26-visual-caption.jpg",
+     "fix": "take the line away: no caption or description under, over or on any image, render or visual; a licence credit goes in one footer line"
+    },
+    {
+     "check": "visual-caption",
+     "sev": "FAIL",
+     "sel": "section.project-features:nth-of-type(2) > div.feature-grid > figure.feature-card:nth-of-type(2) > figcaption.feature-caption",
+     "text": "02 Inventory Ledger Review batches and grading d",
+     "msg": "a figcaption under the picture inventory-ledger.png: \"02 Inventory Ledger Review batches and g...\"; no caption or description under any image, render or visual (house rule)",
+     "stop": 3,
+     "crop": "1440-27-visual-caption.jpg",
+     "fix": "take the line away: no caption or description under, over or on any image, render or visual; a licence credit goes in one footer line"
+    },
+    {
+     "check": "visual-caption",
+     "sev": "FAIL",
+     "sel": "section.project-features:nth-of-type(2) > div.feature-grid > figure.feature-card:nth-of-type(3) > figcaption.feature-caption",
+     "text": "03 Marketplace Explore the project’s marketplace",
+     "msg": "a figcaption under the picture marketplace.png: \"03 Marketplace Explore the project’s mar...\"; no caption or description under any image, render or visual (house rule)",
+     "stop": 3,
+     "crop": "1440-28-visual-caption.jpg",
+     "fix": "take the line away: no caption or description under, over or on any image, render or visual; a licence credit goes in one footer line"
+    },
+    {
+     "check": "visual-caption",
+     "sev": "FAIL",
+     "sel": "section.project-features:nth-of-type(3) > div.feature-grid.feature-grid--bento > figure.feature-card.feature-card--featured > figcaption.feature-caption",
+     "text": "01 Job Postings Alumni share job opportunities w",
+     "msg": "a figcaption under the video: \"01 Job Postings Alumni share job opportu...\"; no caption or description under any image, render or visual (house rule) (and 4 more like it: \"02 Profile Pages Bui...\", \"03 Communications De...\", \"Gift Moses Perez\", \"LIVE DEMO / THE STOR...\")",
+     "stop": 5,
+     "crop": "1440-29-visual-caption.jpg",
+     "fix": "take the line away: no caption or description under, over or on any image, render or visual; a licence credit goes in one footer line"
+    },
+    {
+     "check": "focus-visible",
+     "sev": "FAIL",
+     "sel": "article#project-abiio > div.project-details:nth-of-type(2) > div.project-links:nth-of-type(3) > a.button.button-dark:nth-of-type(1)",
+     "text": "View live demo",
+     "stop": 11,
+     "msg": "Tab stop 8, a \"View live demo\": the focus lands on something you cannot see",
+     "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus"
+    },
+    {
+     "check": "focus-visible",
+     "sev": "FAIL",
+     "sel": "article#project-uberated > div.project-details:nth-of-type(2) > div.project-links:nth-of-type(3) > a.button.button-dark:nth-of-type(1)",
+     "text": "View live app",
+     "stop": 12,
+     "msg": "Tab stop 10, a \"View live app\": the focus lands on something you cannot see",
+     "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus"
+    },
+    {
+     "check": "focus-visible",
+     "sev": "FAIL",
+     "sel": "article#project-iskonek > div.project-details:nth-of-type(2) > div.project-links:nth-of-type(3) > a.button.button-dark",
+     "text": "View live app",
+     "stop": 13,
+     "msg": "Tab stop 12, a \"View live app\": the focus lands on something you cannot see",
+     "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus"
+    },
+    {
+     "check": "focus-visible",
+     "sev": "FAIL",
+     "sel": "section#about > div.about-grid:nth-of-type(2) > div.about-copy:nth-of-type(1) > a.button.button-outline",
+     "text": "More on GitHub",
+     "stop": 14,
+     "msg": "Tab stop 13, a \"More on GitHub\": the focus lands on something you cannot see",
+     "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus"
+    },
+    {
+     "check": "assets",
+     "sev": "WARN",
+     "sel": "(the page)",
+     "text": "",
+     "stop": null,
+     "msg": "the data file assets/cv.pdf did not load (404)",
+     "fix": "fix the path, or remove the reference"
+    },
+    {
+     "check": "flush",
+     "sev": "WARN",
+     "sel": "footer.site-footer.section-shell > a.wordmark > span",
+     "text": ".",
+     "msg": "its first line sits 27px under the top edge of footer.site-footer.section-shell, where the ground changes",
+     "stop": 7,
+     "crop": "1440-35-flush.jpg",
+     "fix": "give the section its padding at the edge where the ground changes (the closing call keeps a clear gap above the footer)"
+    },
+    {
+     "check": "caption",
+     "sev": "WARN",
+     "sel": "figure.feature-card:nth-of-type(1) > figcaption.feature-caption > div > p",
+     "text": "Browse merch, pick a variant, and add it to the ",
+     "msg": "8 lines of words sit right under a picture, like \"Browse merch, pick a variant, and add it\": the section's text says it, or the picture speaks for itself",
+     "stop": 2,
+     "crop": "1440-24-caption.jpg",
+     "fix": "no line under a picture: never how it was made, what it shows, what is missing or what will follow (credits: one footer line)"
+    },
+    {
+     "check": "copy-headline",
+     "sev": "WARN",
+     "sel": "section#home > div.hero-copy > h1.sweep-title",
+     "text": "Gift is a full-stack developer building useful t",
+     "msg": "the h1 has 12 words (2 to 8 read at a glance)",
+     "stop": 0,
+     "crop": "1440-08-copy-headline.jpg",
+     "fix": "put the category noun in the h1 (and who it is for, or where), in 2 to 8 words"
+    },
+    {
+     "check": "copy-buttons",
+     "sev": "WARN",
+     "sel": "nav#site-nav > a.nav-contact",
+     "text": "Let's talk ↗",
+     "msg": "\"Let's talk ↗\" does not start with a verb (book, buy, try, start, get, see...) (and 1 more like it: \"More on GitHub →\")",
+     "stop": 0,
+     "crop": "1440-09-copy-buttons.jpg",
+     "fix": "label buttons with a verb and what the visitor gets (\"Book a room\", \"Start free trial\")"
+    },
+    {
+     "check": "copy-actions",
+     "sev": "WARN",
+     "sel": "nav#site-nav > a.nav-contact",
+     "text": "Let's talk ↗",
+     "msg": "2 labels for one target /index.html#contact: \"Let's talk ↗\", \"Contact me →\"",
+     "stop": 0,
+     "crop": "1440-10-copy-actions.jpg",
+     "fix": "few actions, one wording: at most 2 in the hero, the main action word for word in nav, hero and close"
+    },
+    {
+     "check": "copy-actions",
+     "sev": "WARN",
+     "sel": "(the page)",
+     "text": "",
+     "msg": "the main action \"Contact me\" does not read word for word the same in the nav or hero and the closing section",
+     "stop": null,
+     "fix": "few actions, one wording: at most 2 in the hero, the main action word for word in nav, hero and close"
+    },
+    {
+     "check": "heading-scale",
+     "sev": "WARN",
+     "sel": "section#home > div.hero-visual > figure.profile-card.profile-card--tilted > figcaption.profile-name",
+     "text": "Gift Moses Perez",
+     "msg": "2 lines of plain text set larger than the section headings (34px against h2 32px)",
+     "stop": 0,
+     "crop": "1440-11-heading-scale.jpg",
+     "fix": "size headings by level: the h1 largest, one size per level, each level below the one above"
+    },
+    {
+     "check": "col-edge",
+     "sev": "WARN",
+     "sel": "section#about > div.about-grid > div.about-visual",
+     "text": "PHOTO PLACEHOLDER YOUR PORTRAIT assets/profile_2",
+     "msg": "the second column starts at 3 places: 748px (section#about), 776px (section#work), 1037px (section#contact)",
+     "stop": 7,
+     "crop": "1440-36-col-edge.jpg",
+     "fix": "start the second column of every split on the same one or two grid columns"
+    },
+    {
+     "check": "body-size",
+     "sev": "WARN",
+     "sel": "article#project-abiio > div.project-details > p.project-description",
+     "text": "An e-commerce platform I built during my interns",
+     "stop": 1,
+     "msg": "7 of 7 paragraphs of running text are set under 16px (13, 14, 15px)",
+     "crop": "1440-18-body-size.jpg",
+     "fix": "set running text at 16px or more"
+    },
+    {
+     "check": "section-gaps",
+     "sev": "WARN",
+     "sel": "section#contact / footer.site-footer.section-shell",
+     "text": "",
+     "stop": 7,
+     "msg": "uneven space at the edge of a band: 27px outside its edge, 140px inside it (the space on either side of a change of ground reads as one gap only when the two match)",
+     "crop": "1440-37-section-gaps.jpg",
+     "fix": "use one gap between sections (all within 25% of each other)"
+    },
+    {
+     "check": "proximity",
+     "sev": "WARN",
+     "sel": "article#project-abiio > div.project-visual > span.project-index",
+     "text": "LIVE DEMO / THE STOREFRONT",
+     "msg": "touches the picture or panel above it (0px)",
+     "stop": 1,
+     "crop": "1440-19-proximity.jpg",
+     "fix": "leave 8px or more between a picture and its caption, and more between rows than inside a row"
+    },
+    {
+     "check": "photo-set",
+     "sev": "WARN",
+     "sel": "div.about-visual > figure.profile-card.profile-card--wide > div.feature-media.profile-photo > img.feature-screenshot",
+     "text": "profile_2.jpg",
+     "stop": 7,
+     "msg": "11 photographs in more than one look: lightness from 0.28 to 0.98; saturation from 0.04 to 0.76; the odd one out is profile_2.jpg",
+     "crop": "1440-38-photo-set.jpg",
+     "fix": "grade the photographs to one look (light, colour, warmth), or replace the odd one out"
+    },
+    {
+     "check": "photo-credit",
+     "sev": "WARN",
+     "sel": "(the page text)",
+     "text": "",
+     "stop": null,
+     "msg": "1 library source (placehold): the page credits placehold; confirm each shows the client's own product, place or people",
+     "fix": "confirm the library photograph shows the client's own product, place or people; otherwise replace it"
+    },
+    {
+     "check": "nav-labels",
+     "sev": "WARN",
+     "sel": "nav#site-nav > a:nth-of-type(1)",
+     "text": "Work",
+     "msg": "\"Work\" opens a section headed \"projects\"",
+     "stop": 0,
+     "crop": "1440-12-nav-labels.jpg",
+     "fix": "name each nav link after the heading of the section it opens"
+    },
+    {
+     "check": "copy-length",
+     "sev": "WARN",
+     "sel": "section#home > div.hero-copy > h1.sweep-title",
+     "text": "Gift is a full-stack developer building useful t",
+     "msg": "a headline of 11 words on 4 lines at 54px: a paragraph set in display type",
+     "stop": 0,
+     "crop": "1440-13-copy-length.jpg",
+     "fix": "cut the heading to one short line (2 to 12 words) and move the rest into the text under it"
+    },
+    {
+     "check": "one-screen",
+     "sev": "WARN",
+     "sel": "section#skills",
+     "text": "skills",
+     "msg": "2 sections are shorter than the screen, so the next one's heading or picture shows with them: \"skills\" is 536px of the 900px under the nav, and \"about-me\" shows below it (\"about-me\")",
+     "fix": "give each section the screen (min-height: 100svh less the nav, its content centred), or join two short ones into one",
+     "stop": 6,
+     "crop": "1440-32-one-screen.jpg"
+    },
+    {
+     "check": "hero-enter",
+     "sev": "WARN",
+     "sel": "section#home",
+     "text": "",
+     "msg": "the hero does not enter on load: no data-enter on the hero and no head line setting html.m-enter (motion.md, The hero's entrance)",
+     "fix": "put data-enter on the hero <section> and keep the head line from starter.html that sets html.m-enter",
+     "stop": 0,
+     "crop": "1440-14-hero-enter.jpg"
+    },
+    {
+     "check": "moment-none",
+     "sev": "WARN",
+     "sel": "(the page)",
+     "text": "",
+     "msg": "a software page (--type) deals no moment: every kind carries one, two on a long page (moments.md)",
+     "fix": "deal one (moments.mjs pick --page software) and mount it in its own section",
+     "stop": null
+    },
+    {
+     "check": "skip-link",
+     "sev": "WARN",
+     "sel": "header.site-header > a.wordmark",
+     "text": "Gift Moses Perez, home",
+     "msg": "the first Tab stop is \"Gift Moses Perez, home\", not a skip link: a keyboard user tabs through the whole nav on every visit",
+     "stop": null,
+     "fix": "add the starter's skip link as the header's first child: <a class=\"skip-link\" href=\"#top\">Skip to content</a>"
+    },
+    {
+     "check": "share-meta",
+     "sev": "WARN",
+     "sel": "head",
+     "text": "",
+     "msg": "the head lacks og:title, og:description, og:image, twitter:card: a shared link shows no picture or title of its own",
+     "stop": null,
+     "fix": "copy the head block of starter.html: og tags, twitter:card, the icon and theme-color (references/system.md, Head)"
+    },
+    {
+     "check": "hero-screen",
+     "sev": "FAIL",
+     "sel": "main > div.page-panel.page-panel--hero",
+     "text": "PHOTO PLACEHOLDER YOUR PORTRAIT assets/p",
+     "msg": "the hero ends at 760px on a 900px screen, 140px above the fold: it ends at the fold, 1px either way (SR-1)",
+     "fix": "make the hero exactly one screen (height: 100svh, its content fitted inside), never taller or shorter",
+     "rule": "SR-1 T1",
+     "crop": "1440-rhythm-01-hero-screen.jpg"
+    },
+    {
+     "check": "hero-screen",
+     "sev": "FAIL",
+     "sel": "section#work",
+     "text": "projects 03 / 03 LIVE DEMO / THE STOREFR",
+     "msg": "140px of the next section shows on the first screen (from 760px on a 900px screen): nothing below the hero shows at load (SR-1)",
+     "fix": "end the hero at the fold so nothing of the next section shows at load (hero height: 100svh)",
+     "rule": "SR-1 T2",
+     "crop": "1440-rhythm-02-hero-screen.jpg"
+    },
+    {
+     "check": "section-height",
+     "sev": "FAIL",
+     "sel": "section#work",
+     "text": "projects 03 / 03 LIVE DEMO / THE STOREFR",
+     "msg": "the section is 3758px tall (4.2 screens), 1958px over two screens (1800px): every section after the hero is one screen or two, 2px either way (SR-2)",
+     "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+     "rule": "SR-2 T-height",
+     "crop": "1440-rhythm-03-section-height.jpg"
+    },
+    {
+     "check": "section-height",
+     "sev": "FAIL",
+     "sel": "footer.site-footer.section-shell",
+     "text": "G. Built by Gift. BEAM ME UP ↑ MEDIA",
+     "msg": "the section is 87px tall (0.1 screens), 813px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+     "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+     "rule": "SR-2 T-height",
+     "crop": "1440-rhythm-04-section-height.jpg"
+    },
+    {
+     "check": "section-height",
+     "sev": "FAIL",
+     "sel": "section#skills",
+     "text": "skills Laravel PHP React TypeScript Post",
+     "msg": "the section is 536px tall (0.6 screens), 364px short of one screen (900px): every section after the hero is one screen or two, 2px either way (and 1 more like it: \"about-me Hello, I’m Gift\") (SR-2)",
+     "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+     "rule": "SR-2 T-height",
+     "crop": "1440-rhythm-05-section-height.jpg"
+    },
+    {
+     "check": "section-height",
+     "sev": "FAIL",
+     "sel": "main > div.page-panel.page-panel--about",
+     "text": "about-me Hello, I’m Gift! I enjoy taking",
+     "msg": "the section starts at 5054px, 346px above the screen grid (6 x 900px): sections start on whole screens (SR-2)",
+     "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+     "rule": "SR-2 T-grid",
+     "crop": "1440-rhythm-06-section-height.jpg"
+    },
+    {
+     "check": "section-height",
+     "sev": "FAIL",
+     "sel": "footer.site-footer.section-shell",
+     "text": "G. Built by Gift. BEAM ME UP ↑ MEDIA",
+     "msg": "the section starts at 6068px, 232px above the screen grid (7 x 900px): sections start on whole screens (SR-2)",
+     "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+     "rule": "SR-2 T-grid",
+     "crop": "1440-rhythm-07-section-height.jpg"
+    },
+    {
+     "check": "section-height",
+     "sev": "FAIL",
+     "sel": "section#work",
+     "text": "projects 03 / 03 LIVE DEMO / THE STOREFR",
+     "msg": "the section starts at 760px, 140px above the screen grid (1 x 900px): sections start on whole screens (and 2 more like it: \"PHOTO PLACEHOLDER YOUR P\", \"skills Laravel PHP React\") (SR-2)",
+     "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+     "rule": "SR-2 T-grid",
+     "crop": "1440-rhythm-08-section-height.jpg"
+    },
+    {
+     "check": "section-height",
+     "sev": "FAIL",
+     "sel": "footer.site-footer.section-shell",
+     "text": "G. Built by Gift. BEAM ME UP ↑ MEDIA",
+     "msg": "the section's content does not fit it: its lowest content ends 59px below its top, past 15px (the section less 72px of bottom padding) (SR-2)",
+     "fix": "fit the content above the section's bottom padding (--padb), or make it two screens (.g2) in two groups",
+     "rule": "SR-2 T-fit",
+     "crop": "1440-rhythm-09-section-height.jpg"
+    },
+    {
+     "check": "one-section",
+     "sev": "FAIL",
+     "sel": "section#about > div.code-heading.code-heading--inset > h2",
+     "text": "about-me",
+     "msg": "the screen at scroll 4518px (the top of section 3) shows 364px of section 4 and the heading of section 4 whole and the content of 2 sections, over 24px each beside section 3: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+     "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+     "rule": "SR-4 T-views",
+     "crop": "1440-rhythm-10-one-section.jpg"
+    },
+    {
+     "check": "one-section",
+     "sev": "FAIL",
+     "sel": "section#about > div.code-heading.code-heading--inset > h2",
+     "text": "about-me",
+     "msg": "the screen at scroll 4500px (stride 5) shows 346px of section 4 and the heading of section 4 whole and the content of 2 sections, over 24px each beside section 3: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+     "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+     "rule": "SR-4 T-views",
+     "crop": "1440-rhythm-11-one-section.jpg"
+    },
+    {
+     "check": "one-section",
+     "sev": "FAIL",
+     "sel": "section#work > div.code-heading > h2",
+     "text": "projects",
+     "msg": "the screen at scroll 104px (the top of section 1) shows 244px of section 2 and the heading of section 2 whole and the content of 2 sections, over 24px each beside section 1: a screen shows one section (another may peek 8px, 24px WARN) (and 2 more like it: scroll 0px, scroll 5255px) (SR-4)",
+     "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+     "rule": "SR-4 T-views",
+     "crop": "1440-rhythm-12-one-section.jpg"
+    },
+    {
+     "check": "one-section",
+     "sev": "FAIL",
+     "sel": "main > div.page-panel.page-panel--hero",
+     "text": "PHOTO PLACEHOLDER YOUR PORTRAIT assets/p",
+     "msg": "a <div> sits directly in <main>: every part of <main> is a <section> (SR-4)",
+     "fix": "put every block of <main> in a <section>, and give a band its own section instead of a ground inside one",
+     "rule": "SR-4 T-dom",
+     "crop": "1440-rhythm-13-one-section.jpg"
+    },
+    {
+     "check": "one-section",
+     "sev": "FAIL",
+     "sel": "main > div.page-panel.page-panel--about",
+     "text": "about-me Hello, I’m Gift! I enjoy taking",
+     "msg": "a <div> sits directly in <main>: every part of <main> is a <section> (SR-4)",
+     "fix": "put every block of <main> in a <section>, and give a band its own section instead of a ground inside one",
+     "rule": "SR-4 T-dom",
+     "crop": "1440-rhythm-14-one-section.jpg"
+    },
+    {
+     "check": "one-heading",
+     "sev": "FAIL",
+     "sel": "section#contact > div.code-heading.code-heading--short > h2",
+     "text": "contacts",
+     "msg": "the section holds 2 h2 headings: one per section, first in its .wrap (SR-5)",
+     "fix": "give each section one h2, first in its .wrap, and the hero only its h1",
+     "rule": "SR-5 T1",
+     "crop": "1440-rhythm-15-one-heading.jpg"
+    },
+    {
+     "check": "one-heading",
+     "sev": "FAIL",
+     "sel": "section#about > div.code-heading.code-heading--inset > h2",
+     "text": "about-me",
+     "msg": "headings of two sections show whole on one screen at 4 of 106 scroll positions (3.8%; at scroll 4350, 4400, 4450, 4500px), here with \"skills\": at most 3% on a desktop (SR-5)",
+     "fix": "make the sections one screen tall so their headings sit a screen apart and two never share one",
+     "rule": "SR-5 T2",
+     "crop": "1440-rhythm-16-one-heading.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "header.site-header",
+     "text": "G. Toggle navigation Work About Let's ta",
+     "msg": "the nav's content runs 160px from the left and 160px from the right (read from its outermost blocks: no .wrap): the margin is 64-120px at 1440px (one container, equal margins, 2px either way) (SR-6)",
+     "fix": "use one container on every section and the nav (.wrap): one margin left and right, 64-120px on a desktop, 16-24px on a phone",
+     "rule": "SR-6 T1-margins",
+     "crop": "1440-rhythm-17-container-edges.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "section#work",
+     "text": "projects 03 / 03 LIVE DEMO / THE STOREFR",
+     "msg": "the content of section 2 runs 160px from the left and 158px from the right (read from its outermost blocks: no .wrap): the margin is 64-120px at 1440px (one container, equal margins, 2px either way) (and 4 more like it: \"skills Laravel PHP React\", \"about-me Hello, I’m Gift\", \"G. Built by Gift. BEAM M\") (SR-6)",
+     "fix": "use one container on every section and the nav (.wrap): one margin left and right, 64-120px on a desktop, 16-24px on a phone",
+     "rule": "SR-6 T1-margins",
+     "crop": "1440-rhythm-18-container-edges.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "header.site-header",
+     "text": "G. Toggle navigation Work About Let's ta",
+     "msg": "a <header> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)",
+     "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+     "rule": "SR-6 T1-structure",
+     "crop": "1440-rhythm-19-container-edges.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "footer.site-footer.section-shell",
+     "text": "G. Built by Gift. BEAM ME UP ↑ MEDIA",
+     "msg": "a <footer> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (and 10 more like it: \"PHOTO PLACEHOLDER YOUR P\", main > div.page-panel.page-panel--hero > span.dot-grid.dot-grid--top, main > div.page-panel.page-panel--hero > span.dot-grid.dot-grid--middle) (SR-6)",
+     "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+     "rule": "SR-6 T1-structure",
+     "crop": "1440-rhythm-20-container-edges.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "main > div.page-panel.page-panel--hero > span.dot-grid.dot-grid--top",
+     "text": "",
+     "msg": "a box runs 23-119px, outside the container lines of section 1 at 135-1280px: full width is for background layers and grounds only (SR-6)",
+     "fix": "keep it inside the container lines (.wrap): full width is for background layers and grounds only",
+     "rule": "SR-6 T2-containment",
+     "crop": "1440-rhythm-21-container-edges.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "main > div.page-panel.page-panel--hero > span.dot-grid.dot-grid--middle",
+     "text": "",
+     "msg": "a box runs 23-119px, outside the container lines of section 1 at 135-1280px: full width is for background layers and grounds only (and 1 more like it: main > div.page-panel.page-panel--hero > span.dot-grid.dot-grid--bottom) (SR-6)",
+     "fix": "keep it inside the container lines (.wrap): full width is for background layers and grounds only",
+     "rule": "SR-6 T2-containment",
+     "crop": "1440-rhythm-22-container-edges.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "article#project-abiio > div.project-details > div.project-stack > span:nth-of-type(1)",
+     "text": "Laravel",
+     "msg": "3 text blocks start on a left line at x 844, 684px from the container's left: text starts on the container's left, or on one split line (x 637, 732, 827) (also \"Backend\", \"Database\") (SR-6)",
+     "fix": "start the text on the container's left, or on the one split line every split shares",
+     "rule": "SR-6 T3-left-lines",
+     "crop": "1440-rhythm-23-container-edges.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "article#project-abiio > div.project-details > div.project-label",
+     "text": "E-COMMERCE · FULL-STACK",
+     "msg": "12 text blocks start on a left line at x 834, 674px from the container's left: text starts on the container's left, or on one split line (x 637, 732, 827) (also \"ABIIO SHOP\", \"An e-commerce platform I built d\", \"01\") (and 10 more like it: x 807, \"Gift is a full-stack dev\", x 482) (SR-6)",
+     "fix": "start the text on the container's left, or on the one split line every split shares",
+     "rule": "SR-6 T3-left-lines",
+     "crop": "1440-rhythm-24-container-edges.jpg"
+    },
+    {
+     "check": "row-lines",
+     "sev": "FAIL",
+     "sel": "section#work > section.project-features:nth-of-type(1) > div.feature-grid.feature-grid--bento",
+     "text": "SCREENSHOT PLACEHOLDER PRODUCT PAGE prod",
+     "msg": "a row of 2 items: its items are 492/238px tall, not one height (2px either way) (SR-7)",
+     "fix": "start the row's first item on the container's left line and end its last on the right line, every item one height",
+     "rule": "SR-7 T-rows",
+     "crop": "1440-rhythm-25-row-lines.jpg"
+    },
+    {
+     "check": "row-lines",
+     "sev": "FAIL",
+     "sel": "section#work > section.project-features:nth-of-type(3) > div.feature-grid.feature-grid--bento",
+     "text": "WALKTHROUGH VIDEO PLACEHOLDER JOB POSTIN",
+     "msg": "a row of 2 items: its items are 492/238px tall, not one height (2px either way) (SR-7)",
+     "fix": "start the row's first item on the container's left line and end its last on the right line, every item one height",
+     "rule": "SR-7 T-rows",
+     "crop": "1440-rhythm-26-row-lines.jpg"
+    },
+    {
+     "check": "split-pair",
+     "sev": "FAIL",
+     "sel": "article#project-uberated",
+     "text": "UPLB / NEXTGENAGRIHACKATHON MVP hackatho",
+     "msg": "the two columns of the split start 37px apart at the top: a split's columns are top-aligned, 8px either way (SR-8)",
+     "fix": "top-align both columns of the split (align-items: start)",
+     "rule": "SR-8 T-mode",
+     "crop": "1440-rhythm-27-split-pair.jpg"
+    },
+    {
+     "check": "split-pair",
+     "sev": "FAIL",
+     "sel": "article#project-abiio",
+     "text": "LIVE DEMO / THE STOREFRONT built this on",
+     "msg": "the two columns of the split start 36px apart at the top: a split's columns are top-aligned, 8px either way (and 1 more like it: \"UPLB ICS / ALUMNI NETWOR\") (SR-8)",
+     "fix": "top-align both columns of the split (align-items: start)",
+     "rule": "SR-8 T-mode",
+     "crop": "1440-rhythm-28-split-pair.jpg"
+    },
+    {
+     "check": "split-pair",
+     "sev": "FAIL",
+     "sel": "section#home",
+     "text": "PHOTO PLACEHOLDER YOUR PORTRAIT assets/p",
+     "msg": "the split's left column starts with a picture or a box, not text: text left, the visual right, on every split (SR-8)",
+     "fix": "put the text in the left column and the visual in the right, on every split",
+     "rule": "SR-8 T-orientation",
+     "crop": "1440-rhythm-29-split-pair.jpg"
+    },
+    {
+     "check": "split-pair",
+     "sev": "FAIL",
+     "sel": "article#project-abiio",
+     "text": "LIVE DEMO / THE STOREFRONT built this on",
+     "msg": "the split's left column starts with a picture or a box, not text: text left, the visual right, on every split (and 2 more like it: \"UPLB / NEXTGENAGRIHACKAT\", \"UPLB ICS / ALUMNI NETWOR\") (SR-8)",
+     "fix": "put the text in the left column and the visual in the right, on every split",
+     "rule": "SR-8 T-orientation",
+     "crop": "1440-rhythm-30-split-pair.jpg"
+    },
+    {
+     "check": "split-pair",
+     "sev": "FAIL",
+     "sel": "article#project-abiio",
+     "text": "LIVE DEMO / THE STOREFRONT built this on",
+     "msg": "the split's columns are off the page's one pair of lines: its right column starts at x 776, the first split's at 782; its right column starts at x 776, on none of the split lines 637 (k=5), 733 (k=6), 828 (k=7) (SR-8)",
+     "fix": "start every split's right column on one shared line (wrap.left + k x (width + 24) / 12, k 5, 6 or 7; 6 on a place page) and end the left one 24px before it",
+     "rule": "SR-8 T-pair",
+     "crop": "1440-rhythm-31-split-pair.jpg"
+    },
+    {
+     "check": "split-pair",
+     "sev": "FAIL",
+     "sel": "article#project-uberated",
+     "text": "UPLB / NEXTGENAGRIHACKATHON MVP hackatho",
+     "msg": "the split's columns are off the page's one pair of lines: its right column starts at x 776, the first split's at 782; its right column starts at x 776, on none of the split lines 637 (k=5), 733 (k=6), 828 (k=7) (and 3 more like it: \"UPLB ICS / ALUMNI NETWOR\", \"PHOTO PLACEHOLDER YOUR P\", \"Hello, I’m Gift! I enjoy\") (SR-8)",
+     "fix": "start every split's right column on one shared line (wrap.left + k x (width + 24) / 12, k 5, 6 or 7; 6 on a place page) and end the left one 24px before it",
+     "rule": "SR-8 T-pair",
+     "crop": "1440-rhythm-32-split-pair.jpg"
+    },
+    {
+     "check": "split-pair",
+     "sev": "FAIL",
+     "sel": "section#home",
+     "text": "PHOTO PLACEHOLDER YOUR PORTRAIT assets/p",
+     "msg": "the split does not run edge to edge on the container: its left column starts at 160px, the container's left at 135px (SR-8)",
+     "fix": "run the split from the container's left line to its right line",
+     "rule": "SR-8 T-edges",
+     "crop": "1440-rhythm-33-split-pair.jpg"
+    },
+    {
+     "check": "split-pair",
+     "sev": "FAIL",
+     "sel": "article#project-abiio",
+     "text": "LIVE DEMO / THE STOREFRONT built this on",
+     "msg": "the split does not run edge to edge on the container: its right column ends at 1279px, the container's right at 1282px (and 2 more like it: \"UPLB / NEXTGENAGRIHACKAT\", \"UPLB ICS / ALUMNI NETWOR\") (SR-8)",
+     "fix": "run the split from the container's left line to its right line",
+     "rule": "SR-8 T-edges",
+     "crop": "1440-rhythm-34-split-pair.jpg"
+    }
+   ],
+   "glAsked": 0
+  },
+  {
+   "width": 1024,
+   "height": 768,
+   "screens": 10,
+   "held": 0,
+   "errors": [],
+   "findings": [
+    {
+     "check": "overlap-text",
+     "sev": "FAIL",
+     "sel": "article#project-iskonek > div.project-details > p.hand-note.hand-note--card",
+     "text": "database + profiles = me!",
+     "msg": "lies over the text \"ALUMNI PLATFORM · FULL-STACK\" (div.project-details > div.project-label)",
+     "stop": 4,
+     "crop": "1024-09-overlap-text.jpg",
+     "fix": "move the box off the text (or the text off the box)"
+    },
+    {
+     "check": "no-visual",
+     "sev": "FAIL",
+     "sel": "section#skills",
+     "text": "skills",
+     "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+     "stop": 7,
+     "crop": "1024-11-no-visual.jpg",
+     "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits"
+    },
+    {
+     "check": "button-styles",
+     "sev": "FAIL",
+     "sel": "(the page)",
+     "text": "",
+     "stop": 0,
+     "msg": "3 button styles on the page: square, outline #252c37 x1 (\"Let's talk ↗\"); pill, outline #e8ebf0 x2 (\"Contact me →\"); square, fill #e8ebf0 x3 (\"View live demo ↗\")",
+     "crop": "1024-01-button-styles.jpg",
+     "fix": "one primary and one secondary button: one shape, one height per size, one label size"
+    },
+    {
+     "check": "cta",
+     "sev": "FAIL",
+     "sel": "main > div.page-panel.page-panel--hero > span.dot-grid.dot-grid--top",
+     "text": "",
+     "msg": "the hero has no button (the nav's does not count)",
+     "stop": 0,
+     "crop": "1024-02-cta.jpg",
+     "fix": "add the action: a button in the hero, one on every priced item, one in the closing section"
+    },
+    {
+     "check": "cta",
+     "sev": "FAIL",
+     "sel": "section#contact",
+     "text": "contacts",
+     "msg": "the last section before the footer ends with no button",
+     "stop": 9,
+     "crop": "1024-20-cta.jpg",
+     "fix": "add the action: a button in the hero, one on every priced item, one in the closing section"
+    },
+    {
+     "check": "heading-scale",
+     "sev": "FAIL",
+     "sel": "article#project-abiio > div.project-details > h3.sweep-title",
+     "text": "ABIIO SHOP",
+     "msg": "an h3 at 32.8px, as large as the smallest h2 (26.6px) or larger (and 2 more like it: \"Inside the store.\", \"Intelligent Ube Triage S\")",
+     "stop": 1,
+     "crop": "1024-06-heading-scale.jpg",
+     "fix": "size headings by level: the h1 largest, one size per level, each level below the one above"
+    },
+    {
+     "check": "off-grid",
+     "sev": "FAIL",
+     "sel": "header.site-header > a.wordmark > span",
+     "text": ".",
+     "stop": 0,
+     "msg": "left edge at 66.5px, 19.5px off the page margin at 47px (17 elements, like a.wordmark)",
+     "crop": "1024-03-off-grid.jpg",
+     "fix": "move it onto the page margin, or the column edge its section uses"
+    },
+    {
+     "check": "off-grid",
+     "sev": "FAIL",
+     "sel": "section#work > section.project-features:nth-of-type(2) > div.feature-grid > figure.feature-card:nth-of-type(3)",
+     "text": "SCREENSHOT PLACEHOLDER MARKETPLACE marketplace.p",
+     "stop": 4,
+     "msg": "left edge at 678px, 5px off a common edge of its section at 673px (4 elements)",
+     "crop": "1024-10-off-grid.jpg",
+     "fix": "move it onto the page margin, or the column edge its section uses"
+    },
+    {
+     "check": "off-grid",
+     "sev": "FAIL",
+     "sel": "section#about > div.about-grid > div.about-copy > p.about-hello",
+     "text": "Hello, I’m Gift!",
+     "stop": 7,
+     "msg": "left edge at 64.5px, 17.5px off the page margin at 47px (17 elements, like section#skills); 3 more in this section off the grid too (a.button.button-outline at 64.5px, p:nth-of-type(2) at 64.5px, p:nth-of-type(3) at 64.5px)",
+     "crop": "1024-12-off-grid.jpg",
+     "fix": "move it onto the page margin, or the column edge its section uses"
+    },
+    {
+     "check": "off-grid",
+     "sev": "FAIL",
+     "sel": "section#contact > div.code-heading.code-heading--short > svg.bow-mark",
+     "text": "",
+     "stop": 8,
+     "msg": "left edge at 64.5px, 17.5px off the page margin at 47px (17 elements)",
+     "crop": "1024-14-off-grid.jpg",
+     "fix": "move it onto the page margin, or the column edge its section uses"
+    },
+    {
+     "check": "off-grid",
+     "sev": "FAIL",
+     "sel": "footer.site-footer.section-shell > a.wordmark > span",
+     "text": ".",
+     "stop": 9,
+     "msg": "left edge at 62px, 15px off the page margin at 47px (17 elements, like a.wordmark)",
+     "crop": "1024-21-off-grid.jpg",
+     "fix": "move it onto the page margin, or the column edge its section uses"
+    },
+    {
+     "check": "tilt",
+     "sev": "FAIL",
+     "sel": "section#home > div.hero-visual > figure.profile-card.profile-card--tilted",
+     "text": "PHOTO PLACEHOLDER YOUR PORTRAIT assets/profile.j",
+     "msg": "rotated -8.0° (and 5 more like it: div.project-window, \"watch the checkout do it\", \"a team effort, start to \", div.project-window, ...)",
+     "stop": 0,
+     "crop": "1024-04-tilt.jpg",
+     "fix": "set it straight"
+    },
+    {
+     "check": "tilt",
+     "sev": "FAIL",
+     "sel": "article#project-abiio > div.project-details > p.hand-note.hand-note--card",
+     "text": "built this one solo!",
+     "msg": "rotated 3.0° (and 2 more like it: \"hackathon build!\", \"database + profiles = me\")",
+     "stop": 1,
+     "crop": "1024-07-tilt.jpg",
+     "fix": "set it straight"
+    },
+    {
+     "check": "section-gaps",
+     "sev": "FAIL",
+     "sel": "section#skills / section#about",
+     "text": "",
+     "stop": 7,
+     "msg": "276px between these sections, +83% against the median 151px of gaps at a change of ground",
+     "crop": "1024-13-section-gaps.jpg",
+     "fix": "use one gap between sections (all within 25% of each other)"
+    },
+    {
+     "check": "flush",
+     "sev": "WARN",
+     "sel": "footer.site-footer.section-shell > a.wordmark > span",
+     "text": ".",
+     "msg": "its first line sits 27px under the top edge of footer.site-footer.section-shell, where the ground changes",
+     "stop": 9,
+     "crop": "1024-22-flush.jpg",
+     "fix": "give the section its padding at the edge where the ground changes (the closing call keeps a clear gap above the footer)"
+    },
+    {
+     "check": "col-edge",
+     "sev": "WARN",
+     "sel": "section#about > div.about-grid > div.about-visual",
+     "text": "PHOTO PLACEHOLDER YOUR PORTRAIT assets/profile_2",
+     "msg": "the second column starts at 3 places: 540px (section#about), 558px (section#work), 717px (section#contact)",
+     "stop": 8,
+     "crop": "1024-15-col-edge.jpg",
+     "fix": "start the second column of every split on the same one or two grid columns"
+    },
+    {
+     "check": "body-size",
+     "sev": "WARN",
+     "sel": "article#project-abiio > div.project-details > p.project-description",
+     "text": "An e-commerce platform I built during my interns",
+     "stop": 1,
+     "msg": "7 of 7 paragraphs of running text are set under 16px (13, 14, 15px)",
+     "crop": "1024-08-body-size.jpg",
+     "fix": "set running text at 16px or more"
+    },
+    {
+     "check": "section-gaps",
+     "sev": "WARN",
+     "sel": "section#contact / footer.site-footer.section-shell",
+     "text": "",
+     "stop": 9,
+     "msg": "uneven space at the edge of a band: 27px outside its edge, 140px inside it (the space on either side of a change of ground reads as one gap only when the two match)",
+     "crop": "1024-23-section-gaps.jpg",
+     "fix": "use one gap between sections (all within 25% of each other)"
+    },
+    {
+     "check": "photo-set",
+     "sev": "WARN",
+     "sel": "div.about-visual > figure.profile-card.profile-card--wide > div.feature-media.profile-photo > img.feature-screenshot",
+     "text": "profile_2.jpg",
+     "stop": 8,
+     "msg": "12 photographs in more than one look: lightness from 0.29 to 0.98; saturation from 0.06 to 0.76; the odd one out is profile_2.jpg",
+     "crop": "1024-16-photo-set.jpg",
+     "fix": "grade the photographs to one look (light, colour, warmth), or replace the odd one out"
+    },
+    {
+     "check": "orphan",
+     "sev": "WARN",
+     "sel": "section#contact > div.contact-grid > p.contact-intro",
+     "text": "That’s the tour. I’m looking for my next full-st",
+     "msg": "its last line holds only \"you.\"",
+     "stop": 8,
+     "crop": "1024-17-orphan.jpg",
+     "fix": "rebalance the text (text-wrap: pretty, or a shorter line) so the last line holds more than one short word"
+    },
+    {
+     "check": "copy-length",
+     "sev": "WARN",
+     "sel": "section#home > div.hero-copy > h1.sweep-title",
+     "text": "Gift is a full-stack developer building useful t",
+     "msg": "a headline of 11 words on 4 lines at 43px: a paragraph set in display type",
+     "stop": 0,
+     "crop": "1024-05-copy-length.jpg",
+     "fix": "cut the heading to one short line (2 to 12 words) and move the rest into the text under it"
+    },
+    {
+     "check": "one-screen",
+     "sev": "WARN",
+     "sel": "section#about",
+     "text": "about-me",
+     "msg": "1 section is shorter than the screen, so the next one's heading or picture shows with it: \"about-me\" is 608px of the 768px under the nav, and \"contacts\" shows below it",
+     "fix": "give each section the screen (min-height: 100svh less the nav, its content centred), or join two short ones into one",
+     "stop": 8,
+     "crop": "1024-18-one-screen.jpg"
+    },
+    {
+     "check": "empty-area",
+     "sev": "WARN",
+     "sel": "main > div.page-panel.page-panel--about",
+     "text": "about-me",
+     "msg": "42% of the section is empty: 80px above its first content, 64px of empty rows between its content, 80px under its last (div.message-box), 20% beside content that covers under half the container, in its 1006px of rows (WARN over 35%, FAIL over 50%)",
+     "stop": 8,
+     "crop": "1024-19-empty-area.jpg",
+     "fix": "fill the section: a picture or a second column beside the words, or more of its own content; the section stays one or two screens tall (T-height)"
+    }
+   ],
+   "glAsked": 0
+  },
+  {
+   "width": 820,
+   "height": 1180,
+   "screens": 10,
+   "held": 0,
+   "errors": [],
+   "findings": [
+    {
+     "check": "hero-fill",
+     "sev": "FAIL",
+     "sel": "section#home",
+     "text": "Gift is a full-stack developer building useful t",
+     "msg": "the next section shows on the first screen: it starts at 104px on a 1180px screen (the hero ends at 210px)",
+     "stop": 0,
+     "crop": "820-01-hero-fill.jpg",
+     "fix": "let the hero fill the first screen alone (min-height: 100svh, less above it): nothing of the next section on load"
+    },
+    {
+     "check": "overlap-text",
+     "sev": "FAIL",
+     "sel": "article#project-abiio > div.project-visual > div.project-window",
+     "text": "",
+     "msg": "lies over the text \"LIVE DEMO / THE STOREFRONT\" (div.project-visual > span.project-index)",
+     "stop": 1,
+     "crop": "820-06-overlap-text.jpg",
+     "fix": "move the box off the text (or the text off the box)"
+    },
+    {
+     "check": "row-gap",
+     "sev": "FAIL",
+     "sel": "section#work > section.project-features:nth-of-type(2) > div.feature-grid > figure.feature-card:nth-of-type(3)",
+     "text": "SCREENSHOT PLACEHOLDER MARKETPLACE marketplace.p",
+     "msg": "fills 49% of its grid row and leaves 51% of it empty on the right",
+     "stop": 4,
+     "crop": "820-13-row-gap.jpg",
+     "fix": "fill the row at this width: span the columns, or stack the split"
+    },
+    {
+     "check": "scroll-reveal",
+     "sev": "FAIL",
+     "sel": "div.feature-grid.feature-grid--bento > figure.feature-card.feature-card--featured > div.feature-media > video.feature-screenshot.feature-video",
+     "text": "",
+     "msg": "starts \"opacity\" (0.2 s) the moment it is scrolled into view (an IntersectionObserver)",
+     "stop": 2,
+     "crop": "820-10-scroll-reveal.jpg",
+     "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view"
+    },
+    {
+     "check": "no-visual",
+     "sev": "FAIL",
+     "sel": "section#skills",
+     "text": "skills",
+     "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+     "stop": 6,
+     "crop": "820-14-no-visual.jpg",
+     "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits"
+    },
+    {
+     "check": "button-styles",
+     "sev": "FAIL",
+     "sel": "(the page)",
+     "text": "",
+     "stop": 0,
+     "msg": "3 button styles on the page: square, outline #252c37 x1 (\"Let's talk ↗\"); pill, outline #e8ebf0 x2 (\"Contact me →\"); square, fill #e8ebf0 x3 (\"View live demo ↗\")",
+     "crop": "820-02-button-styles.jpg",
+     "fix": "one primary and one secondary button: one shape, one height per size, one label size"
+    },
+    {
+     "check": "cta",
+     "sev": "FAIL",
+     "sel": "main > div.page-panel.page-panel--hero > span.dot-grid.dot-grid--top",
+     "text": "",
+     "msg": "the hero has no button (the nav's does not count)",
+     "stop": 0,
+     "crop": "820-03-cta.jpg",
+     "fix": "add the action: a button in the hero, one on every priced item, one in the closing section"
+    },
+    {
+     "check": "cta",
+     "sev": "FAIL",
+     "sel": "section#contact",
+     "text": "contacts",
+     "msg": "the last section before the footer ends with no button",
+     "stop": 8,
+     "crop": "820-16-cta.jpg",
+     "fix": "add the action: a button in the hero, one on every priced item, one in the closing section"
+    },
+    {
+     "check": "heading-scale",
+     "sev": "FAIL",
+     "sel": "article#project-abiio > div.project-details > h3.sweep-title",
+     "text": "ABIIO SHOP",
+     "msg": "an h3 at 29px, as large as the smallest h2 (24px) or larger (and 2 more like it: \"Inside the store.\", \"Intelligent Ube Triage S\")",
+     "stop": 1,
+     "crop": "820-07-heading-scale.jpg",
+     "fix": "size headings by level: the h1 largest, one size per level, each level below the one above"
+    },
+    {
+     "check": "off-grid",
+     "sev": "FAIL",
+     "sel": "header.site-header > a.wordmark > span",
+     "text": ".",
+     "stop": 0,
+     "msg": "left edge at 88.5px, 18.5px off the page margin at 70px (25 elements, like a.wordmark)",
+     "crop": "820-04-off-grid.jpg",
+     "fix": "move it onto the page margin, or the column edge its section uses"
+    },
+    {
+     "check": "off-grid",
+     "sev": "FAIL",
+     "sel": "footer.site-footer.section-shell > a.wordmark > span",
+     "text": ".",
+     "stop": 8,
+     "msg": "left edge at 84px, 14px off the page margin at 70px (25 elements, like a.wordmark)",
+     "crop": "820-17-off-grid.jpg",
+     "fix": "move it onto the page margin, or the column edge its section uses"
+    },
+    {
+     "check": "tilt",
+     "sev": "FAIL",
+     "sel": "section#home > div.hero-visual > figure.profile-card.profile-card--tilted",
+     "text": "PHOTO PLACEHOLDER YOUR PORTRAIT assets/profile.j",
+     "msg": "rotated -8.0° (and 5 more like it: div.project-window, \"watch the checkout do it\", \"a team effort, start to \", div.project-window, ...)",
+     "stop": 0,
+     "crop": "820-05-tilt.jpg",
+     "fix": "set it straight"
+    },
+    {
+     "check": "tilt",
+     "sev": "FAIL",
+     "sel": "article#project-abiio > div.project-details > p.hand-note.hand-note--card",
+     "text": "built this one solo!",
+     "msg": "rotated 3.0° (and 2 more like it: \"hackathon build!\", \"database + profiles = me\")",
+     "stop": 1,
+     "crop": "820-08-tilt.jpg",
+     "fix": "set it straight"
+    },
+    {
+     "check": "section-gaps",
+     "sev": "FAIL",
+     "sel": "section#skills / section#about",
+     "text": "",
+     "stop": 7,
+     "msg": "276px between these sections, +83% against the median 151px of gaps at a change of ground",
+     "crop": "820-15-section-gaps.jpg",
+     "fix": "use one gap between sections (all within 25% of each other)"
+    },
+    {
+     "check": "off-grid",
+     "sev": "WARN",
+     "sel": "section#work > section.project-features:nth-of-type(1) > div.project-features-heading > p.hand-note.hand-note--tour",
+     "text": "watch the checkout do its thing",
+     "stop": 2,
+     "msg": "left edge at 68px, 2px off the page margin at 70px (25 elements, like figure.feature-card:nth-of-type(1)); 2 more in this section off the grid too (p.hand-note.hand-note--tour at 68px, p.hand-note.hand-note--tour at 68px)",
+     "crop": "820-11-off-grid.jpg",
+     "fix": "move it onto the page margin, or the column edge its section uses"
+    },
+    {
+     "check": "body-size",
+     "sev": "WARN",
+     "sel": "article#project-abiio > div.project-details > p.project-description",
+     "text": "An e-commerce platform I built during my interns",
+     "stop": 1,
+     "msg": "7 of 7 paragraphs of running text are set under 16px (13, 14, 15px)",
+     "crop": "820-09-body-size.jpg",
+     "fix": "set running text at 16px or more"
+    },
+    {
+     "check": "section-gaps",
+     "sev": "WARN",
+     "sel": "section#contact / footer.site-footer.section-shell",
+     "text": "",
+     "stop": 8,
+     "msg": "uneven space at the edge of a band: 27px outside its edge, 140px inside it (the space on either side of a change of ground reads as one gap only when the two match)",
+     "crop": "820-18-section-gaps.jpg",
+     "fix": "use one gap between sections (all within 25% of each other)"
+    },
+    {
+     "check": "photo-set",
+     "sev": "WARN",
+     "sel": "div.about-visual > figure.profile-card.profile-card--wide > div.feature-media.profile-photo > img.feature-screenshot",
+     "text": "profile_2.jpg",
+     "stop": 8,
+     "msg": "12 photographs in more than one look: lightness from 0.28 to 0.98; saturation from 0.06 to 0.78; the odd one out is profile_2.jpg",
+     "crop": "820-19-photo-set.jpg",
+     "fix": "grade the photographs to one look (light, colour, warmth), or replace the odd one out"
+    },
+    {
+     "check": "visual-caption",
+     "sev": "WARN",
+     "sel": "article#project-uberated > div.project-visual.ube-project-visual > span.project-index",
+     "text": "UPLB / NEXTGENAGRIHACKATHON MVP",
+     "msg": "a muted 8px line of 1 row sits 21px under the picture home.png: it reads as a caption: \"UPLB / NEXTGENAGRIHACKATHON MVP\"; no caption or description under any image, render or visual (house rule)",
+     "stop": 3,
+     "crop": "820-12-visual-caption.jpg",
+     "fix": "take the line away: no caption or description under, over or on any image, render or visual; a licence credit goes in one footer line"
+    },
+    {
+     "check": "hero-screen",
+     "sev": "FAIL",
+     "sel": "main > div.page-panel.page-panel--hero",
+     "text": "PHOTO PLACEHOLDER YOUR PORTRAIT assets/p",
+     "msg": "the hero ends at 977px on a 1180px screen, 203px above the fold: it ends at the fold, 1px either way (SR-1)",
+     "fix": "make the hero exactly one screen (height: 100svh, its content fitted inside), never taller or shorter",
+     "rule": "SR-1 T1",
+     "crop": "820-rhythm-01-hero-screen.jpg"
+    },
+    {
+     "check": "hero-screen",
+     "sev": "FAIL",
+     "sel": "section#work",
+     "text": "projects 03 / 03 LIVE DEMO / THE STOREFR",
+     "msg": "203px of the next section shows on the first screen (from 977px on a 1180px screen): nothing below the hero shows at load (SR-1)",
+     "fix": "end the hero at the fold so nothing of the next section shows at load (hero height: 100svh)",
+     "rule": "SR-1 T2",
+     "crop": "820-rhythm-02-hero-screen.jpg"
+    },
+    {
+     "check": "section-height",
+     "sev": "FAIL",
+     "sel": "section#work",
+     "text": "projects 03 / 03 LIVE DEMO / THE STOREFR",
+     "msg": "the section is 5742px tall (4.9 screens), 3382px over two screens (2360px): every section after the hero is one screen or two, 2px either way (SR-2)",
+     "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+     "rule": "SR-2 T-height",
+     "crop": "820-rhythm-03-section-height.jpg"
+    },
+    {
+     "check": "section-height",
+     "sev": "FAIL",
+     "sel": "footer.site-footer.section-shell",
+     "text": "G. Built by Gift. BEAM ME UP ↑ MEDIA",
+     "msg": "the section is 87px tall (0.1 screens), 1093px short of one screen (1180px): every section after the hero is one screen or two, 2px either way (SR-2)",
+     "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+     "rule": "SR-2 T-height",
+     "crop": "820-rhythm-04-section-height.jpg"
+    },
+    {
+     "check": "section-height",
+     "sev": "FAIL",
+     "sel": "main > div.page-panel.page-panel--about",
+     "text": "about-me Hello, I’m Gift! I enjoy taking",
+     "msg": "the section is 1537px tall (1.3 screens), 357px over one screen (1180px): every section after the hero is one screen or two, 2px either way (and 1 more like it: \"skills Laravel PHP React\") (SR-2)",
+     "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+     "rule": "SR-2 T-height",
+     "crop": "820-rhythm-05-section-height.jpg"
+    },
+    {
+     "check": "section-height",
+     "sev": "FAIL",
+     "sel": "main > div.page-panel.page-panel--about",
+     "text": "about-me Hello, I’m Gift! I enjoy taking",
+     "msg": "the section starts at 7587px, 507px below the screen grid (6 x 1180px): sections start on whole screens (SR-2)",
+     "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+     "rule": "SR-2 T-grid",
+     "crop": "820-rhythm-06-section-height.jpg"
+    },
+    {
+     "check": "section-height",
+     "sev": "FAIL",
+     "sel": "section#skills",
+     "text": "skills Laravel PHP React TypeScript Post",
+     "msg": "the section starts at 6719px, 361px above the screen grid (6 x 1180px): sections start on whole screens (SR-2)",
+     "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+     "rule": "SR-2 T-grid",
+     "crop": "820-rhythm-07-section-height.jpg"
+    },
+    {
+     "check": "section-height",
+     "sev": "FAIL",
+     "sel": "footer.site-footer.section-shell",
+     "text": "G. Built by Gift. BEAM ME UP ↑ MEDIA",
+     "msg": "the section starts at 9124px, 316px above the screen grid (8 x 1180px): sections start on whole screens (and 2 more like it: \"projects 03 / 03 LIVE DE\", \"PHOTO PLACEHOLDER YOUR P\") (SR-2)",
+     "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+     "rule": "SR-2 T-grid",
+     "crop": "820-rhythm-08-section-height.jpg"
+    },
+    {
+     "check": "section-height",
+     "sev": "FAIL",
+     "sel": "footer.site-footer.section-shell",
+     "text": "G. Built by Gift. BEAM ME UP ↑ MEDIA",
+     "msg": "the section's content does not fit it: its lowest content ends 59px below its top, past 15px (the section less 72px of bottom padding) (SR-2)",
+     "fix": "fit the content above the section's bottom padding (--padb), or make it two screens (.g2) in two groups",
+     "rule": "SR-2 T-fit",
+     "crop": "820-rhythm-09-section-height.jpg"
+    },
+    {
+     "check": "one-section",
+     "sev": "FAIL",
+     "sel": "section#skills",
+     "text": "skills Laravel PHP React TypeScript Post",
+     "msg": "the screen at scroll 7080px (stride 6) shows 507px of section 3 and the content of 2 sections, over 24px each beside section 4: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+     "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+     "rule": "SR-4 T-views",
+     "crop": "820-rhythm-10-one-section.jpg"
+    },
+    {
+     "check": "one-section",
+     "sev": "FAIL",
+     "sel": "h2#skills-heading",
+     "text": "skills",
+     "msg": "the screen at scroll 5900px (stride 5) shows 361px of section 3 and the heading of section 3 whole and the content of 2 sections, over 24px each beside section 2: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+     "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+     "rule": "SR-4 T-views",
+     "crop": "820-rhythm-11-one-section.jpg"
+    },
+    {
+     "check": "one-section",
+     "sev": "FAIL",
+     "sel": "section#about > div.code-heading.code-heading--inset > h2",
+     "text": "about-me",
+     "msg": "the screen at scroll 6719px (the top of section 3) shows 312px of section 4 and the heading of section 4 whole and the content of 2 sections, over 24px each beside section 3: a screen shows one section (another may peek 8px, 24px WARN) (and 3 more like it: scroll 104px, scroll 0px, scroll 8031px) (SR-4)",
+     "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+     "rule": "SR-4 T-views",
+     "crop": "820-rhythm-12-one-section.jpg"
+    },
+    {
+     "check": "one-section",
+     "sev": "FAIL",
+     "sel": "main > div.page-panel.page-panel--hero",
+     "text": "PHOTO PLACEHOLDER YOUR PORTRAIT assets/p",
+     "msg": "a <div> sits directly in <main>: every part of <main> is a <section> (SR-4)",
+     "fix": "put every block of <main> in a <section>, and give a band its own section instead of a ground inside one",
+     "rule": "SR-4 T-dom",
+     "crop": "820-rhythm-13-one-section.jpg"
+    },
+    {
+     "check": "one-section",
+     "sev": "FAIL",
+     "sel": "main > div.page-panel.page-panel--about",
+     "text": "about-me Hello, I’m Gift! I enjoy taking",
+     "msg": "a <div> sits directly in <main>: every part of <main> is a <section> (SR-4)",
+     "fix": "put every block of <main> in a <section>, and give a band its own section instead of a ground inside one",
+     "rule": "SR-4 T-dom",
+     "crop": "820-rhythm-14-one-section.jpg"
+    },
+    {
+     "check": "one-heading",
+     "sev": "FAIL",
+     "sel": "section#contact > div.code-heading.code-heading--short > h2",
+     "text": "contacts",
+     "msg": "the section holds 2 h2 headings: one per section, first in its .wrap (SR-5)",
+     "fix": "give each section one h2, first in its .wrap, and the hero only its h1",
+     "rule": "SR-5 T1",
+     "crop": "820-rhythm-15-one-heading.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "header.site-header",
+     "text": "G. Toggle navigation Work About Let's ta",
+     "msg": "a <header> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)",
+     "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+     "rule": "SR-6 T1-structure",
+     "crop": "820-rhythm-16-container-edges.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "footer.site-footer.section-shell",
+     "text": "G. Built by Gift. BEAM ME UP ↑ MEDIA",
+     "msg": "a <footer> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)",
+     "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+     "rule": "SR-6 T1-structure",
+     "crop": "820-rhythm-17-container-edges.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "main > div.page-panel.page-panel--hero",
+     "text": "PHOTO PLACEHOLDER YOUR PORTRAIT assets/p",
+     "msg": "the section needs exactly one in-flow child .wrap (it has 1 in-flow child, 0 .wrap) (and 7 more like it: main > div.page-panel.page-panel--hero > span.dot-grid.dot-grid--top, main > div.page-panel.page-panel--hero > span.dot-grid.dot-grid--bottom, \"PHOTO PLACEHOLDER YOUR P\") (SR-6)",
+     "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+     "rule": "SR-6 T1-structure",
+     "crop": "820-rhythm-18-container-edges.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "main > div.page-panel.page-panel--hero > span.dot-grid.dot-grid--top",
+     "text": "",
+     "msg": "a box runs 13-109px, outside the container lines of section 1 at 70-750px: full width is for background layers and grounds only (SR-6)",
+     "fix": "keep it inside the container lines (.wrap): full width is for background layers and grounds only",
+     "rule": "SR-6 T2-containment",
+     "crop": "820-rhythm-19-container-edges.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "main > div.page-panel.page-panel--hero > span.dot-grid.dot-grid--bottom",
+     "text": "",
+     "msg": "a box runs 13-109px, outside the container lines of section 1 at 70-750px: full width is for background layers and grounds only (SR-6)",
+     "fix": "keep it inside the container lines (.wrap): full width is for background layers and grounds only",
+     "rule": "SR-6 T2-containment",
+     "crop": "820-rhythm-20-container-edges.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "section#home > div.hero-visual > figure.profile-card.profile-card--tilted > figcaption.profile-name",
+     "text": "GiftMosesPerez",
+     "msg": "1 text block starts on a left line at x 192, 122px from the container's left: text starts on the container's left, or on one split line (x 363, 422, 481) (SR-6)",
+     "fix": "start the text on the container's left, or on the one split line every split shares",
+     "rule": "SR-6 T3-left-lines",
+     "crop": "820-rhythm-21-container-edges.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "section#work > div.code-heading > h2",
+     "text": "projects",
+     "msg": "the h2 starts 84px right of the container's left: every h1 and h2 starts on it, 2px either way (SR-6)",
+     "fix": "start the text on the container's left, or on the one split line every split shares",
+     "rule": "SR-6 T3-left-lines",
+     "crop": "820-rhythm-22-container-edges.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "h2#skills-heading",
+     "text": "skills",
+     "msg": "4 text blocks start on a left line at x 152, 82px from the container's left: text starts on the container's left, or on one split line (x 363, 422, 481) (also \"about-me\", \"contacts\", \"projects\") (and 6 more like it: \"skills\", \"about-me\", \"contacts\") (SR-6)",
+     "fix": "start the text on the container's left, or on the one split line every split shares",
+     "rule": "SR-6 T3-left-lines",
+     "crop": "820-rhythm-23-container-edges.jpg"
+    },
+    {
+     "check": "row-lines",
+     "sev": "FAIL",
+     "sel": "section#skills > ul.skill-orbs",
+     "text": "Laravel PHP React TypeScript PostgreSQL ",
+     "msg": "a row of 3 items: its first item starts at 169px, the container's left line at 70px; its last item ends at 651px, the container's right line at 750px (2px either way) (SR-7)",
+     "fix": "start the row's first item on the container's left line and end its last on the right line, every item one height",
+     "rule": "SR-7 T-rows",
+     "crop": "820-rhythm-24-row-lines.jpg"
+    }
+   ],
+   "glAsked": 0
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "screens": 11,
+   "held": 0,
+   "errors": [],
+   "findings": [
+    {
+     "check": "hero-fill",
+     "sev": "FAIL",
+     "sel": "section#home",
+     "text": "Gift is a full-stack developer building useful t",
+     "msg": "the next section shows on the first screen: it starts at 104px on a 1024px screen (the hero ends at 210px)",
+     "stop": 0,
+     "crop": "768-01-hero-fill.jpg",
+     "fix": "let the hero fill the first screen alone (min-height: 100svh, less above it): nothing of the next section on load"
+    },
+    {
+     "check": "overlap-text",
+     "sev": "FAIL",
+     "sel": "article#project-abiio > div.project-visual > div.project-window",
+     "text": "",
+     "msg": "lies over the text \"LIVE DEMO / THE STOREFRONT\" (div.project-visual > span.project-index)",
+     "stop": 1,
+     "crop": "768-06-overlap-text.jpg",
+     "fix": "move the box off the text (or the text off the box)"
+    },
+    {
+     "check": "row-gap",
+     "sev": "FAIL",
+     "sel": "section#work > section.project-features:nth-of-type(2) > div.feature-grid > figure.feature-card:nth-of-type(3)",
+     "text": "SCREENSHOT PLACEHOLDER MARKETPLACE marketplace.p",
+     "msg": "fills 49% of its grid row and leaves 51% of it empty on the right",
+     "stop": 5,
+     "crop": "768-12-row-gap.jpg",
+     "fix": "fill the row at this width: span the columns, or stack the split"
+    },
+    {
+     "check": "no-visual",
+     "sev": "FAIL",
+     "sel": "section#skills",
+     "text": "skills",
+     "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+     "stop": 8,
+     "crop": "768-13-no-visual.jpg",
+     "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits"
+    },
+    {
+     "check": "button-styles",
+     "sev": "FAIL",
+     "sel": "(the page)",
+     "text": "",
+     "stop": 0,
+     "msg": "3 button styles on the page: square, outline #252c37 x1 (\"Let's talk ↗\"); pill, outline #e8ebf0 x2 (\"Contact me →\"); square, fill #e8ebf0 x3 (\"View live demo ↗\")",
+     "crop": "768-02-button-styles.jpg",
+     "fix": "one primary and one secondary button: one shape, one height per size, one label size"
+    },
+    {
+     "check": "cta",
+     "sev": "FAIL",
+     "sel": "main > div.page-panel.page-panel--hero > span.dot-grid.dot-grid--top",
+     "text": "",
+     "msg": "the hero has no button (the nav's does not count)",
+     "stop": 0,
+     "crop": "768-03-cta.jpg",
+     "fix": "add the action: a button in the hero, one on every priced item, one in the closing section"
+    },
+    {
+     "check": "cta",
+     "sev": "FAIL",
+     "sel": "section#contact",
+     "text": "contacts",
+     "msg": "the last section before the footer ends with no button",
+     "stop": 10,
+     "crop": "768-17-cta.jpg",
+     "fix": "add the action: a button in the hero, one on every priced item, one in the closing section"
+    },
+    {
+     "check": "heading-scale",
+     "sev": "FAIL",
+     "sel": "article#project-abiio > div.project-details > h3.sweep-title",
+     "text": "ABIIO SHOP",
+     "msg": "an h3 at 29px, as large as the smallest h2 (24px) or larger (and 2 more like it: \"Inside the store.\", \"Intelligent Ube Triage S\")",
+     "stop": 1,
+     "crop": "768-07-heading-scale.jpg",
+     "fix": "size headings by level: the h1 largest, one size per level, each level below the one above"
+    },
+    {
+     "check": "off-grid",
+     "sev": "FAIL",
+     "sel": "header.site-header > a.wordmark > span",
+     "text": ".",
+     "stop": 0,
+     "msg": "left edge at 62.5px, 18.5px off the page margin at 44px (31 elements, like a.wordmark)",
+     "crop": "768-04-off-grid.jpg",
+     "fix": "move it onto the page margin, or the column edge its section uses"
+    },
+    {
+     "check": "off-grid",
+     "sev": "FAIL",
+     "sel": "footer.site-footer.section-shell > a.wordmark > span",
+     "text": ".",
+     "stop": 10,
+     "msg": "left edge at 58px, 14px off the page margin at 44px (31 elements, like a.wordmark)",
+     "crop": "768-18-off-grid.jpg",
+     "fix": "move it onto the page margin, or the column edge its section uses"
+    },
+    {
+     "check": "tilt",
+     "sev": "FAIL",
+     "sel": "section#home > div.hero-visual > figure.profile-card.profile-card--tilted",
+     "text": "PHOTO PLACEHOLDER YOUR PORTRAIT assets/profile.j",
+     "msg": "rotated -8.0° (and 5 more like it: div.project-window, \"watch the checkout do it\", \"a team effort, start to \", div.project-window, ...)",
+     "stop": 0,
+     "crop": "768-05-tilt.jpg",
+     "fix": "set it straight"
+    },
+    {
+     "check": "tilt",
+     "sev": "FAIL",
+     "sel": "article#project-abiio > div.project-details > p.hand-note.hand-note--card",
+     "text": "built this one solo!",
+     "msg": "rotated 3.0° (and 2 more like it: \"hackathon build!\", \"database + profiles = me\")",
+     "stop": 1,
+     "crop": "768-08-tilt.jpg",
+     "fix": "set it straight"
+    },
+    {
+     "check": "section-gaps",
+     "sev": "FAIL",
+     "sel": "section#skills / section#about",
+     "text": "",
+     "stop": 8,
+     "msg": "276px between these sections, +83% against the median 151px of gaps at a change of ground",
+     "crop": "768-14-section-gaps.jpg",
+     "fix": "use one gap between sections (all within 25% of each other)"
+    },
+    {
+     "check": "off-grid",
+     "sev": "WARN",
+     "sel": "section#work > section.project-features:nth-of-type(1) > div.project-features-heading > p.hand-note.hand-note--tour",
+     "text": "watch the checkout do its thing",
+     "stop": 2,
+     "msg": "left edge at 42px, 2px off the page margin at 44px (31 elements, like h3#abiio-features-heading); 2 more in this section off the grid too (p.hand-note.hand-note--tour at 42px, p.hand-note.hand-note--tour at 42px)",
+     "crop": "768-10-off-grid.jpg",
+     "fix": "move it onto the page margin, or the column edge its section uses"
+    },
+    {
+     "check": "off-grid",
+     "sev": "WARN",
+     "sel": "section#about > div.about-grid > div.about-visual > figure.profile-card.profile-card--wide",
+     "text": "PHOTO PLACEHOLDER YOUR PORTRAIT assets/profile_2",
+     "stop": 9,
+     "msg": "left edge at 46px, 2px off the page margin at 44px (31 elements, like a.button.button-outline)",
+     "crop": "768-15-off-grid.jpg",
+     "fix": "move it onto the page margin, or the column edge its section uses"
+    },
+    {
+     "check": "body-size",
+     "sev": "WARN",
+     "sel": "article#project-abiio > div.project-details > p.project-description",
+     "text": "An e-commerce platform I built during my interns",
+     "stop": 1,
+     "msg": "7 of 7 paragraphs of running text are set under 16px (13, 14, 15px)",
+     "crop": "768-09-body-size.jpg",
+     "fix": "set running text at 16px or more"
+    },
+    {
+     "check": "section-gaps",
+     "sev": "WARN",
+     "sel": "section#contact / footer.site-footer.section-shell",
+     "text": "",
+     "stop": 10,
+     "msg": "uneven space at the edge of a band: 27px outside its edge, 140px inside it (the space on either side of a change of ground reads as one gap only when the two match)",
+     "crop": "768-19-section-gaps.jpg",
+     "fix": "use one gap between sections (all within 25% of each other)"
+    },
+    {
+     "check": "photo-set",
+     "sev": "WARN",
+     "sel": "div.about-visual > figure.profile-card.profile-card--wide > div.feature-media.profile-photo > img.feature-screenshot",
+     "text": "profile_2.jpg",
+     "stop": 9,
+     "msg": "12 photographs in more than one look: lightness from 0.28 to 0.98; saturation from 0.04 to 0.78; the odd one out is profile_2.jpg",
+     "crop": "768-16-photo-set.jpg",
+     "fix": "grade the photographs to one look (light, colour, warmth), or replace the odd one out"
+    },
+    {
+     "check": "visual-caption",
+     "sev": "WARN",
+     "sel": "article#project-uberated > div.project-visual.ube-project-visual > span.project-index",
+     "text": "UPLB / NEXTGENAGRIHACKATHON MVP",
+     "msg": "a muted 8px line of 1 row sits 21px under the picture home.png: it reads as a caption: \"UPLB / NEXTGENAGRIHACKATHON MVP\"; no caption or description under any image, render or visual (house rule)",
+     "stop": 3,
+     "crop": "768-11-visual-caption.jpg",
+     "fix": "take the line away: no caption or description under, over or on any image, render or visual; a licence credit goes in one footer line"
+    },
+    {
+     "check": "hero-screen",
+     "sev": "FAIL",
+     "sel": "main > div.page-panel.page-panel--hero",
+     "text": "PHOTO PLACEHOLDER YOUR PORTRAIT assets/p",
+     "msg": "the hero ends at 974px on a 1024px screen, 50px above the fold: it ends at the fold, 1px either way (SR-1)",
+     "fix": "make the hero exactly one screen (height: 100svh, its content fitted inside), never taller or shorter",
+     "rule": "SR-1 T1",
+     "crop": "768-rhythm-01-hero-screen.jpg"
+    },
+    {
+     "check": "hero-screen",
+     "sev": "FAIL",
+     "sel": "section#work",
+     "text": "projects 03 / 03 LIVE DEMO / THE STOREFR",
+     "msg": "50px of the next section shows on the first screen (from 974px on a 1024px screen): nothing below the hero shows at load (SR-1)",
+     "fix": "end the hero at the fold so nothing of the next section shows at load (hero height: 100svh)",
+     "rule": "SR-1 T2",
+     "crop": "768-rhythm-02-hero-screen.jpg"
+    },
+    {
+     "check": "section-height",
+     "sev": "FAIL",
+     "sel": "section#work",
+     "text": "projects 03 / 03 LIVE DEMO / THE STOREFR",
+     "msg": "the section is 5725px tall (5.6 screens), 3677px over two screens (2048px): every section after the hero is one screen or two, 2px either way (SR-2)",
+     "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+     "rule": "SR-2 T-height",
+     "crop": "768-rhythm-03-section-height.jpg"
+    },
+    {
+     "check": "section-height",
+     "sev": "FAIL",
+     "sel": "footer.site-footer.section-shell",
+     "text": "G. Built by Gift. BEAM ME UP ↑ MEDIA",
+     "msg": "the section is 87px tall (0.1 screens), 937px short of one screen (1024px): every section after the hero is one screen or two, 2px either way (SR-2)",
+     "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+     "rule": "SR-2 T-height",
+     "crop": "768-rhythm-04-section-height.jpg"
+    },
+    {
+     "check": "section-height",
+     "sev": "FAIL",
+     "sel": "main > div.page-panel.page-panel--about",
+     "text": "about-me Hello, I’m Gift! I enjoy taking",
+     "msg": "the section is 1537px tall (1.5 screens), 511px short of two screens (2048px): every section after the hero is one screen or two, 2px either way (and 1 more like it: \"skills Laravel PHP React\") (SR-2)",
+     "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+     "rule": "SR-2 T-height",
+     "crop": "768-rhythm-05-section-height.jpg"
+    },
+    {
+     "check": "section-height",
+     "sev": "FAIL",
+     "sel": "section#skills",
+     "text": "skills Laravel PHP React TypeScript Post",
+     "msg": "the section starts at 6699px, 469px above the screen grid (7 x 1024px): sections start on whole screens (SR-2)",
+     "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+     "rule": "SR-2 T-grid",
+     "crop": "768-rhythm-06-section-height.jpg"
+    },
+    {
+     "check": "section-height",
+     "sev": "FAIL",
+     "sel": "main > div.page-panel.page-panel--about",
+     "text": "about-me Hello, I’m Gift! I enjoy taking",
+     "msg": "the section starts at 7567px, 399px below the screen grid (7 x 1024px): sections start on whole screens (SR-2)",
+     "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+     "rule": "SR-2 T-grid",
+     "crop": "768-rhythm-07-section-height.jpg"
+    },
+    {
+     "check": "section-height",
+     "sev": "FAIL",
+     "sel": "footer.site-footer.section-shell",
+     "text": "G. Built by Gift. BEAM ME UP ↑ MEDIA",
+     "msg": "the section starts at 9103px, 113px above the screen grid (9 x 1024px): sections start on whole screens (and 2 more like it: \"PHOTO PLACEHOLDER YOUR P\", \"projects 03 / 03 LIVE DE\") (SR-2)",
+     "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+     "rule": "SR-2 T-grid",
+     "crop": "768-rhythm-08-section-height.jpg"
+    },
+    {
+     "check": "section-height",
+     "sev": "FAIL",
+     "sel": "footer.site-footer.section-shell",
+     "text": "G. Built by Gift. BEAM ME UP ↑ MEDIA",
+     "msg": "the section's content does not fit it: its lowest content ends 59px below its top, past 15px (the section less 72px of bottom padding) (SR-2)",
+     "fix": "fit the content above the section's bottom padding (--padb), or make it two screens (.g2) in two groups",
+     "rule": "SR-2 T-fit",
+     "crop": "768-rhythm-09-section-height.jpg"
+    },
+    {
+     "check": "one-section",
+     "sev": "FAIL",
+     "sel": "h2#skills-heading",
+     "text": "skills",
+     "msg": "the screen at scroll 6144px (stride 6) shows 469px of section 3 and the heading of section 3 whole and the content of 2 sections, over 24px each beside section 2: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+     "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+     "rule": "SR-4 T-views",
+     "crop": "768-rhythm-10-one-section.jpg"
+    },
+    {
+     "check": "one-section",
+     "sev": "FAIL",
+     "sel": "section#skills",
+     "text": "skills Laravel PHP React TypeScript Post",
+     "msg": "the screen at scroll 7168px (stride 7) shows 399px of section 3 and the content of 2 sections, over 24px each beside section 4: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+     "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+     "rule": "SR-4 T-views",
+     "crop": "768-rhythm-11-one-section.jpg"
+    },
+    {
+     "check": "one-section",
+     "sev": "FAIL",
+     "sel": "section#about > div.code-heading.code-heading--inset > h2",
+     "text": "about-me",
+     "msg": "the screen at scroll 6699px (the top of section 3) shows 156px of section 4 and the heading of section 4 whole and the content of 2 sections, over 24px each beside section 3: a screen shows one section (another may peek 8px, 24px WARN) (and 3 more like it: scroll 104px, scroll 8166px, scroll 0px) (SR-4)",
+     "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+     "rule": "SR-4 T-views",
+     "crop": "768-rhythm-12-one-section.jpg"
+    },
+    {
+     "check": "one-section",
+     "sev": "FAIL",
+     "sel": "main > div.page-panel.page-panel--hero",
+     "text": "PHOTO PLACEHOLDER YOUR PORTRAIT assets/p",
+     "msg": "a <div> sits directly in <main>: every part of <main> is a <section> (SR-4)",
+     "fix": "put every block of <main> in a <section>, and give a band its own section instead of a ground inside one",
+     "rule": "SR-4 T-dom",
+     "crop": "768-rhythm-13-one-section.jpg"
+    },
+    {
+     "check": "one-section",
+     "sev": "FAIL",
+     "sel": "main > div.page-panel.page-panel--about",
+     "text": "about-me Hello, I’m Gift! I enjoy taking",
+     "msg": "a <div> sits directly in <main>: every part of <main> is a <section> (SR-4)",
+     "fix": "put every block of <main> in a <section>, and give a band its own section instead of a ground inside one",
+     "rule": "SR-4 T-dom",
+     "crop": "768-rhythm-14-one-section.jpg"
+    },
+    {
+     "check": "one-heading",
+     "sev": "FAIL",
+     "sel": "section#contact > div.code-heading.code-heading--short > h2",
+     "text": "contacts",
+     "msg": "the section holds 2 h2 headings: one per section, first in its .wrap (SR-5)",
+     "fix": "give each section one h2, first in its .wrap, and the hero only its h1",
+     "rule": "SR-5 T1",
+     "crop": "768-rhythm-15-one-heading.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "section#work",
+     "text": "projects 03 / 03 LIVE DEMO / THE STOREFR",
+     "msg": "the content of section 2 runs 42px from the left and 44px from the right (read from its outermost blocks: no .wrap): the margin is 64-120px at 768px (one container, equal margins, 2px either way) (SR-6)",
+     "fix": "use one container on every section and the nav (.wrap): one margin left and right, 64-120px on a desktop, 16-24px on a phone",
+     "rule": "SR-6 T1-margins",
+     "crop": "768-rhythm-16-container-edges.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "header.site-header",
+     "text": "G. Toggle navigation Work About Let's ta",
+     "msg": "the nav's content runs 44px from the left and 44px from the right (read from its outermost blocks: no .wrap): the margin is 64-120px at 768px (one container, equal margins, 2px either way) (and 4 more like it: \"PHOTO PLACEHOLDER YOUR P\", \"skills Laravel PHP React\", \"about-me Hello, I’m Gift\") (SR-6)",
+     "fix": "use one container on every section and the nav (.wrap): one margin left and right, 64-120px on a desktop, 16-24px on a phone",
+     "rule": "SR-6 T1-margins",
+     "crop": "768-rhythm-17-container-edges.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "header.site-header",
+     "text": "G. Toggle navigation Work About Let's ta",
+     "msg": "a <header> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)",
+     "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+     "rule": "SR-6 T1-structure",
+     "crop": "768-rhythm-18-container-edges.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "footer.site-footer.section-shell",
+     "text": "G. Built by Gift. BEAM ME UP ↑ MEDIA",
+     "msg": "a <footer> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (and 8 more like it: \"PHOTO PLACEHOLDER YOUR P\", main > div.page-panel.page-panel--hero > span.dot-grid.dot-grid--top, main > div.page-panel.page-panel--hero > span.dot-grid.dot-grid--bottom) (SR-6)",
+     "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+     "rule": "SR-6 T1-structure",
+     "crop": "768-rhythm-19-container-edges.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "main > div.page-panel.page-panel--hero > span.dot-grid.dot-grid--top",
+     "text": "",
+     "msg": "a box runs 12-108px, outside the container lines of section 1 at 44-724px: full width is for background layers and grounds only (SR-6)",
+     "fix": "keep it inside the container lines (.wrap): full width is for background layers and grounds only",
+     "rule": "SR-6 T2-containment",
+     "crop": "768-rhythm-20-container-edges.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "main > div.page-panel.page-panel--hero > span.dot-grid.dot-grid--bottom",
+     "text": "",
+     "msg": "a box runs 12-108px, outside the container lines of section 1 at 44-724px: full width is for background layers and grounds only (SR-6)",
+     "fix": "keep it inside the container lines (.wrap): full width is for background layers and grounds only",
+     "rule": "SR-6 T2-containment",
+     "crop": "768-rhythm-21-container-edges.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "section#home > div.hero-visual > figure.profile-card.profile-card--tilted > figcaption.profile-name",
+     "text": "GiftMosesPerez",
+     "msg": "1 text block starts on a left line at x 166, 122px from the container's left: text starts on the container's left, or on one split line (x 337, 396, 455) (SR-6)",
+     "fix": "start the text on the container's left, or on the one split line every split shares",
+     "rule": "SR-6 T3-left-lines",
+     "crop": "768-rhythm-22-container-edges.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "section#work > div.code-heading > h2",
+     "text": "projects",
+     "msg": "the h2 starts 84px right of the container's left: every h1 and h2 starts on it, 2px either way (and 7 more like it: x 126, \"skills\", \"about-me\") (SR-6)",
+     "fix": "start the text on the container's left, or on the one split line every split shares",
+     "rule": "SR-6 T3-left-lines",
+     "crop": "768-rhythm-23-container-edges.jpg"
+    },
+    {
+     "check": "row-lines",
+     "sev": "FAIL",
+     "sel": "section#skills > ul.skill-orbs",
+     "text": "Laravel PHP React TypeScript PostgreSQL ",
+     "msg": "a row of 3 items: its first item starts at 143px, the container's left line at 44px; its last item ends at 625px, the container's right line at 724px (2px either way) (SR-7)",
+     "fix": "start the row's first item on the container's left line and end its last on the right line, every item one height",
+     "rule": "SR-7 T-rows",
+     "crop": "768-rhythm-24-row-lines.jpg"
+    }
+   ],
+   "glAsked": 0
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "screens": 13,
+   "held": 0,
+   "errors": [],
+   "findings": [
+    {
+     "check": "no-visual",
+     "sev": "FAIL",
+     "sel": "section#skills",
+     "text": "skills",
+     "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+     "stop": 10,
+     "crop": "390-17-no-visual.jpg",
+     "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits"
+    },
+    {
+     "check": "button-styles",
+     "sev": "FAIL",
+     "sel": "(the page)",
+     "text": "",
+     "stop": 0,
+     "msg": "3 button styles on the page: square, outline #252c37 x1 (\"Toggle navigation\"); pill, outline #e8ebf0 x2 (\"Contact me →\"); square, fill #e8ebf0 x3 (\"View live demo ↗\")",
+     "crop": "390-01-button-styles.jpg",
+     "fix": "one primary and one secondary button: one shape, one height per size, one label size"
+    },
+    {
+     "check": "cta",
+     "sev": "FAIL",
+     "sel": "section#contact",
+     "text": "contacts",
+     "msg": "the last section before the footer ends with no button",
+     "stop": 12,
+     "crop": "390-23-cta.jpg",
+     "fix": "add the action: a button in the hero, one on every priced item, one in the closing section"
+    },
+    {
+     "check": "heading-scale",
+     "sev": "FAIL",
+     "sel": "article#project-abiio > div.project-details > h3.sweep-title",
+     "text": "ABIIO SHOP",
+     "msg": "an h3 at 29px, as large as the smallest h2 (24px) or larger (and 2 more like it: \"Inside the store.\", \"Intelligent Ube Triage S\")",
+     "stop": 1,
+     "crop": "390-09-heading-scale.jpg",
+     "fix": "size headings by level: the h1 largest, one size per level, each level below the one above"
+    },
+    {
+     "check": "off-grid",
+     "sev": "FAIL",
+     "sel": "section#home > div.hero-copy > div.hero-actions > a.button.button-outline:nth-of-type(1)",
+     "text": "CV coming soon",
+     "stop": 0,
+     "msg": "left edge at 27px, 8px off the page margin at 19px (22 elements, like a.wordmark); 3 more in this section off the grid too (p.eyebrow at 27px, h1.sweep-title at 27px, p.hero-intro at 27px)",
+     "crop": "390-02-off-grid.jpg",
+     "fix": "move it onto the page margin, or the column edge its section uses"
+    },
+    {
+     "check": "off-grid",
+     "sev": "FAIL",
+     "sel": "header.site-header > a.wordmark > span",
+     "text": ".",
+     "stop": 0,
+     "msg": "left edge at 37.5px, 18.5px off the page margin at 19px (22 elements, like a.wordmark)",
+     "crop": "390-03-off-grid.jpg",
+     "fix": "move it onto the page margin, or the column edge its section uses"
+    },
+    {
+     "check": "off-grid",
+     "sev": "FAIL",
+     "sel": "section#about > div.about-grid > div.about-copy > p.about-hello",
+     "text": "Hello, I’m Gift!",
+     "stop": 10,
+     "msg": "left edge at 27px, 8px off the page margin at 19px (22 elements, like section#skills); 4 more in this section off the grid too (a.button.button-outline at 27px, figure.profile-card.profile-card--wide at 27px, p:nth-of-type(2) at 27px, p:nth-of-type(3) at 27px)",
+     "crop": "390-18-off-grid.jpg",
+     "fix": "move it onto the page margin, or the column edge its section uses"
+    },
+    {
+     "check": "off-grid",
+     "sev": "FAIL",
+     "sel": "section#contact > div.contact-grid > div.message-box",
+     "text": "Message me here gift-perez gift.perezfs@gmail.co",
+     "stop": 12,
+     "msg": "left edge at 27px, 8px off the page margin at 19px (22 elements, like a.wordmark); 1 more in this section off the grid too (p.contact-intro at 27px)",
+     "crop": "390-24-off-grid.jpg",
+     "fix": "move it onto the page margin, or the column edge its section uses"
+    },
+    {
+     "check": "off-grid",
+     "sev": "FAIL",
+     "sel": "footer.site-footer.section-shell > a.wordmark > span",
+     "text": ".",
+     "stop": 12,
+     "msg": "left edge at 33px, 14px off the page margin at 19px (22 elements, like a.wordmark)",
+     "crop": "390-25-off-grid.jpg",
+     "fix": "move it onto the page margin, or the column edge its section uses"
+    },
+    {
+     "check": "tilt",
+     "sev": "FAIL",
+     "sel": "section#home > div.hero-visual > figure.profile-card.profile-card--tilted",
+     "text": "PHOTO PLACEHOLDER YOUR PORTRAIT assets/profile.j",
+     "msg": "rotated -8.0° (and 5 more like it: div.project-window, \"watch the checkout do it\", \"a team effort, start to \", div.project-window, ...)",
+     "stop": 0,
+     "crop": "390-04-tilt.jpg",
+     "fix": "set it straight"
+    },
+    {
+     "check": "tilt",
+     "sev": "FAIL",
+     "sel": "article#project-abiio > div.project-details > p.hand-note.hand-note--card",
+     "text": "built this one solo.",
+     "msg": "rotated 3.0° (and 2 more like it: \"hackathon build.\", \"database + profiles = me\")",
+     "stop": 1,
+     "crop": "390-10-tilt.jpg",
+     "fix": "set it straight"
+    },
+    {
+     "check": "flush",
+     "sev": "WARN",
+     "sel": "footer.site-footer.section-shell > a.wordmark > span",
+     "text": ".",
+     "msg": "its first line sits 14px under the top edge of footer.site-footer.section-shell, where the ground changes",
+     "stop": 12,
+     "crop": "390-26-flush.jpg",
+     "fix": "give the section its padding at the edge where the ground changes (the closing call keeps a clear gap above the footer)"
+    },
+    {
+     "check": "tap-size",
+     "sev": "WARN",
+     "sel": "header.site-header > a.wordmark",
+     "text": "G.",
+     "msg": "a 25x29px tap target: under the 44px a phone needs",
+     "stop": 0,
+     "crop": "390-05-tap-size.jpg",
+     "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box"
+    },
+    {
+     "check": "tap-size",
+     "sev": "WARN",
+     "sel": "header.site-header > button.menu-toggle",
+     "text": "Toggle navigation",
+     "msg": "a 42x42px tap target: under the 44px a phone needs",
+     "stop": 0,
+     "crop": "390-06-tap-size.jpg",
+     "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box"
+    },
+    {
+     "check": "tap-size",
+     "sev": "WARN",
+     "sel": "div.hero-visual > figure.profile-card.profile-card--tilted > div.profile-links > a.icon-link:nth-of-type(1)",
+     "text": "",
+     "msg": "a 36x36px tap target (and 1 more like it on this screen): under the 44px a phone needs",
+     "stop": 0,
+     "crop": "390-07-tap-size.jpg",
+     "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box"
+    },
+    {
+     "check": "tap-size",
+     "sev": "WARN",
+     "sel": "article#project-abiio > div.project-details > div.project-links > a.button.button-dark",
+     "text": "View live demo ↗",
+     "msg": "a 156x43px tap target: under the 44px a phone needs",
+     "stop": 2,
+     "crop": "390-13-tap-size.jpg",
+     "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box"
+    },
+    {
+     "check": "tap-size",
+     "sev": "WARN",
+     "sel": "article#project-abiio > div.project-details > div.project-links > a.text-link",
+     "text": "Source code ↗",
+     "msg": "a 82x15px tap target: under the 44px a phone needs",
+     "stop": 2,
+     "crop": "390-14-tap-size.jpg",
+     "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box"
+    },
+    {
+     "check": "tap-size",
+     "sev": "WARN",
+     "sel": "div.message-box > ul > li:nth-of-type(1) > a",
+     "text": "gift-perez",
+     "msg": "a 209x32px tap target (and 1 more like it on this screen): under the 44px a phone needs",
+     "stop": 12,
+     "crop": "390-27-tap-size.jpg",
+     "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box"
+    },
+    {
+     "check": "tap-size",
+     "sev": "WARN",
+     "sel": "footer.site-footer.section-shell > a.wordmark",
+     "text": "G.",
+     "msg": "a 18x23px tap target: under the 44px a phone needs",
+     "stop": 12,
+     "crop": "390-28-tap-size.jpg",
+     "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box"
+    },
+    {
+     "check": "tap-size",
+     "sev": "WARN",
+     "sel": "footer.site-footer.section-shell > a:nth-of-type(2)",
+     "text": "BEAM ME UP ↑",
+     "msg": "a 66x12px tap target: under the 44px a phone needs",
+     "stop": 12,
+     "crop": "390-29-tap-size.jpg",
+     "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box"
+    },
+    {
+     "check": "tap-size",
+     "sev": "WARN",
+     "sel": "footer.site-footer.section-shell > div.footer-media > a.icon-link:nth-of-type(1)",
+     "text": "",
+     "msg": "a 24x24px tap target (and 1 more like it on this screen): under the 44px a phone needs",
+     "stop": 12,
+     "crop": "390-30-tap-size.jpg",
+     "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box"
+    },
+    {
+     "check": "off-grid",
+     "sev": "WARN",
+     "sel": "section#work > section.project-features:nth-of-type(1) > div.project-features-heading > p.hand-note.hand-note--tour",
+     "text": "watch the checkout do its thing",
+     "stop": 2,
+     "msg": "left edge at 17px, 2px off the page margin at 19px (22 elements, like h3#abiio-features-heading); 2 more in this section off the grid too (p.hand-note.hand-note--tour at 17px, p.hand-note.hand-note--tour at 17px)",
+     "crop": "390-15-off-grid.jpg",
+     "fix": "move it onto the page margin, or the column edge its section uses"
+    },
+    {
+     "check": "body-size",
+     "sev": "WARN",
+     "sel": "section#home > div.hero-copy > p.hero-intro",
+     "text": "Hey, I’m Gift — a full-stack developer who cares",
+     "stop": 0,
+     "msg": "4 of 4 paragraphs of running text are set under 16px (14, 15px)",
+     "crop": "390-08-body-size.jpg",
+     "fix": "set running text at 16px or more"
+    },
+    {
+     "check": "section-gaps",
+     "sev": "WARN",
+     "sel": "section#skills / section#about",
+     "text": "",
+     "stop": 10,
+     "msg": "234px between these sections, +45% against the median 161px of gaps at a change of ground",
+     "crop": "390-19-section-gaps.jpg",
+     "fix": "use one gap between sections (all within 25% of each other)"
+    },
+    {
+     "check": "section-gaps",
+     "sev": "WARN",
+     "sel": "section#about / section#contact",
+     "text": "",
+     "stop": 11,
+     "msg": "80px between these sections, -35% against the median 124px",
+     "crop": "390-20-section-gaps.jpg",
+     "fix": "use one gap between sections (all within 25% of each other)"
+    },
+    {
+     "check": "section-gaps",
+     "sev": "WARN",
+     "sel": "section#contact / footer.site-footer.section-shell",
+     "text": "",
+     "stop": 12,
+     "msg": "uneven space at the edge of a band: 14px outside its edge, 110px inside it (the space on either side of a change of ground reads as one gap only when the two match)",
+     "crop": "390-31-section-gaps.jpg",
+     "fix": "use one gap between sections (all within 25% of each other)"
+    },
+    {
+     "check": "proximity",
+     "sev": "WARN",
+     "sel": "article#project-abiio > div.project-visual > span.project-index",
+     "text": "LIVE DEMO / THE STOREFRONT",
+     "msg": "touches the picture or panel above it (3px)",
+     "stop": 1,
+     "crop": "390-11-proximity.jpg",
+     "fix": "leave 8px or more between a picture and its caption, and more between rows than inside a row"
+    },
+    {
+     "check": "photo-set",
+     "sev": "WARN",
+     "sel": "div.about-visual > figure.profile-card.profile-card--wide > div.feature-media.profile-photo > img.feature-screenshot",
+     "text": "profile_2.jpg",
+     "stop": 11,
+     "msg": "10 photographs in more than one look: lightness from 0.29 to 0.98; saturation from 0.06 to 0.75; the odd one out is profile_2.jpg",
+     "crop": "390-21-photo-set.jpg",
+     "fix": "grade the photographs to one look (light, colour, warmth), or replace the odd one out"
+    },
+    {
+     "check": "orphan",
+     "sev": "WARN",
+     "sel": "section#about > div.about-grid > div.about-copy > p:nth-of-type(2)",
+     "text": "I enjoy taking a product from the first sketch t",
+     "msg": "its last line holds only \"too.\"",
+     "stop": 11,
+     "crop": "390-22-orphan.jpg",
+     "fix": "rebalance the text (text-wrap: pretty, or a shorter line) so the last line holds more than one short word"
+    },
+    {
+     "check": "photo-weight",
+     "sev": "WARN",
+     "sel": "article#project-uberated > div.project-visual.ube-project-visual > div.project-window > img",
+     "text": "home.png",
+     "msg": "2 photographs are 3x or more wider than drawn on the phone, with no srcset: home.png is 1669px (1763 KB, lazy) for a 313px frame; on a phone it arrives late and its frame shows only its ground until then",
+     "fix": "give each photograph srcset and sizes (a 800px and a 1600px file), or a smaller file: the frame never shows empty",
+     "stop": 4,
+     "crop": "390-16-photo-weight.jpg"
+    },
+    {
+     "check": "visual-caption",
+     "sev": "WARN",
+     "sel": "article#project-abiio > div.project-visual > span.project-index",
+     "text": "LIVE DEMO / THE STOREFRONT",
+     "msg": "a muted 8px line of 1 row sits 4px under the picture home.png: it reads as a caption: \"LIVE DEMO / THE STOREFRONT\"; no caption or description under any image, render or visual (house rule)",
+     "stop": 1,
+     "crop": "390-12-visual-caption.jpg",
+     "fix": "take the line away: no caption or description under, over or on any image, render or visual; a licence credit goes in one footer line"
+    },
+    {
+     "check": "hero-screen",
+     "sev": "FAIL",
+     "sel": "main > div.page-panel.page-panel--hero",
+     "text": "PHOTO PLACEHOLDER YOUR PORTRAIT assets/p",
+     "msg": "the hero ends at 884px on a 844px screen, 40px below the fold: it ends at the fold, 1px either way (SR-1)",
+     "fix": "make the hero exactly one screen (height: 100svh, its content fitted inside), never taller or shorter",
+     "rule": "SR-1 T1",
+     "crop": "390-rhythm-01-hero-screen.jpg"
+    },
+    {
+     "check": "section-height",
+     "sev": "FAIL",
+     "sel": "section#work",
+     "text": "projects 03 / 03 LIVE DEMO / THE STOREFR",
+     "msg": "the section is 6255px tall (7.4 screens), 4567px over two screens (1688px): every section after the hero is one screen or two, 2px either way (SR-2)",
+     "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+     "rule": "SR-2 T-height",
+     "crop": "390-rhythm-02-section-height.jpg"
+    },
+    {
+     "check": "section-height",
+     "sev": "FAIL",
+     "sel": "footer.site-footer.section-shell",
+     "text": "G. © 2026 Gift Moses Perez BEAM ME UP ↑ ",
+     "msg": "the section is 81px tall (0.1 screens), 763px short of one screen (844px): every section after the hero is one screen or two, 2px either way (SR-2)",
+     "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+     "rule": "SR-2 T-height",
+     "crop": "390-rhythm-03-section-height.jpg"
+    },
+    {
+     "check": "section-height",
+     "sev": "FAIL",
+     "sel": "main > div.page-panel.page-panel--about",
+     "text": "about-me Hello, I’m Gift. I enjoy taking",
+     "msg": "the section is 1333px tall (1.6 screens), 355px short of two screens (1688px): every section after the hero is one screen or two, 2px either way (and 1 more like it: \"skills Laravel PHP React\") (SR-2)",
+     "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+     "rule": "SR-2 T-height",
+     "crop": "390-rhythm-04-section-height.jpg"
+    },
+    {
+     "check": "section-height",
+     "sev": "FAIL",
+     "sel": "section#skills",
+     "text": "skills Laravel PHP React TypeScript Post",
+     "msg": "the section starts at 7140px, 388px below the screen grid (8 x 844px): sections start on whole screens (SR-2)",
+     "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+     "rule": "SR-2 T-grid",
+     "crop": "390-rhythm-05-section-height.jpg"
+    },
+    {
+     "check": "section-height",
+     "sev": "FAIL",
+     "sel": "main > div.page-panel.page-panel--about",
+     "text": "about-me Hello, I’m Gift. I enjoy taking",
+     "msg": "the section starts at 7778px, 182px below the screen grid (9 x 844px): sections start on whole screens (SR-2)",
+     "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+     "rule": "SR-2 T-grid",
+     "crop": "390-rhythm-06-section-height.jpg"
+    },
+    {
+     "check": "section-height",
+     "sev": "FAIL",
+     "sel": "footer.site-footer.section-shell",
+     "text": "G. © 2026 Gift Moses Perez BEAM ME UP ↑ ",
+     "msg": "the section starts at 9111px, 173px above the screen grid (11 x 844px): sections start on whole screens (and 2 more like it: \"PHOTO PLACEHOLDER YOUR P\", \"projects 03 / 03 LIVE DE\") (SR-2)",
+     "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+     "rule": "SR-2 T-grid",
+     "crop": "390-rhythm-07-section-height.jpg"
+    },
+    {
+     "check": "section-height",
+     "sev": "FAIL",
+     "sel": "footer.site-footer.section-shell",
+     "text": "G. © 2026 Gift Moses Perez BEAM ME UP ↑ ",
+     "msg": "the section's content does not fit it: its lowest content ends 62px below its top, past 33px (the section less 48px of bottom padding) (SR-2)",
+     "fix": "fit the content above the section's bottom padding (--padb), or make it two screens (.g2) in two groups",
+     "rule": "SR-2 T-fit",
+     "crop": "390-rhythm-08-section-height.jpg"
+    },
+    {
+     "check": "one-section",
+     "sev": "FAIL",
+     "sel": "section#work",
+     "text": "projects 03 / 03 LIVE DEMO / THE STOREFR",
+     "msg": "the screen at scroll 6752px (stride 8) shows 388px of section 2 and the content of 2 sections, over 24px each beside section 3: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+     "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+     "rule": "SR-4 T-views",
+     "crop": "390-rhythm-09-one-section.jpg"
+    },
+    {
+     "check": "one-section",
+     "sev": "FAIL",
+     "sel": "section#about > div.code-heading.code-heading--inset > h2",
+     "text": "about-me",
+     "msg": "the screen at scroll 7140px (the top of section 3) shows 206px of section 4 and the heading of section 4 whole and the content of 2 sections, over 24px each beside section 3: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+     "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+     "rule": "SR-4 T-views",
+     "crop": "390-rhythm-10-one-section.jpg"
+    },
+    {
+     "check": "one-section",
+     "sev": "FAIL",
+     "sel": "section#skills",
+     "text": "skills Laravel PHP React TypeScript Post",
+     "msg": "the screen at scroll 7596px (stride 9) shows 182px of section 3 beside section 4: a screen shows one section (another may peek 8px, 24px WARN) (and 3 more like it: scroll 8348px, scroll 91px, scroll 844px) (SR-4)",
+     "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+     "rule": "SR-4 T-views",
+     "crop": "390-rhythm-11-one-section.jpg"
+    },
+    {
+     "check": "one-section",
+     "sev": "FAIL",
+     "sel": "main > div.page-panel.page-panel--hero",
+     "text": "PHOTO PLACEHOLDER YOUR PORTRAIT assets/p",
+     "msg": "a <div> sits directly in <main>: every part of <main> is a <section> (SR-4)",
+     "fix": "put every block of <main> in a <section>, and give a band its own section instead of a ground inside one",
+     "rule": "SR-4 T-dom",
+     "crop": "390-rhythm-12-one-section.jpg"
+    },
+    {
+     "check": "one-section",
+     "sev": "FAIL",
+     "sel": "main > div.page-panel.page-panel--about",
+     "text": "about-me Hello, I’m Gift. I enjoy taking",
+     "msg": "a <div> sits directly in <main>: every part of <main> is a <section> (SR-4)",
+     "fix": "put every block of <main> in a <section>, and give a band its own section instead of a ground inside one",
+     "rule": "SR-4 T-dom",
+     "crop": "390-rhythm-13-one-section.jpg"
+    },
+    {
+     "check": "one-heading",
+     "sev": "FAIL",
+     "sel": "section#contact > div.code-heading.code-heading--short > h2",
+     "text": "contacts",
+     "msg": "the section holds 2 h2 headings: one per section, first in its .wrap (SR-5)",
+     "fix": "give each section one h2, first in its .wrap, and the hero only its h1",
+     "rule": "SR-5 T1",
+     "crop": "390-rhythm-14-one-heading.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "main > div.page-panel.page-panel--about",
+     "text": "about-me Hello, I’m Gift. I enjoy taking",
+     "msg": "the content of section 4 runs 27px from the left and 27px from the right (read from its outermost blocks: no .wrap): the page's container starts at 19px; the margin is 16-24px at 390px (one container, equal margins, 2px either way) (SR-6)",
+     "fix": "use one container on every section and the nav (.wrap): one margin left and right, 64-120px on a desktop, 16-24px on a phone",
+     "rule": "SR-6 T1-margins",
+     "crop": "390-rhythm-15-container-edges.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "main > div.page-panel.page-panel--hero",
+     "text": "PHOTO PLACEHOLDER YOUR PORTRAIT assets/p",
+     "msg": "the content of section 1 runs 27px from the left and 27px from the right (read from its outermost blocks: no .wrap): the page's container starts at 19px; the margin is 16-24px at 390px (one container, equal margins, 2px either way) (SR-6)",
+     "fix": "use one container on every section and the nav (.wrap): one margin left and right, 64-120px on a desktop, 16-24px on a phone",
+     "rule": "SR-6 T1-margins",
+     "crop": "390-rhythm-16-container-edges.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "header.site-header",
+     "text": "G. Toggle navigation Work About Let's ta",
+     "msg": "a <header> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)",
+     "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+     "rule": "SR-6 T1-structure",
+     "crop": "390-rhythm-17-container-edges.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "footer.site-footer.section-shell",
+     "text": "G. © 2026 Gift Moses Perez BEAM ME UP ↑ ",
+     "msg": "a <footer> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)",
+     "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+     "rule": "SR-6 T1-structure",
+     "crop": "390-rhythm-18-container-edges.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "main > div.page-panel.page-panel--hero",
+     "text": "PHOTO PLACEHOLDER YOUR PORTRAIT assets/p",
+     "msg": "the section needs exactly one in-flow child .wrap (it has 1 in-flow child, 0 .wrap) (and 4 more like it: \"projects 03 / 03 LIVE DE\", \"skills Laravel PHP React\", \"about-me Hello, I’m Gift\") (SR-6)",
+     "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+     "rule": "SR-6 T1-structure",
+     "crop": "390-rhythm-19-container-edges.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "article#project-uberated > div.project-details > p.hand-note.hand-note--card",
+     "text": "hackathon build.",
+     "msg": "1 text block starts on a left line at x 242, 223px from the container's left: text starts on the container's left, or on one split line (x 176, 207, 238) (SR-6)",
+     "fix": "start the text on the container's left, or on the one split line every split shares",
+     "rule": "SR-6 T3-left-lines",
+     "crop": "390-rhythm-20-container-edges.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "article#project-abiio > div.project-details > p.hand-note.hand-note--card",
+     "text": "built this one solo.",
+     "msg": "1 text block starts on a left line at x 233, 214px from the container's left: text starts on the container's left, or on one split line (x 176, 207, 238) (and 10 more like it: x 188, \"projects\", x 85) (SR-6)",
+     "fix": "start the text on the container's left, or on the one split line every split shares",
+     "rule": "SR-6 T3-left-lines",
+     "crop": "390-rhythm-21-container-edges.jpg"
+    },
+    {
+     "check": "container-edges",
+     "sev": "FAIL",
+     "sel": "section#contact > div.contact-grid > div.message-box",
+     "text": "Message me here gift-perez gift.perezfs@",
+     "msg": "a box over half the container wide runs 27-270px, not on the container's lines at 27-363px (SR-6)",
+     "fix": "run the picture or box from the container's left line to its right line, or put it in a row or a split",
+     "rule": "SR-6 T6-right-edges",
+     "crop": "390-rhythm-22-container-edges.jpg"
+    },
+    {
+     "check": "row-lines",
+     "sev": "FAIL",
+     "sel": "section#skills > ul.skill-orbs",
+     "text": "Laravel PHP React TypeScript PostgreSQL ",
+     "msg": "a row of 3 items: its first item starts at 29px, the container's left line at 19px; its last item ends at 361px, the container's right line at 371px (2px either way) (SR-7)",
+     "fix": "start the row's first item on the container's left line and end its last on the right line, every item one height",
+     "rule": "SR-7 T-rows",
+     "crop": "390-rhythm-23-row-lines.jpg"
+    }
+   ],
+   "glAsked": 0
+  }
+ ],
+ "shaders": 0,
+ "reduced": {
+  "screens": 7,
+  "notRead": 0
+ },
+ "hidden": {
+  "screens": 14
+ },
+ "slow": {
+  "stops": 13,
+  "late": 0
+ },
+ "sweep": {
+  "widths": [
+   1280,
+   1152,
+   896
+  ],
+  "errors": [],
+  "findings": []
+ },
+ "narrow": {
+  "width": 320,
+  "height": 640,
+  "errors": [],
+  "findings": [
+   {
+    "check": "fold-cut",
+    "sev": "WARN",
+    "sel": "section#home > div.hero-copy > p.hero-intro",
+    "text": "Hey, I’m Gift — a full-stack developer who cares",
+    "msg": "a line of the hero text is sliced by the bottom of the first screen",
+    "crop": "narrow-320-01-fold-cut.jpg",
+    "width": 320,
+    "fix": "size the hero so the heading ends above the fold, or starts below it"
+   },
+   {
+    "check": "tap-size",
+    "sev": "WARN",
+    "sel": "header.site-header > a.wordmark",
+    "text": "G.",
+    "msg": "a 25x29px tap target: under the 44px a phone needs",
+    "crop": "narrow-320-02-tap-size.jpg",
+    "width": 320,
+    "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box"
+   },
+   {
+    "check": "tap-size",
+    "sev": "WARN",
+    "sel": "header.site-header > button.menu-toggle",
+    "text": "Toggle navigation",
+    "msg": "a 42x42px tap target: under the 44px a phone needs",
+    "crop": "narrow-320-03-tap-size.jpg",
+    "width": 320,
+    "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box"
+   },
+   {
+    "check": "tap-size",
+    "sev": "WARN",
+    "sel": "div.hero-visual > figure.profile-card.profile-card--tilted > div.profile-links > a.icon-link:nth-of-type(1)",
+    "text": "",
+    "msg": "a 36x36px tap target (and 1 more like it on this screen): under the 44px a phone needs",
+    "crop": "narrow-320-04-tap-size.jpg",
+    "width": 320,
+    "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box"
+   },
+   {
+    "check": "tap-size",
+    "sev": "WARN",
+    "sel": "article#project-abiio > div.project-details > div.project-links > a.button.button-dark",
+    "text": "View live demo ↗",
+    "msg": "a 156x43px tap target: under the 44px a phone needs",
+    "crop": "narrow-320-05-tap-size.jpg",
+    "width": 320,
+    "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box"
+   },
+   {
+    "check": "tap-size",
+    "sev": "WARN",
+    "sel": "article#project-abiio > div.project-details > div.project-links > a.text-link",
+    "text": "Source code ↗",
+    "msg": "a 82x15px tap target: under the 44px a phone needs",
+    "crop": "narrow-320-06-tap-size.jpg",
+    "width": 320,
+    "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box"
+   },
+   {
+    "check": "tap-size",
+    "sev": "WARN",
+    "sel": "div.message-box > ul > li:nth-of-type(1) > a",
+    "text": "gift-perez",
+    "msg": "a 209x32px tap target (and 1 more like it on this screen): under the 44px a phone needs",
+    "width": 320,
+    "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box"
+   },
+   {
+    "check": "tap-size",
+    "sev": "WARN",
+    "sel": "footer.site-footer.section-shell > a.wordmark",
+    "text": "G.",
+    "msg": "a 18x23px tap target: under the 44px a phone needs",
+    "width": 320,
+    "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box"
+   },
+   {
+    "check": "tap-size",
+    "sev": "WARN",
+    "sel": "footer.site-footer.section-shell > a:nth-of-type(2)",
+    "text": "BEAM ME UP ↑",
+    "msg": "a 66x12px tap target: under the 44px a phone needs",
+    "width": 320,
+    "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box"
+   },
+   {
+    "check": "tap-size",
+    "sev": "WARN",
+    "sel": "footer.site-footer.section-shell > div.footer-media > a.icon-link:nth-of-type(1)",
+    "text": "",
+    "msg": "a 24x24px tap target (and 1 more like it on this screen): under the 44px a phone needs",
+    "width": 320,
+    "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box"
+   }
+  ]
+ },
+ "counts": {
+  "FAIL": 185,
+  "WARN": 71
+ },
+ "checks": {
+  "assets": "WARN",
+  "shader-lint": "PASS",
+  "gl-fallback": "PASS",
+  "empty-visual": "PASS",
+  "hero-fill": "FAIL",
+  "flush": "WARN",
+  "placeholder": "PASS",
+  "sample-label": "PASS",
+  "caption": "FAIL",
+  "credit-wall": "PASS",
+  "nav": "PASS",
+  "nav-covers": "PASS",
+  "spill": "PASS",
+  "off-viewport": "PASS",
+  "fold-card": "PASS",
+  "hover-spill": "PASS",
+  "overlap-text": "FAIL",
+  "collide": "PASS",
+  "tap-size": "WARN",
+  "row-gap": "FAIL",
+  "cut-text": "PASS",
+  "fold-cut": "FAIL",
+  "marquee": "PASS",
+  "scroll-linked": "PASS",
+  "scroll-reveal": "FAIL",
+  "pinned": "PASS",
+  "loop-pause": "FAIL",
+  "reduced-motion": "PASS",
+  "hidden-content": "PASS",
+  "webgl": "PASS",
+  "no-visual": "FAIL",
+  "text-only": "PASS",
+  "card-visual": "PASS",
+  "hidden-visual": "PASS",
+  "card-family": "PASS",
+  "card-layout": "PASS",
+  "nesting": "PASS",
+  "effect-repeat": "PASS",
+  "ui-fit": "PASS",
+  "ui-centre": "PASS",
+  "dark-ground": "PASS",
+  "button-styles": "FAIL",
+  "button-shape": "PASS",
+  "same-action": "PASS",
+  "button-picture": "PASS",
+  "cta": "FAIL",
+  "pricing-tiers": "PASS",
+  "copy-headline": "WARN",
+  "copy-fact": "PASS",
+  "copy-headings": "FAIL",
+  "copy-buttons": "WARN",
+  "copy-actions": "WARN",
+  "heading-scale": "FAIL",
+  "stagger": "PASS",
+  "top-stagger": "PASS",
+  "off-grid": "FAIL",
+  "col-edge": "WARN",
+  "right-edge": "PASS",
+  "centre-axis": "PASS",
+  "tilt": "FAIL",
+  "contrast": "PASS",
+  "text-contrast": "PASS",
+  "body-size": "WARN",
+  "busy-ground": "PASS",
+  "section-gaps": "FAIL",
+  "proximity": "WARN",
+  "hole": "PASS",
+  "links": "PASS",
+  "forms": "PASS",
+  "photo-upscale": "PASS",
+  "photo-set": "WARN",
+  "photo-credit": "WARN",
+  "nav-family": "PASS",
+  "nav-labels": "WARN",
+  "link-styles": "PASS",
+  "heading-align": "PASS",
+  "label-centre": "PASS",
+  "fake-button": "PASS",
+  "stranded-action": "PASS",
+  "orphan": "WARN",
+  "unit-break": "PASS",
+  "tab-wrap": "PASS",
+  "effects-fit": "PASS",
+  "fade-cut": "PASS",
+  "photo-weight": "WARN",
+  "copy-length": "WARN",
+  "nav-current": "PASS",
+  "progress-bar": "PASS",
+  "photo-repeat": "PASS",
+  "button-contrast": "PASS",
+  "photo-print": "PASS",
+  "grounds": "PASS",
+  "split-align": "PASS",
+  "fact-agree": "PASS",
+  "fold-action": "PASS",
+  "action-count": "PASS",
+  "one-screen": "WARN",
+  "hover": "PASS",
+  "hover-move": "PASS",
+  "product-shown": "PASS",
+  "same-object": "PASS",
+  "font-load": "PASS",
+  "visual-caption": "FAIL",
+  "visual-empty": "PASS",
+  "effect-kind": "PASS",
+  "hero-enter": "WARN",
+  "moment-none": "WARN",
+  "street-number": "PASS",
+  "postcode": "PASS",
+  "coordinates": "PASS",
+  "company-number": "PASS",
+  "phone-number": "PASS",
+  "hero-screen": "FAIL",
+  "section-height": "FAIL",
+  "section-air": "PASS",
+  "one-section": "FAIL",
+  "one-heading": "FAIL",
+  "container-edges": "FAIL",
+  "row-lines": "FAIL",
+  "split-pair": "FAIL",
+  "motion-layer": "PASS",
+  "count-text": "PASS",
+  "loop-cycle": "PASS",
+  "section-tile": "PASS",
+  "empty-area": "WARN",
+  "a11y-name": "PASS",
+  "img-alt": "PASS",
+  "field-label": "PASS",
+  "heading-order": "PASS",
+  "tabindex": "PASS",
+  "focus-ring": "PASS",
+  "focus-visible": "FAIL",
+  "focus-hidden": "PASS",
+  "skip-link": "WARN",
+  "menu-toggle": "PASS",
+  "lang": "PASS",
+  "page-meta": "PASS",
+  "share-meta": "WARN",
+  "action-repeat": "PASS",
+  "map-link": "PASS",
+  "open-now": "PASS",
+  "assumed": "PASS",
+  "run-on": "PASS",
+  "form-fields": "PASS",
+  "form-send": "PASS"
+ }
+}

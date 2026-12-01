@@ -1,0 +1,2044 @@
+/* Fonts are served with the site from assets/fonts/ (Latin subset, from Google Fonts,
+   SIL Open Font License). Manrope, DM Sans and Caveat are variable fonts, so one file
+   covers every weight in the range. */
+@font-face {
+  font-family: "Manrope";
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url("./assets/fonts/manrope.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "DM Sans";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("./assets/fonts/dm-sans.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "DM Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("./assets/fonts/dm-mono-400.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "DM Mono";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("./assets/fonts/dm-mono-500.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Caveat";
+  font-style: normal;
+  font-weight: 500 600;
+  font-display: swap;
+  src: url("./assets/fonts/caveat.woff2") format("woff2");
+}
+
+:root {
+  color-scheme: dark;
+  --paper: #0e1116;
+  --ink: #e8ebf0;
+  --muted: #8f98a6;
+  --line: #252c37;
+  --accent: #f5a524;
+  --accent-rgb: 245 165 36;
+  --panel: #161b23;
+  /* Surfaces and text tones derived from the palette above. */
+  --surface: #12161d;
+  --surface-2: #1b212b;
+  --text-soft: #c1c7d1;
+  --on-ink: var(--paper);
+  --shadow: rgb(0 0 0 / 45%);
+  --panel-shadow: 0 4px 4px 9px rgb(255 255 255 / 3%);
+  --mono: "DM Mono", monospace;
+  --sans: "DM Sans", sans-serif;
+  --display: "Manrope", sans-serif;
+  --hand: "Caveat", cursive;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 84px;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.section-shell,
+.site-header {
+  width: min(1120px, calc(100% - 96px));
+  margin-inline: auto;
+}
+
+.site-header {
+  height: 82px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--line);
+}
+
+.wordmark {
+  font: 800 29px/1 var(--display);
+  letter-spacing: -3px;
+}
+
+.wordmark span {
+  display: inline-block;
+  color: var(--accent);
+}
+
+.wordmark:hover span {
+  animation: dot-bounce 600ms cubic-bezier(0.3, 0, 0.3, 1);
+}
+
+@keyframes dot-bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  35% {
+    transform: translateY(-9px);
+  }
+  60% {
+    transform: translateY(0);
+  }
+  78% {
+    transform: translateY(-3px);
+  }
+}
+
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: 38px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.site-nav a,
+.text-link,
+.site-footer a {
+  transition: color 160ms ease;
+}
+
+.site-nav a:hover,
+.text-link:hover,
+.site-footer a:hover {
+  color: var(--accent);
+}
+
+.nav-contact {
+  padding: 11px 16px;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+}
+
+.nav-contact span {
+  margin-left: 12px;
+}
+
+.menu-toggle {
+  display: none;
+}
+
+.hero {
+  min-height: 640px;
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: clamp(36px, 5vw, 76px);
+  padding-block: 88px 104px;
+}
+
+.hero-copy {
+  position: relative;
+  z-index: 1;
+  padding-bottom: 10px;
+}
+
+.eyebrow,
+.project-label,
+.project-index,
+.project-footnote,
+.site-footer > span,
+.site-footer > a:last-of-type,
+.footer-media > span {
+  font: 500 10px/1.5 var(--mono);
+  letter-spacing: 0.09em;
+}
+
+.eyebrow {
+  margin: 0 0 29px;
+  color: var(--muted);
+}
+
+.status-dot,
+.label-dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin-right: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+  vertical-align: 1px;
+}
+
+.status-dot {
+  box-shadow: 0 0 0 4px rgb(var(--accent-rgb) / 12%);
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+h1,
+h2 {
+  font-family: var(--display);
+  font-weight: 600;
+  letter-spacing: -0.07em;
+}
+
+.hero h1 {
+  max-width: 560px;
+  margin-bottom: 22px;
+  font-size: clamp(36px, 4.2vw, 54px);
+  line-height: 1.04;
+}
+
+
+.hero-intro {
+  max-width: 430px;
+  margin-bottom: 30px;
+  color: var(--text-soft);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.hero-actions,
+.project-links {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+}
+
+.button {
+  min-height: 48px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  padding: 0 18px;
+  border: 1px solid transparent;
+  border-radius: 2px;
+  font-size: 12px;
+  font-weight: 600;
+  transition:
+    background 160ms ease,
+    color 160ms ease,
+    transform 160ms ease;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+}
+
+.button-dark {
+  background: var(--ink);
+  color: var(--on-ink);
+}
+
+.button-dark:hover {
+  background: var(--accent);
+}
+
+.button-light {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.button-light:hover {
+  background: var(--surface);
+}
+
+/* Pill button from the Figma hero / about panels. */
+.button-outline {
+  min-height: 52px;
+  padding: 0 26px;
+  border-color: var(--ink);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink);
+  font-size: 13px;
+}
+
+.button-outline:hover {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.button-outline[aria-disabled="true"] {
+  border-style: dashed;
+  border-color: var(--muted);
+  color: var(--muted);
+  cursor: not-allowed;
+}
+
+.button-outline[aria-disabled="true"]:hover {
+  background: transparent;
+  transform: none;
+}
+
+.text-link {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.text-link span {
+  margin-left: 5px;
+}
+
+.work-section {
+  position: relative;
+  padding-block: 110px 125px;
+}
+
+/* Rounded "page" panels that frame the hero and the about/contact block. */
+.page-panel {
+  position: relative;
+  margin-inline: clamp(0px, 1.6vw, 24px);
+  border-radius: clamp(48px, 18vw, 360px);
+  background: var(--panel);
+  box-shadow: var(--panel-shadow);
+}
+
+.page-panel--hero {
+  margin-top: 22px;
+}
+
+/* Dot grids from the design; size and spacing are set per placement. */
+.dot-grid {
+  --gx: 23px;
+  --gy: 23px;
+  position: absolute;
+  z-index: 1;
+  width: 96px;
+  height: 97px;
+  background: radial-gradient(circle at 2px 2px, var(--muted) 2px, transparent 2.5px) 0 0 /
+    var(--gx) var(--gy);
+  opacity: 0.55;
+  pointer-events: none;
+}
+
+.dot-grid--top {
+  top: 9px;
+  left: 0;
+}
+
+.dot-grid--middle {
+  top: 45.6%;
+  left: 0;
+}
+
+.dot-grid--bottom {
+  bottom: 0;
+  left: 0;
+}
+
+/* "#heading ———" with the swirl mark, used for every section title. */
+.code-heading {
+  max-width: 720px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 56px;
+}
+
+.code-heading--short {
+  max-width: 420px;
+}
+
+.code-heading--inset {
+  margin-left: clamp(0px, 18vw, 240px);
+}
+
+.code-heading h2 {
+  margin: 0;
+  font: 500 clamp(24px, 2.6vw, 32px)/1 var(--mono);
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.code-heading-rule {
+  flex: 1;
+  height: 1px;
+  background: var(--accent);
+}
+
+/* The small bow before each section heading (matches the gift reveal's bow). */
+.bow-mark {
+  flex: none;
+  width: 66px;
+  height: 42px;
+  color: var(--accent);
+}
+
+.code-heading .section-aside {
+  margin: 0;
+}
+
+.accent {
+  color: var(--accent);
+}
+
+.section-aside {
+  margin-bottom: 6px;
+  color: var(--muted);
+  font: 11px var(--mono);
+}
+
+.rails {
+  position: absolute;
+  top: 130px;
+  right: -130px;
+  display: none;
+  width: 95px;
+  height: 958px;
+  color: var(--muted);
+  opacity: 0.45;
+  pointer-events: none;
+}
+
+@media (min-width: 1420px) {
+  .rails {
+    display: block;
+  }
+}
+
+/* Skills: round chips over a soft accent glow. */
+.skills-section {
+  position: relative;
+  isolation: isolate;
+  padding-block: 10px 130px;
+}
+
+.skills-section::before {
+  position: absolute;
+  z-index: -1;
+  inset: -30% 6% 0;
+  background: radial-gradient(ellipse at 50% 55%, rgb(var(--accent-rgb) / 9%), transparent 62%);
+  content: "";
+}
+
+.skill-orbs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 34px;
+  margin: 0;
+  padding: 0 clamp(0px, 9vw, 130px);
+  list-style: none;
+}
+
+.skill-orbs li {
+  width: 138px;
+  aspect-ratio: 138 / 132;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px;
+  border-radius: 50%;
+  background: var(--ink);
+  color: var(--paper);
+  font: 500 11px/1.2 var(--mono);
+  text-align: center;
+  transition:
+    background 160ms ease,
+    color 160ms ease,
+    transform 160ms ease;
+}
+
+/* On hover the chip takes its brand colour (set per skill in index.html). */
+.skill-orbs li:hover {
+  background: var(--brand, var(--accent));
+  color: var(--on-brand, var(--paper));
+  transform: translateY(-3px);
+}
+
+/* Brand logo: inline SVG in index.html, filled with the chip's text colour. */
+.skill-logo {
+  width: 38px;
+  height: 38px;
+  flex: none;
+  fill: currentColor;
+}
+
+/* Profile card (photo slot, shade, icons, name) from the Figma "Card" component. */
+.hero-visual {
+  display: grid;
+  place-items: center;
+}
+
+.profile-card {
+  width: 100%;
+  position: relative;
+  aspect-ratio: 937 / 672;
+  margin: 0;
+  overflow: hidden;
+  border: 2px solid rgb(var(--accent-rgb) / 35%);
+  border-radius: clamp(28px, 4vw, 59px);
+  background: var(--surface-2);
+  box-shadow: 0 22px 55px var(--shadow);
+}
+
+.profile-card--tilted {
+  transform: rotate(-8deg);
+  transition: transform 250ms ease;
+}
+
+.profile-card--tilted:hover {
+  transform: rotate(-5deg) translateY(-4px);
+}
+
+.profile-card--wide {
+  aspect-ratio: 846.5 / 489.4;
+}
+
+.feature-media.profile-photo {
+  position: absolute;
+  inset: 0;
+  aspect-ratio: auto;
+}
+
+/* Keep the head in frame when the card is wider than the photo. */
+.profile-photo .feature-screenshot {
+  object-position: center top;
+}
+
+/* The About photo (profile_2.jpg) is already cropped to this card's shape. */
+.profile-card--wide .profile-photo .feature-screenshot {
+  object-position: center;
+}
+
+.profile-photo .feature-placeholder {
+  align-items: flex-end;
+  padding-right: 9%;
+  text-align: right;
+}
+
+.profile-shade {
+  position: absolute;
+  inset: -0.4% 38.6% -1.1% 0;
+  background: url("./assets/ui/card-shade.svg") 0 0 / 100% 100% no-repeat;
+  opacity: 0.35;
+  pointer-events: none;
+}
+
+.profile-links {
+  position: absolute;
+  top: 6%;
+  left: 4.5%;
+  z-index: 1;
+  display: flex;
+  gap: 6px;
+}
+
+.profile-dots {
+  position: absolute;
+  top: 18.4%;
+  left: 11.3%;
+  width: 8.3%;
+  aspect-ratio: 78.2 / 17;
+  color: var(--muted);
+}
+
+/* Bottom-left, where the photo is background rather than face/shoulders. */
+.profile-name {
+  position: absolute;
+  bottom: 9%;
+  left: 5%;
+  color: var(--accent);
+  font: 600 clamp(20px, 2.4vw, 34px)/1 var(--display);
+  letter-spacing: -0.05em;
+}
+
+/* Icons <use> the shapes in the sprite at the top of index.html and take the text colour. */
+.icon-sprite {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+  /* The swirl's fade gradient lives here, so its currentColor comes from this element. */
+  color: var(--ink);
+}
+
+.icon {
+  display: inline-block;
+  flex: none;
+  width: 32px;
+  height: 32px;
+}
+
+.icon-link {
+  display: inline-flex;
+  color: var(--ink);
+  transition: color 160ms ease;
+}
+
+.icon-link:hover {
+  color: var(--accent);
+}
+
+.section-aside span {
+  padding-inline: 4px;
+  color: var(--accent);
+}
+
+.project-card {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  min-height: 430px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.project-visual {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 430px;
+  overflow: hidden;
+  background: var(--surface-2);
+}
+
+.project-visual::before,
+.project-visual::after {
+  position: absolute;
+  width: 380px;
+  height: 380px;
+  border: 1px solid color-mix(in srgb, var(--ink) 10%, transparent);
+  border-radius: 50%;
+  content: "";
+}
+
+.project-visual::after {
+  width: 480px;
+  height: 280px;
+  transform: rotate(-28deg);
+}
+
+.project-window {
+  z-index: 1;
+  width: 76%;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  background: #fff;
+  box-shadow: 0 22px 50px var(--shadow);
+  transform: rotate(-2deg);
+  transition: transform 250ms ease;
+}
+
+.project-window img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.project-card:hover .project-window {
+  transform: rotate(0) translateY(-4px);
+}
+
+.project-index {
+  position: absolute;
+  bottom: 17px;
+  left: 19px;
+  color: var(--muted);
+  font-size: 8px;
+}
+
+.project-card--ube .project-visual {
+  background: var(--surface-2);
+}
+
+.project-card--ube .project-visual::before,
+.project-card--ube .project-visual::after {
+  display: none;
+}
+
+.project-card--ube .project-window {
+  width: 90%;
+  transform: none;
+}
+
+.project-card--ube .project-index {
+  color: var(--muted);
+}
+
+.project-features + .project-card {
+  margin-top: 66px;
+}
+
+.project-card--iskonek .project-window {
+  padding: clamp(28px, 5vw, 48px) clamp(22px, 4vw, 40px);
+}
+
+.project-note {
+  color: var(--muted);
+  font: 10px var(--mono);
+  letter-spacing: 0.06em;
+}
+
+.project-features {
+  margin-top: 66px;
+  padding-top: 38px;
+  border-top: 1px solid var(--line);
+}
+
+.project-features-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 25px;
+}
+
+.project-features-heading .eyebrow {
+  margin-bottom: 10px;
+}
+
+.project-features-heading h3 {
+  margin: 0;
+  font: 600 clamp(28px, 3.5vw, 40px)/1.08 var(--display);
+  letter-spacing: -0.06em;
+}
+
+.features-instructions {
+  max-width: 290px;
+  margin: 0 0 3px;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.feature-card {
+  min-width: 0;
+  margin: 0;
+  border: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.feature-media {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 1.5;
+  background: var(--surface-2);
+}
+
+.feature-placeholder {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 18px;
+  background:
+    radial-gradient(ellipse at 50% 40%, rgb(var(--accent-rgb) / 10%), transparent 58%),
+    var(--surface-2);
+  color: var(--ink);
+  text-align: center;
+  transition: opacity 180ms ease;
+}
+
+.feature-placeholder > span {
+  color: var(--muted);
+  font: 8px var(--mono);
+  letter-spacing: 0.1em;
+}
+
+.feature-placeholder strong {
+  font: 600 clamp(16px, 2vw, 22px)/1.1 var(--display);
+  letter-spacing: -0.04em;
+}
+
+.feature-placeholder code {
+  color: var(--muted);
+  font: 9px var(--mono);
+  overflow-wrap: anywhere;
+}
+
+.feature-screenshot {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 180ms ease;
+}
+
+.feature-media.has-screenshot .feature-placeholder {
+  opacity: 0;
+}
+
+.feature-media.has-screenshot .feature-screenshot {
+  opacity: 1;
+}
+
+.feature-caption {
+  display: grid;
+  grid-template-columns: 24px minmax(0, 1fr);
+  gap: 9px;
+  min-height: 77px;
+  padding: 13px 14px;
+  border-top: 1px solid var(--line);
+}
+
+.feature-caption > span {
+  color: var(--accent);
+  font: 9px var(--mono);
+}
+
+.feature-caption h4 {
+  margin: 0 0 5px;
+  font: 600 13px var(--sans);
+}
+
+.feature-caption p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+/* Handwritten margin notes */
+.hand-note {
+  margin: 0;
+  color: var(--accent);
+  font: 600 22px/1.05 var(--hand);
+  letter-spacing: 0;
+  transform: rotate(-4deg);
+}
+
+.hand-arrow {
+  display: block;
+  width: 46px;
+  height: 34px;
+  margin-top: 2px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.project-details {
+  position: relative;
+}
+
+.hand-note--card {
+  position: absolute;
+  top: clamp(22px, 3.4vw, 40px);
+  right: clamp(22px, 3.4vw, 40px);
+  max-width: 190px;
+  text-align: right;
+  transform: rotate(3deg);
+}
+
+.hand-note--card .hand-arrow {
+  margin-left: auto;
+  margin-right: 70px;
+}
+
+.hand-note--tour {
+  align-self: flex-end;
+  margin-bottom: -6px;
+  padding-right: 6px;
+}
+
+.hand-note--tour .hand-arrow {
+  margin-left: 8px;
+}
+
+@media (max-width: 850px) {
+  .hand-note--tour {
+    align-self: flex-start;
+  }
+}
+
+@media (max-width: 560px) {
+  .hand-note {
+    font-size: 19px;
+  }
+
+  .hand-note--card {
+    position: static;
+    align-self: flex-end;
+    margin: -8px 0 4px;
+  }
+}
+
+/* Bento layout: the walkthrough video takes two-thirds of the row at a full 16:9,
+   and the two stills stack beside it, stretching to match its height. */
+.feature-grid--bento {
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+}
+
+.feature-grid--bento .feature-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.feature-grid--bento .feature-media {
+  flex: 1;
+  min-height: 140px;
+  aspect-ratio: auto;
+}
+
+.feature-grid--bento .feature-card:not(.feature-card--featured) .feature-screenshot {
+  object-position: top center;
+}
+
+.feature-grid--bento .feature-card--featured {
+  grid-column: 1;
+  grid-row: 1 / span 2;
+}
+
+.feature-grid--bento .feature-card--featured .feature-media {
+  flex: none;
+  aspect-ratio: 16 / 9;
+}
+
+.feature-card--featured {
+  border-top: 2px solid var(--accent);
+}
+
+.feature-card--featured .feature-caption h4 {
+  font-size: 15px;
+}
+
+.feature-card--featured .feature-caption p {
+  font-size: 11px;
+}
+
+.feature-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 9px;
+  border: 1px solid var(--line);
+  background: color-mix(in srgb, var(--paper) 92%, transparent);
+  color: var(--ink);
+  font: 8px var(--mono);
+  letter-spacing: 0.12em;
+}
+
+.feature-badge i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+  animation: badge-pulse 1.8s ease-out infinite;
+}
+
+@keyframes badge-pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgb(var(--accent-rgb) / 45%);
+  }
+  100% {
+    box-shadow: 0 0 0 7px rgb(var(--accent-rgb) / 0%);
+  }
+}
+
+.feature-progress {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 2;
+  height: 2px;
+  background: var(--accent);
+  opacity: 0;
+  transform: scaleX(0);
+  transform-origin: left center;
+}
+
+.feature-media.has-screenshot.is-autoplay .feature-progress {
+  opacity: 1;
+}
+
+@media (max-width: 850px) {
+  .feature-grid--bento {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .feature-grid--bento .feature-card--featured {
+    order: -1;
+    grid-column: 1 / -1;
+    grid-row: auto;
+  }
+
+  .feature-grid--bento .feature-media {
+    flex: none;
+    aspect-ratio: 1.5;
+  }
+
+  .feature-grid--bento .feature-card--featured .feature-media {
+    aspect-ratio: 16 / 9;
+  }
+}
+
+@media (max-width: 560px) {
+  .feature-grid--bento {
+    grid-template-columns: 1fr;
+  }
+}
+
+.project-details {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: clamp(28px, 5vw, 58px);
+}
+
+.project-label {
+  color: var(--muted);
+  font-size: 9px;
+}
+
+.label-dot {
+  width: 6px;
+  height: 6px;
+}
+
+.project-details h3 {
+  /* Only as wide as the name, so the highlight starts when the cursor reaches the text. */
+  width: fit-content;
+  margin: 25px 0 13px;
+  font: 700 clamp(29px, 3.2vw, 41px)/1 var(--display);
+  letter-spacing: -0.06em;
+}
+
+.project-description {
+  max-width: 390px;
+  margin-bottom: 21px;
+  color: var(--text-soft);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.project-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-bottom: 27px;
+}
+
+.project-stack span {
+  padding: 7px 9px;
+  border: 1px solid var(--line);
+  color: var(--text-soft);
+  font: 10px var(--mono);
+}
+
+.project-links {
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.project-links .button {
+  min-height: 43px;
+}
+
+.project-links .text-link {
+  font-size: 11px;
+}
+
+.project-footnote {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  margin-top: auto;
+  padding-top: 23px;
+  color: var(--muted);
+  font-size: 8px;
+}
+
+.project-footnote span:first-child {
+  color: var(--accent);
+}
+
+.page-panel--about {
+  padding-bottom: 30px;
+}
+
+.about-section {
+  padding-block: 110px 70px;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 56px;
+}
+
+.about-copy > p {
+  margin-bottom: 19px;
+  color: var(--text-soft);
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+.about-copy > .about-hello {
+  color: var(--ink);
+  font: 600 18px var(--display);
+  letter-spacing: -0.03em;
+}
+
+.about-copy .button {
+  margin-top: 16px;
+}
+
+.about-visual {
+  position: relative;
+}
+
+.dot-grid--about-top {
+  --gx: 31.5px;
+  --gy: 25px;
+  top: 3%;
+  right: 13%;
+  width: 131px;
+  height: 105px;
+}
+
+.dot-grid--about-bottom {
+  --gx: 39.25px;
+  --gy: 22px;
+  top: 57%;
+  right: 3%;
+  width: 162px;
+  height: 70px;
+}
+
+.about-rule {
+  position: absolute;
+  bottom: 0;
+  left: 36%;
+  width: 50%;
+  height: 1px;
+  background: var(--accent);
+}
+
+.contact-section {
+  padding-block: 50px 110px;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 48px;
+  padding-left: clamp(0px, 10vw, 120px);
+}
+
+.contact-intro {
+  max-width: 620px;
+  margin: 0;
+  color: var(--text-soft);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.message-box {
+  display: grid;
+  gap: 16px;
+  padding: 16px;
+  border: 1px solid var(--muted);
+}
+
+.message-box p {
+  margin: 0;
+  font: 600 14px var(--sans);
+}
+
+.message-box ul {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.message-box a {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--text-soft);
+  font: 13px var(--mono);
+  transition: color 160ms ease;
+}
+
+.message-box a:hover {
+  color: var(--accent);
+}
+
+.site-footer {
+  min-height: 87px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  color: var(--muted);
+}
+
+.site-footer .wordmark {
+  color: var(--ink);
+  font-size: 23px;
+}
+
+.site-footer > span,
+.site-footer > a:last-of-type,
+.footer-media > span {
+  font-size: 8px;
+}
+
+.footer-media {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.footer-media .icon {
+  width: 24px;
+  height: 24px;
+}
+
+@media (max-width: 850px) {
+  .section-shell,
+  .site-header {
+    width: min(100% - 52px, 680px);
+  }
+
+  .page-panel {
+    border-radius: 48px;
+  }
+
+  .dot-grid--middle {
+    display: none;
+  }
+
+  .hero {
+    min-height: initial;
+    grid-template-columns: 1fr;
+    padding-block: 70px 75px;
+  }
+
+  .hero-visual {
+    width: min(520px, 92%);
+    margin-inline: auto;
+  }
+
+  .hero-copy {
+    max-width: 620px;
+  }
+
+  .code-heading--inset {
+    margin-left: 0;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding-left: 0;
+  }
+
+  .message-box {
+    width: fit-content;
+  }
+
+  .project-card {
+    grid-template-columns: 1fr;
+  }
+
+  .project-visual {
+    min-height: 380px;
+  }
+
+  .project-window {
+    width: min(440px, 76%);
+  }
+
+  .project-features-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .feature-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .project-details {
+    min-height: 365px;
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+  .about-copy {
+    max-width: 600px;
+  }
+}
+
+@media (max-width: 560px) {
+  .section-shell,
+  .site-header {
+    width: calc(100% - 38px);
+  }
+
+  .site-header {
+    height: 69px;
+  }
+
+  .menu-toggle {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    border: 1px solid var(--line);
+    background: transparent;
+  }
+
+  .menu-toggle > span:not(.sr-only) {
+    width: 15px;
+    height: 1px;
+    background: var(--ink);
+  }
+
+  .site-nav {
+    position: absolute;
+    z-index: 5;
+    top: 69px;
+    left: 0;
+    right: 0;
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 10px 19px 16px;
+    border-bottom: 1px solid var(--line);
+    background: var(--paper);
+  }
+
+  .site-nav.is-open {
+    display: flex;
+  }
+
+  .site-nav a {
+    padding: 13px 0;
+  }
+
+  .nav-contact {
+    width: fit-content;
+    margin-top: 6px;
+    padding: 10px 12px !important;
+  }
+
+  .hero {
+    padding-block: 65px 76px;
+  }
+
+  .hero .eyebrow {
+    margin-bottom: 22px;
+    font-size: 8px;
+  }
+
+  .hero h1 {
+    font-size: clamp(32px, 9vw, 42px);
+  }
+
+  .page-panel {
+    margin-inline: 8px;
+    border-radius: 32px;
+  }
+
+  .dot-grid--top,
+  .dot-grid--bottom {
+    display: none;
+  }
+
+  .hero-actions {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .code-heading {
+    margin-bottom: 36px;
+  }
+
+  .bow-mark {
+    width: 50px;
+    height: 32px;
+  }
+
+  .skill-orbs {
+    gap: 16px;
+    padding: 0;
+  }
+
+  .skill-orbs li {
+    width: 100px;
+    gap: 6px;
+    font-size: 9px;
+  }
+
+  .skill-logo {
+    width: 26px;
+    height: 26px;
+  }
+
+  .hero-intro {
+    font-size: 14px;
+  }
+
+  .work-section {
+    padding-block: 75px 85px;
+  }
+
+  .project-visual {
+    min-height: 310px;
+  }
+
+  .project-window {
+    width: 82%;
+  }
+
+  .feature-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-details {
+    min-height: 390px;
+    padding: 29px 23px;
+  }
+
+  .project-description {
+    font-size: 12px;
+  }
+
+  .about-section {
+    padding-block: 78px 50px;
+  }
+
+  .contact-section {
+    padding-block: 30px 80px;
+  }
+
+  .site-footer {
+    min-height: 80px;
+    flex-wrap: wrap;
+    gap: 9px 16px;
+    padding-block: 18px;
+  }
+
+  .site-footer > span:first-of-type {
+    order: 2;
+    width: calc(100% - 55px);
+  }
+
+  .site-footer > a:last-of-type {
+    margin-left: auto;
+  }
+}
+
+/* Custom cursor (created by script.js on mouse/trackpad devices only).
+   .cursor is one blend group: its dots merge first, then the whole shape blends with
+   the page, so overlapping trail dots don't cancel each other out. White + difference
+   inverts the colours underneath. */
+.has-custom-cursor,
+.has-custom-cursor * {
+  cursor: none;
+}
+
+/* Over pictures the dots fade out (no "x-ray"), so bring back the normal cursor there. */
+.has-custom-cursor :is(img, video, .project-window, .feature-media, .profile-card),
+.has-custom-cursor :is(.project-window, .feature-media, .profile-card) * {
+  cursor: auto;
+}
+
+.has-custom-cursor .profile-card a {
+  cursor: pointer;
+}
+
+.cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  width: 0;
+  height: 0;
+  mix-blend-mode: difference;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 200ms ease;
+}
+
+.cursor.is-visible {
+  opacity: 1;
+}
+
+.cursor.is-over-media {
+  opacity: 0;
+}
+
+.cursor-dot,
+.cursor-trail {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.cursor-trail {
+  border-radius: 50%;
+  background: #fff;
+}
+
+/* The main dot moves via .cursor-dot and changes size via ::before, so the size
+   transition never lags the movement. */
+.cursor-dot::before {
+  position: absolute;
+  top: -11px;
+  left: -11px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #fff;
+  content: "";
+  transition: transform 220ms cubic-bezier(0.3, 0, 0.3, 1);
+}
+
+.cursor.is-hovering .cursor-dot::before {
+  transform: scale(2.6);
+}
+
+.cursor.is-pressed .cursor-dot::before {
+  transform: scale(0.8);
+}
+
+.cursor.is-hovering.is-pressed .cursor-dot::before {
+  transform: scale(2.2);
+}
+
+/* Title highlight (main title and project names): script.js adds .sweep-title and wraps
+   each word in .title-word with its position (--i).
+   On hover an amber band sweeps across the words left to right, and the text turns dark
+   so it stays readable on the amber. Moving off sweeps it back out, right to left. */
+.title-word {
+  /* 1px overlap into the next word hides hairline seams between the bands. */
+  margin-right: -1px;
+  padding-right: 1px;
+  background: linear-gradient(var(--accent), var(--accent)) no-repeat 0 0 / 0% 100%;
+  transition:
+    background-size 200ms cubic-bezier(0.3, 0, 0.3, 1) calc((var(--words) - 1 - var(--i)) * 25ms),
+    color 120ms ease calc((var(--words) - 1 - var(--i)) * 25ms);
+}
+
+/* Text sits on a positioned layer, which paints after all the (unpositioned) bands. */
+.title-word > span {
+  position: relative;
+  z-index: 1;
+}
+
+.sweep-title:hover .title-word {
+  background-size: 100% 100%;
+  color: var(--paper);
+  transition:
+    background-size 240ms cubic-bezier(0.3, 0, 0.3, 1) calc(var(--i) * 45ms),
+    color 120ms ease calc(var(--i) * 45ms + 90ms);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
+
+/* Gift reveal ------------------------------------------------------------------------
+   A wrapped gift covers the page on the first visit of a browser session. The inline
+   script in <head> adds .gift-pending to <html> before the first paint; script.js opens it
+   by itself a moment later, then removes the class and the overlay.
+   On load the ribbon and bow draw themselves in (0–0.9s). Then .is-opening: the bow
+   undraws (0–0.45s), the ribbon slides away (0.2–0.8s) and the panels part (0.65–1.55s). */
+.gift {
+  display: none;
+}
+
+/* Scroll stays locked until unwrapping starts. Unlocking then (not at the end) lets the
+   scrollbar appear while the panels still hide the page, so its small layout shift is unseen. */
+html.gift-pending:not(.gift-opening) {
+  overflow: hidden;
+}
+
+.gift-pending .gift {
+  --band: clamp(12px, 1.1vw, 16px);
+  --bow-w: clamp(210px, 22vw, 320px);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.76, 0, 0.24, 1);
+  position: fixed;
+  inset: 0;
+  z-index: 900;
+  display: block;
+  overflow: hidden;
+}
+
+/* Amber light that shows through the gap as the panels part. */
+.gift::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 24% 70% at 50% 50%, rgb(var(--accent-rgb) / 30%), transparent 70%);
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Panels: each half shows its own side of one full-width sheet, so the dot grid lines up. */
+.gift-half {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  z-index: 1;
+  width: 50%;
+  overflow: hidden;
+  transition: transform 900ms var(--ease-in-out) 650ms;
+}
+
+.gift-half--left {
+  left: 0;
+}
+
+.gift-half--right {
+  right: 0;
+}
+
+/* The inner edges light up amber as the panels part. */
+.gift-half::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: var(--accent);
+  opacity: 0;
+  transition: opacity 200ms ease 650ms;
+}
+
+.gift-half--left::after {
+  right: 0;
+}
+
+.gift-half--right::after {
+  left: 0;
+}
+
+.gift-sheet {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 200%;
+  background:
+    radial-gradient(ellipse 50% 45% at 50% 50%, rgb(var(--accent-rgb) / 7%), transparent 70%),
+    radial-gradient(circle at 2px 2px, rgb(143 152 166 / 22%) 1.2px, transparent 1.7px) 0 0 / 23px 23px,
+    var(--paper);
+}
+
+.gift-half--left .gift-sheet {
+  left: 0;
+}
+
+.gift-half--right .gift-sheet {
+  right: 0;
+}
+
+/* Ribbon: a thin outlined band in four pieces that meet under the bow. Each piece grows
+   out from the centre on load. */
+.gift-ribbon {
+  position: absolute;
+  z-index: 2;
+  background: rgb(var(--accent-rgb) / 10%);
+}
+
+.gift-ribbon--top,
+.gift-ribbon--bottom {
+  left: 50%;
+  width: var(--band);
+  height: 50%;
+  margin-left: calc(var(--band) / -2);
+  border-inline: 1px solid var(--accent);
+  animation: gift-grow-y 700ms var(--ease-out) both;
+}
+
+.gift-ribbon--top {
+  top: 0;
+  transform-origin: 50% 100%;
+}
+
+.gift-ribbon--bottom {
+  top: 50%;
+  transform-origin: 50% 0;
+}
+
+.gift-ribbon--left,
+.gift-ribbon--right {
+  top: 50%;
+  width: 50%;
+  height: var(--band);
+  margin-top: calc(var(--band) / -2);
+  border-block: 1px solid var(--accent);
+  animation: gift-grow-x 700ms var(--ease-out) 80ms both;
+}
+
+.gift-ribbon--left {
+  left: 0;
+  transform-origin: 100% 50%;
+}
+
+.gift-ribbon--right {
+  left: 50%;
+  transform-origin: 0 50%;
+}
+
+@keyframes gift-grow-y {
+  from {
+    transform: scaleY(0);
+  }
+}
+
+@keyframes gift-grow-x {
+  from {
+    transform: scaleX(0);
+  }
+}
+
+/* Bow: line drawing that draws itself in, with the "G" knot popping in last. The loops are
+   filled with a dark tint so the ribbon lines don't show through them. */
+.gift-bow {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 3;
+  width: var(--bow-w);
+  height: auto;
+  overflow: visible;
+  transform: translate(-50%, -50%);
+}
+
+.bow-stroke,
+.bow-fold {
+  stroke: var(--accent);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+}
+
+.bow-stroke {
+  fill: #1c1a15;
+  fill-opacity: 0;
+  stroke-width: 2;
+  animation: bow-draw 750ms var(--ease-out) 200ms forwards;
+}
+
+.bow-fold {
+  fill: none;
+  stroke-opacity: 0.45;
+  stroke-width: 1.5;
+  animation: bow-draw 600ms var(--ease-out) 450ms forwards;
+}
+
+.bow-knot {
+  transform-box: fill-box;
+  transform-origin: center;
+  transform: scale(0);
+  animation: bow-knot-in 450ms cubic-bezier(0.34, 1.56, 0.64, 1) 600ms forwards;
+}
+
+.bow-knot rect {
+  fill: var(--accent);
+}
+
+.bow-knot text {
+  fill: var(--paper);
+  font: 800 15px var(--display);
+}
+
+@keyframes bow-draw {
+  to {
+    stroke-dashoffset: 0;
+    fill-opacity: 1;
+  }
+}
+
+@keyframes bow-knot-in {
+  to {
+    transform: scale(1);
+  }
+}
+
+/* Corner labels, in the same mono style as the site's section labels. */
+.gift-label {
+  position: absolute;
+  z-index: 4;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  color: var(--muted);
+  font: 500 11px/1 var(--mono);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  animation: gift-label-in 600ms var(--ease-out) 300ms both;
+}
+
+.gift-label--tl,
+.gift-label--tr {
+  top: clamp(22px, 4vh, 40px);
+}
+
+.gift-label--bl,
+.gift-label--br {
+  bottom: clamp(22px, 4vh, 40px);
+}
+
+.gift-label--tl,
+.gift-label--bl {
+  left: clamp(20px, 4vw, 48px);
+}
+
+.gift-label--tr,
+.gift-label--br {
+  right: clamp(20px, 4vw, 48px);
+}
+
+.gift-label--tl {
+  color: var(--ink);
+}
+
+.gift-label-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 4px rgb(var(--accent-rgb) / 12%);
+}
+
+@keyframes gift-label-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+
+/* ---- Unwrapping ---- */
+.gift.is-opening .bow-stroke,
+.gift.is-opening .bow-fold {
+  animation: bow-undraw 420ms var(--ease-in-out) forwards;
+}
+
+.gift.is-opening .bow-knot {
+  animation: bow-knot-out 380ms var(--ease-in-out) forwards;
+}
+
+.gift.is-opening .gift-label {
+  animation: gift-label-out 250ms ease forwards;
+}
+
+.gift.is-opening .gift-ribbon {
+  animation-duration: 600ms;
+  animation-timing-function: var(--ease-in-out);
+  animation-delay: 200ms;
+  animation-fill-mode: forwards;
+}
+
+.gift.is-opening .gift-ribbon--top {
+  animation-name: gift-slide-up;
+}
+
+.gift.is-opening .gift-ribbon--bottom {
+  animation-name: gift-slide-down;
+}
+
+.gift.is-opening .gift-ribbon--left {
+  animation-name: gift-slide-left;
+}
+
+.gift.is-opening .gift-ribbon--right {
+  animation-name: gift-slide-right;
+}
+
+.gift.is-opening .gift-half--left {
+  transform: translateX(-100%);
+}
+
+.gift.is-opening .gift-half--right {
+  transform: translateX(100%);
+}
+
+.gift.is-opening .gift-half::after {
+  opacity: 1;
+}
+
+.gift.is-opening::before {
+  animation: gift-glow 800ms ease-out 650ms;
+}
+
+@keyframes bow-undraw {
+  from {
+    stroke-dashoffset: 0;
+    fill-opacity: 1;
+  }
+  to {
+    stroke-dashoffset: -1;
+    fill-opacity: 0;
+  }
+}
+
+@keyframes bow-knot-out {
+  from {
+    transform: scale(1);
+  }
+  40% {
+    transform: scale(1.15);
+  }
+  to {
+    transform: scale(0) rotate(45deg);
+  }
+}
+
+@keyframes gift-label-out {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes gift-slide-up {
+  to {
+    transform: translateY(-101%);
+  }
+}
+
+@keyframes gift-slide-down {
+  to {
+    transform: translateY(101%);
+  }
+}
+
+@keyframes gift-slide-left {
+  to {
+    transform: translateX(-101%);
+  }
+}
+
+@keyframes gift-slide-right {
+  to {
+    transform: translateX(101%);
+  }
+}
+
+@keyframes gift-glow {
+  30% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+/* Reduced motion: no unwrapping, just a calm crossfade. The selector below is more
+   specific than the site-wide reduced-motion rule, so this fade keeps its length. */
+.gift.is-fading {
+  opacity: 0;
+  transition: opacity 500ms ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gift-pending .gift.is-fading {
+    transition-duration: 500ms !important;
+  }
+}

@@ -1,0 +1,6 @@
+[     299ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8765/assets/projects/uberated/home.png:1
+[     543ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:8765/styles.css:1
+[    7340ms] [LOG] %cHey, you found the source 👋%c
+I'm G — this site is hand-built with plain HTML, CSS & JS.
+Like what you see? Let's build stuff: https://github.com/gift-perez font: 700 16px/1.6 Manrope, sans-serif; color: #f5a524; font: 13px/1.6 'DM Sans', sans-serif; color: inherit; @ http://127.0.0.1:8765/script.js:282
+[    7430ms] [ERROR] Failed to load resource: the server responded with a status of 404 (File not found) @ http://127.0.0.1:8765/assets/cv.pdf:1

@@ -1,0 +1,320 @@
+- generic [active] [ref=e1]:
+  - dialog "Unwrap Gift’s portfolio" [ref=e2]:
+    - generic [ref=e12]:
+      - generic [ref=e13]: "to: you"
+      - generic [ref=e14]: "from: G."
+    - button "Unwrap Gift’s portfolio" [ref=e15] [cursor=pointer]:
+      - img [aria-hidden] [ref=e17]:
+        - generic [ref=e30]: G.
+    - paragraph [ref=e34]:
+      - generic [ref=e35]: Click the bow to unwrap
+      - generic [ref=e36]: or swipe across the ribbon
+  - banner [ref=e37]:
+    - link "Gift Moses Perez, home" [ref=e38]:
+      - /url: "#home"
+      - text: G
+      - generic [ref=e39]: .
+    - navigation "Main navigation" [ref=e40]:
+      - link "Work" [ref=e41]:
+        - /url: "#work"
+      - link "About" [ref=e42]:
+        - /url: "#about"
+      - link "Let's talk" [ref=e43]:
+        - /url: "#contact"
+        - text: Let's talk ↗
+  - main [ref=e44]:
+    - generic [ref=e46]:
+      - figure "Gift Moses Perez" [ref=e48]:
+        - generic [ref=e49]:
+          - generic [ref=e50]:
+            - generic [ref=e51]: PHOTO PLACEHOLDER
+            - strong [ref=e52]: YOUR PORTRAIT
+            - code [ref=e53]: assets/profile.jpg
+          - img "Portrait of Gift Moses Perez" [ref=e54]
+        - generic [ref=e55]:
+          - link "GitHub profile" [ref=e56] [cursor=pointer]:
+            - /url: https://github.com/gift-perez
+          - link "Email Gift" [ref=e59] [cursor=pointer]:
+            - /url: mailto:gift.perezfs@gmail.com
+        - generic [ref=e64]: GiftMosesPerez
+      - generic [ref=e67]:
+        - paragraph [ref=e68]: AVAILABLE FOR OPPORTUNITIES
+        - heading "Gift is a full-stack developer building useful things for the web." [level=1] [ref=e70]:
+          - generic [ref=e71]: Gift
+          - generic [ref=e72]: is
+          - generic [ref=e73]: a
+          - generic [ref=e74]:
+            - generic [ref=e75]: full-stack
+            - generic [ref=e76]: developer
+          - generic [ref=e77]: building
+          - generic [ref=e78]: useful
+          - generic [ref=e79]: things
+          - generic [ref=e80]: for
+          - generic [ref=e81]: the
+          - generic [ref=e82]: web.
+        - paragraph [ref=e83]: "Hey, I’m Gift — a full-stack developer who cares about the details behind a great experience: thoughtful interfaces, reliable systems, and the people using them."
+        - generic [ref=e84]:
+          - generic [ref=e85]: CV coming soon
+          - link "Contact me" [ref=e86]:
+            - /url: "#contact"
+            - text: Contact me
+            - generic [aria-hidden] [ref=e87]: →
+    - generic [ref=e88]:
+      - generic [ref=e89]:
+        - heading "#projects" [level=2] [ref=e92]
+        - paragraph [ref=e94]: 03 / 03
+      - article [ref=e95]:
+        - generic [ref=e96]:
+          - img "ABIIO SHOP storefront home page featuring The 1975 collection" [ref=e98]
+          - generic [ref=e99]: LIVE DEMO / THE STOREFRONT
+        - generic [ref=e100]:
+          - paragraph [ref=e101]: built this one solo!
+          - generic [ref=e105]: E-COMMERCE · FULL-STACK
+          - heading "ABIIO SHOP" [level=3] [ref=e107]:
+            - generic [ref=e108]: ABIIO
+            - generic [ref=e109]: SHOP
+          - paragraph [ref=e110]: A complete band-merch storefront, from browsing to order tracking. Built around a careful checkout flow, reliable stock handling, and a custom admin experience.
+          - generic "Technologies used" [ref=e111]:
+            - generic [ref=e112]: Laravel
+            - generic [ref=e113]: React
+            - generic [ref=e114]: TypeScript
+            - generic [ref=e115]: PostgreSQL
+          - generic [ref=e116]:
+            - link "Visit live site" [ref=e117]:
+              - /url: https://abiooshop.onrender.com
+              - text: Visit live site
+              - generic [aria-hidden] [ref=e118]: ↗
+            - link "Source code" [ref=e119]:
+              - /url: https://github.com/gift-perez/abiooshop
+              - text: Source code ↗
+          - generic [ref=e120]:
+            - generic [ref=e121]: "01"
+            - generic [ref=e122]: INDEPENDENT PROJECT
+      - region "Inside the store." [ref=e123]:
+        - generic [ref=e124]:
+          - generic [ref=e125]:
+            - paragraph [ref=e126]: ABIIO SHOP / FEATURE TOUR
+            - heading "Inside the store." [level=3] [ref=e127]
+          - paragraph [ref=e128]: watch the checkout do its thing
+        - generic [ref=e132]:
+          - figure "01 Product Page Browse merch, pick a variant, and add it to the cart." [ref=e133]:
+            - generic [ref=e134]:
+              - generic [ref=e135]:
+                - generic [ref=e136]: SCREENSHOT PLACEHOLDER
+                - strong [ref=e137]: PRODUCT PAGE
+                - code [ref=e138]: product-page.png
+              - img "ABIIO SHOP product page" [ref=e139]
+            - generic [ref=e140]:
+              - generic [ref=e141]: "01"
+              - generic [ref=e142]:
+                - heading "Product Page" [level=4] [ref=e143]
+                - paragraph [ref=e144]: Browse merch, pick a variant, and add it to the cart.
+          - figure "02 Checkout A careful checkout flow with GCash payment." [ref=e145]:
+            - generic [ref=e146]:
+              - generic [ref=e147]: WALKTHROUGH
+              - generic [ref=e149]:
+                - generic [ref=e150]: VIDEO PLACEHOLDER
+                - strong [ref=e151]: CHECKOUT
+                - code [ref=e152]: checkout.mp4
+            - generic [ref=e154]:
+              - generic [ref=e155]: "02"
+              - generic [ref=e156]:
+                - heading "Checkout" [level=4] [ref=e157]
+                - paragraph [ref=e158]: A careful checkout flow with GCash payment.
+          - figure "03 Admin Dashboard Manage products, stock, and incoming orders." [ref=e159]:
+            - generic [ref=e160]:
+              - generic [ref=e161]:
+                - generic [ref=e162]: SCREENSHOT PLACEHOLDER
+                - strong [ref=e163]: ADMIN DASHBOARD
+                - code [ref=e164]: admin-dashboard.png
+              - img "ABIIO SHOP admin dashboard" [ref=e165]
+            - generic [ref=e166]:
+              - generic [ref=e167]: "03"
+              - generic [ref=e168]:
+                - heading "Admin Dashboard" [level=4] [ref=e169]
+                - paragraph [ref=e170]: Manage products, stock, and incoming orders.
+      - article [ref=e171]:
+        - generic [ref=e172]:
+          - img "UbeRated homepage with the headline The New Standard for Philippine Ube" [ref=e174]
+          - generic [ref=e175]: UPLB / NEXTGENAGRIHACKATHON MVP
+        - generic [ref=e176]:
+          - paragraph [ref=e177]: hackathon build!
+          - generic [ref=e181]: BACKEND · COMPUTER VISION
+          - heading "Intelligent Ube Triage System" [level=3] [ref=e183]:
+            - generic [ref=e184]: Intelligent
+            - generic [ref=e185]: Ube
+            - generic [ref=e186]: Triage
+            - generic [ref=e187]: System
+          - paragraph [ref=e188]: A computer-vision-powered ube triage MVP built for the UPLB TTBDO NextGenAgriHackathon. I contributed as a backend developer focused on its computer-vision work.
+          - generic "Project areas" [ref=e189]:
+            - generic [ref=e190]: Backend
+            - generic [ref=e191]: Computer Vision
+            - generic [ref=e192]: Supabase
+          - generic [ref=e193]:
+            - link "View live app" [ref=e194]:
+              - /url: https://mattew937-intelligent-ube-triage-sy.vercel.app/
+              - text: View live app
+              - generic [aria-hidden] [ref=e195]: ↗
+            - link "Source code" [ref=e196]:
+              - /url: https://github.com/aldrichDevilles/Matthew937-IntelligentUbeTriageSystem
+              - text: Source code ↗
+          - generic [ref=e197]:
+            - generic [ref=e198]: "02"
+            - generic [ref=e199]: TEAM PROJECT · UPLB TTBDO
+      - region "Inside the platform." [ref=e200]:
+        - generic [ref=e201]:
+          - generic [ref=e202]:
+            - paragraph [ref=e203]: UBERATED / FEATURE TOUR
+            - heading "Inside the platform." [level=3] [ref=e204]
+          - paragraph [ref=e205]: a team effort, start to finish
+        - generic [ref=e209]:
+          - figure "01 Grading Terminal Capture and review computer-vision grading." [ref=e210]:
+            - generic [ref=e212]:
+              - generic [ref=e213]: SCREENSHOT PLACEHOLDER
+              - strong [ref=e214]: GRADING TERMINAL
+              - code [ref=e215]: grading-terminal.png
+            - generic [ref=e217]:
+              - generic [ref=e218]: "01"
+              - generic [ref=e219]:
+                - heading "Grading Terminal" [level=4] [ref=e220]
+                - paragraph [ref=e221]: Capture and review computer-vision grading.
+          - figure "02 Inventory Ledger Review batches and grading data in one view." [ref=e222]:
+            - generic [ref=e224]:
+              - generic [ref=e225]: SCREENSHOT PLACEHOLDER
+              - strong [ref=e226]: INVENTORY LEDGER
+              - code [ref=e227]: inventory-ledger.png
+            - generic [ref=e229]:
+              - generic [ref=e230]: "02"
+              - generic [ref=e231]:
+                - heading "Inventory Ledger" [level=4] [ref=e232]
+                - paragraph [ref=e233]: Review batches and grading data in one view.
+          - figure "03 Marketplace Explore the project’s marketplace experience." [ref=e234]:
+            - generic [ref=e236]:
+              - generic [ref=e237]: SCREENSHOT PLACEHOLDER
+              - strong [ref=e238]: MARKETPLACE
+              - code [ref=e239]: marketplace.png
+            - generic [ref=e241]:
+              - generic [ref=e242]: "03"
+              - generic [ref=e243]:
+                - heading "Marketplace" [level=4] [ref=e244]
+                - paragraph [ref=e245]: Explore the project’s marketplace experience.
+      - article [ref=e246]:
+        - generic [ref=e247]:
+          - img "IsKonek logo with the tagline Inspire. Connect. Support." [ref=e249]
+          - generic [ref=e250]: UPLB ICS / ALUMNI NETWORK
+        - generic [ref=e251]:
+          - paragraph [ref=e252]: database + profiles = me!
+          - generic [ref=e256]: ALUMNI PLATFORM · FULL-STACK
+          - heading "IsKonek" [level=3] [ref=e258]
+          - paragraph [ref=e260]: An alumni platform for the UPLB Institute of Computer Science, connecting graduates through profiles, events, job posts, and donation drives. I worked on the database, built the profile pages, and designed the communication screens in Figma.
+          - generic "Project areas" [ref=e261]:
+            - generic [ref=e262]: Database
+            - generic [ref=e263]: React
+            - generic [ref=e264]: Supabase
+            - generic [ref=e265]: Figma
+          - generic [ref=e266]:
+            - link "View live app" [ref=e267]:
+              - /url: https://iskonek.vercel.app/login
+              - text: View live app
+              - generic [aria-hidden] [ref=e268]: ↗
+            - generic [ref=e269]: PRIVATE REPOSITORY
+          - generic [ref=e270]:
+            - generic [ref=e271]: "03"
+            - generic [ref=e272]: CMSC 128 · UPLB ICS
+      - region "Inside IsKonek." [ref=e273]:
+        - generic [ref=e274]:
+          - generic [ref=e275]:
+            - paragraph [ref=e276]: ISKONEK / FEATURE TOUR
+            - heading "Inside IsKonek." [level=3] [ref=e277]
+          - paragraph [ref=e278]: "the big one: job posts!"
+        - generic [ref=e282]:
+          - figure "01 Job Postings Alumni share job opportunities with fellow graduates." [ref=e283]:
+            - generic [ref=e284]:
+              - generic [ref=e285]: WALKTHROUGH
+              - generic [ref=e287]:
+                - generic [ref=e288]: VIDEO PLACEHOLDER
+                - strong [ref=e289]: JOB POSTINGS
+                - code [ref=e290]: job-posting.mp4
+            - generic [ref=e292]:
+              - generic [ref=e293]: "01"
+              - generic [ref=e294]:
+                - heading "Job Postings" [level=4] [ref=e295]
+                - paragraph [ref=e296]: Alumni share job opportunities with fellow graduates.
+          - 'figure "02 Profile Pages Built the profiles: education, career history, and photo." [ref=e297]':
+            - generic [ref=e299]:
+              - generic [ref=e300]: SCREENSHOT PLACEHOLDER
+              - strong [ref=e301]: PROFILE PAGES
+              - code [ref=e302]: alumni-profile.png
+            - generic [ref=e304]:
+              - generic [ref=e305]: "02"
+              - generic [ref=e306]:
+                - heading "Profile Pages" [level=4] [ref=e307]
+                - paragraph [ref=e308]: "Built the profiles: education, career history, and photo."
+          - figure "03 Communications Design The communication screens, designed in Figma." [ref=e309]:
+            - generic [ref=e311]:
+              - generic [ref=e312]: SCREENSHOT PLACEHOLDER
+              - strong [ref=e313]: COMMUNICATIONS DESIGN
+              - code [ref=e314]: communications-figma.png
+            - generic [ref=e316]:
+              - generic [ref=e317]: "03"
+              - generic [ref=e318]:
+                - heading "Communications Design" [level=4] [ref=e319]
+                - paragraph [ref=e320]: The communication screens, designed in Figma.
+    - region "#skills" [ref=e321]:
+      - heading "#skills" [level=2] [ref=e325]
+      - list [ref=e327]:
+        - listitem [ref=e328]: Laravel
+        - listitem [ref=e331]: PHP
+        - listitem [ref=e334]: React
+        - listitem [ref=e337]: TypeScript
+        - listitem [ref=e340]: PostgreSQL
+        - listitem [ref=e343]: HTML
+        - listitem [ref=e346]: CSS
+        - listitem [ref=e349]: Tailwind CSS
+        - listitem [ref=e352]: Supabase
+        - listitem [ref=e355]: Figma
+    - generic [ref=e358]:
+      - generic [ref=e359]:
+        - heading "#about-me" [level=2] [ref=e363]
+        - generic [ref=e365]:
+          - generic [ref=e366]:
+            - paragraph [ref=e367]: Hello, I’m Gift!
+            - paragraph [ref=e368]: I enjoy taking a product from the first sketch to a working, deployed experience. That means thinking through the user journey, building a clear interface, and making sure the pieces underneath hold up too.
+            - paragraph [ref=e369]: My current toolkit spans Laravel, React, TypeScript, and PostgreSQL. I’m always learning, asking better questions, and looking for the simplest way to make something work well.
+            - link "More on GitHub" [ref=e370]:
+              - /url: https://github.com/gift-perez
+              - text: More on GitHub
+              - generic [aria-hidden] [ref=e371]: →
+          - figure "Gift Moses Perez" [ref=e373]:
+            - generic [ref=e375]:
+              - generic [ref=e376]: PHOTO PLACEHOLDER
+              - strong [ref=e377]: YOUR PORTRAIT
+              - code [ref=e378]: assets/profile_2.jpg
+            - generic [ref=e387]: GiftMosesPerez
+      - generic [ref=e389]:
+        - heading "#contacts" [level=2] [ref=e393]
+        - generic [ref=e395]:
+          - paragraph [ref=e396]: Okay, that’s the tour. I’m G — open to new roles & fun side projects. If you have a question or an idea, don’t hesitate to reach out.
+          - generic [ref=e397]:
+            - paragraph [ref=e398]: Message me here
+            - list [ref=e399]:
+              - listitem [ref=e400]:
+                - link "gift-perez" [ref=e401]:
+                  - /url: https://github.com/gift-perez
+              - listitem [ref=e404]:
+                - link "gift.perezfs@gmail.com" [ref=e405]:
+                  - /url: mailto:gift.perezfs@gmail.com
+  - contentinfo [ref=e408]:
+    - link "G ." [ref=e409]:
+      - /url: "#home"
+      - text: G
+      - generic [ref=e410]: .
+    - generic [ref=e411]: Built by Gift.
+    - link "BEAM ME UP ↑" [ref=e412]:
+      - /url: "#home"
+    - generic [ref=e413]:
+      - generic [ref=e414]: MEDIA
+      - link "GitHub profile" [ref=e415]:
+        - /url: https://github.com/gift-perez
+      - link "Email Gift" [ref=e418]:
+        - /url: mailto:gift.perezfs@gmail.com
