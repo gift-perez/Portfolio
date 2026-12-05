@@ -66,8 +66,8 @@
     </svg>
 
     <!-- Gift reveal overlay (styles: "Gift reveal" in styles.css; behaviour: script.js).
-         Two dark panels, a thin amber ribbon in four pieces, a line-drawn bow, and small
-         labels in the corners. It opens by itself a moment after the page loads; it's
+         Two dark panels, a thin amber ribbon in four pieces, and a line-drawn bow. It opens
+         by itself a moment after the page loads, as one quick, single motion; it's
          decoration, so it's hidden from screen readers. -->
     <div class="gift" aria-hidden="true">
       <div class="gift-half gift-half--left"><div class="gift-sheet"></div></div>
@@ -88,13 +88,9 @@
           <text x="100" y="66" text-anchor="middle">G</text>
         </g>
       </svg>
-      <p class="gift-label gift-label--tl"><span class="gift-label-dot"></span>A gift for you</p>
-      <p class="gift-label gift-label--tr">From G.</p>
-      <p class="gift-label gift-label--bl">Gift Moses Perez</p>
-      <p class="gift-label gift-label--br">Unwrapping…</p>
     </div>
 
-    <header class="site-header nav">
+    <header class="nav">
       <a class="wordmark" href="#home" aria-label="Gift Moses Perez, home">G<span>.</span></a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
         <span></span><span></span><span class="sr-only">Toggle navigation</span>
@@ -107,7 +103,7 @@
     </header>
 
     <main>
-      <section class="hero section-shell wrap page-panel page-panel--hero" id="home">
+      <section class="hero section-shell page-panel page-panel--hero" id="home">
         <div class="wrap">
         <div class="hero-text">
           <span class="dot-grid dot-grid--top" aria-hidden="true"></span>
@@ -144,7 +140,7 @@
           </div>
           <div class="hero-copy">
             <p class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR OPPORTUNITIES</p>
-            <h1>Gift is a <span class="accent">full-stack developer</span> building useful things for the web.</h1>
+            <h1>Gift is a <span class="accent">full-stack developer</span> who takes ideas from sketch to shipped.</h1>
             <p class="hero-intro">
               Hey, I’m Gift — a full-stack developer who cares about the details behind a great
               experience: thoughtful interfaces, reliable systems, and the people using them.
@@ -195,7 +191,7 @@
               <span>Laravel</span><span>React</span><span>TypeScript</span><span>PostgreSQL</span>
             </div>
             <div class="project-links">
-              <a class="button button-dark" href="https://abiooshop.onrender.com" target="_blank" rel="noreferrer">
+              <a class="button button-dark" href="https://abiior.vercel.app" target="_blank" rel="noreferrer">
                 View live demo <span aria-hidden="true">↗</span>
               </a>
               <a class="text-link" href="https://github.com/gift-perez/abiooshop" target="_blank" rel="noreferrer">
@@ -233,6 +229,10 @@
                   decoding="async"
                 />
               </div>
+              <figcaption class="feature-caption">
+                <span>01</span>
+                <div><h4>Product Page</h4><p>Browse merch, pick a variant, and add it to the cart.</p></div>
+              </figcaption>
             </figure>
             <figure class="feature-card feature-card--featured">
               <div class="feature-media">
@@ -255,6 +255,10 @@
                 <span class="feature-progress" aria-hidden="true"></span>
                 <button class="feature-video-toggle" type="button" aria-label="Pause video" aria-pressed="false"></button>
               </div>
+              <figcaption class="feature-caption">
+                <span>02</span>
+                <div><h4>Checkout</h4><p>A careful checkout flow with a simulated GCash payment (no real money changes hands).</p></div>
+              </figcaption>
             </figure>
             <figure class="feature-card">
               <div class="feature-media">
@@ -274,6 +278,10 @@
                   decoding="async"
                 />
               </div>
+              <figcaption class="feature-caption">
+                <span>03</span>
+                <div><h4>Admin Dashboard</h4><p>Manage products, stock, and incoming orders.</p></div>
+              </figcaption>
             </figure>
           </div>
         </section>
@@ -347,6 +355,10 @@
                   decoding="async"
                 />
               </div>
+              <figcaption class="feature-caption">
+                <span>01</span>
+                <div><h4>Grading Terminal</h4><p>Capture and review computer-vision grading.</p></div>
+              </figcaption>
             </figure>
             <figure class="feature-card">
               <div class="feature-media">
@@ -366,6 +378,10 @@
                   decoding="async"
                 />
               </div>
+              <figcaption class="feature-caption">
+                <span>02</span>
+                <div><h4>Inventory Ledger</h4><p>Review batches and grading data in one view.</p></div>
+              </figcaption>
             </figure>
             <figure class="feature-card">
               <div class="feature-media">
@@ -385,6 +401,10 @@
                   decoding="async"
                 />
               </div>
+              <figcaption class="feature-caption">
+                <span>03</span>
+                <div><h4>Marketplace</h4><p>Explore the project’s marketplace experience.</p></div>
+              </figcaption>
             </figure>
           </div>
         </section>
@@ -460,6 +480,10 @@
                 <span class="feature-progress" aria-hidden="true"></span>
                 <button class="feature-video-toggle" type="button" aria-label="Pause video" aria-pressed="false"></button>
               </div>
+              <figcaption class="feature-caption">
+                <span>01</span>
+                <div><h4>Job Postings</h4><p>Alumni share job opportunities with fellow graduates.</p></div>
+              </figcaption>
             </figure>
             <figure class="feature-card">
               <div class="feature-media">
@@ -479,6 +503,10 @@
                   decoding="async"
                 />
               </div>
+              <figcaption class="feature-caption">
+                <span>02</span>
+                <div><h4>Profile Pages</h4><p>Built the profiles: education, career history, and photo.</p></div>
+              </figcaption>
             </figure>
             <figure class="feature-card">
               <div class="feature-media">
@@ -498,6 +526,10 @@
                   decoding="async"
                 />
               </div>
+              <figcaption class="feature-caption">
+                <span>03</span>
+                <div><h4>Communications Design</h4><p>The communication screens, designed in Figma.</p></div>
+              </figcaption>
             </figure>
           </div>
         </section>
@@ -529,7 +561,7 @@
         </div>
       </section>
 
-      <section class="about-section section-shell wrap page-panel page-panel--about" id="about">
+      <section class="about-section section-shell page-panel page-panel--about" id="about">
         <div class="wrap">
           <div class="code-heading code-heading--inset">
             <svg class="bow-mark" aria-hidden="true" focusable="false"><use href="#icon-bow" /></svg>
@@ -587,7 +619,7 @@
           </div>
         </section>
 
-      <section class="contact-section section-shell wrap page-panel page-panel--about" id="contact">
+      <section class="contact-section section-shell page-panel page-panel--about" id="contact">
         <div class="wrap">
           <div class="code-heading code-heading--short">
             <svg class="bow-mark" aria-hidden="true" focusable="false"><use href="#icon-bow" /></svg>
@@ -624,7 +656,7 @@
         </section>
     </main>
 
-    <footer class="site-footer section-shell closing">
+    <footer class="footer closing">
       <div class="wrap">
         <div class="footer-call">
           <a class="wordmark" href="#home">G<span>.</span></a>

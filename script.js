@@ -87,15 +87,15 @@ if (!prefersReducedMotion && "IntersectionObserver" in window) {
 
 // Gift reveal: the wrapped present that covers the page on the first visit of a session.
 // The inline script in index.html's <head> adds .gift-pending before the first paint; this
-// part opens it by itself: a short beat closed, then the unwrapping (about 1.9s).
+// part opens it by itself: a short beat closed, then one quick unwrapping motion (~0.65s).
 // Reduced motion gets a plain crossfade instead.
 const gift = document.querySelector(".gift");
 const giftRoot = document.documentElement;
 
 if (gift && giftRoot.classList.contains("gift-pending")) {
   // How long the closed gift stays on screen before it unwraps. The ribbon and bow finish
-  // drawing themselves in at about 0.9s, so keep this at least that long.
-  const holdClosed = 900;
+  // drawing themselves in at about 0.6s, so this holds a brief beat past that, not a stall.
+  const holdClosed = 650;
   // Keep the page out of reach of the keyboard until the gift is out of the way.
   const pageParts = document.querySelectorAll("body > header, body > main, body > footer");
   pageParts.forEach((part) => (part.inert = true));
@@ -122,14 +122,14 @@ if (gift && giftRoot.classList.contains("gift-pending")) {
       finish();
     };
     last.addEventListener("transitionend", onEnd);
-    fallback = setTimeout(onEnd, 2600);
+    fallback = setTimeout(onEnd, 1000);
     giftRoot.classList.add("gift-opening"); // unlocks scrolling (see styles.css)
     gift.classList.add(prefersReducedMotion ? "is-fading" : "is-opening");
   };
 
-  // Start the beat once the tag's handwriting font is in (or after 400ms at most), and only
-  // while the tab is visible: a link opened in a background tab unwraps when it's viewed.
-  const fontsReady = Promise.race([document.fonts?.ready, new Promise((resolve) => setTimeout(resolve, 400))]);
+  // Start the beat once fonts are in (or after 200ms at most), and only while the tab is
+  // visible: a link opened in a background tab unwraps when it's viewed.
+  const fontsReady = Promise.race([document.fonts?.ready, new Promise((resolve) => setTimeout(resolve, 200))]);
   const whenVisible = () =>
     new Promise((resolve) => {
       if (!document.hidden) return resolve();

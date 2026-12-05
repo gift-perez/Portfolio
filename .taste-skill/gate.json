@@ -132,6 +132,14 @@
    "decision": "allow",
    "reason": "blocked 7 times for this build before the gate was run by hand (7 in 6 hours here); stop allowed",
    "stopHookActive": false
+  },
+  {
+   "at": "2026-12-02T01:13:04.169Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "blocked 7 times for this build before the gate was run by hand (0 in 6 hours here); stop allowed",
+   "stopHookActive": false
   }
  ],
  "max": 3,

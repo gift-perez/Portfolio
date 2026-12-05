@@ -150,7 +150,7 @@ a:focus-visible {
 }
 
 .section-shell,
-.site-header {
+.nav {
   width: min(var(--container), calc(100% - var(--gut) * 2));
   margin-inline: auto;
 }
@@ -186,7 +186,7 @@ main .hero.section-shell {
   }
 }
 
-.site-header {
+.nav {
   height: 82px;
   display: flex;
   align-items: center;
@@ -269,6 +269,43 @@ main .hero.section-shell {
   position: relative;
   z-index: 1;
   padding-bottom: 10px;
+}
+
+/* As the gift opens, the hero copy arrives in a short stagger instead of just sitting there
+   once the panels clear. All four finish well before .gift-opening is removed (~650ms after
+   it's added, see script.js), so none of them get cut short. Skipped entirely on repeat
+   visits in the same session, since the gift never opens then. */
+html.gift-opening .hero-copy > * {
+  animation: hero-rise 350ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+html.gift-opening .hero-copy > *:nth-child(1) {
+  animation-delay: 40ms;
+}
+
+html.gift-opening .hero-copy > *:nth-child(2) {
+  animation-delay: 100ms;
+}
+
+html.gift-opening .hero-copy > *:nth-child(3) {
+  animation-delay: 160ms;
+}
+
+html.gift-opening .hero-copy > *:nth-child(4) {
+  animation-delay: 220ms;
+}
+
+@keyframes hero-rise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.gift-opening .hero-copy > * {
+    animation: none;
+  }
 }
 
 .eyebrow,
@@ -417,6 +454,15 @@ h2 {
 
 .work-section {
   position: relative;
+}
+
+/* Each .work-section has a fixed height (--h × screen heights, see .section-shell above),
+   not one that grows with its content. On a short viewport, a project whose feature tour
+   runs long can overflow that budget and spill into the next section, since nothing here
+   clips it. This fixed gap keeps that overflow from visually crowding the next project's
+   card, independent of viewport height. */
+.work-section + .work-section {
+  margin-top: 96px;
 }
 
 /* Rounded "page" panels that frame the hero and the about/contact block.
@@ -901,6 +947,32 @@ h2 {
   opacity: 1;
 }
 
+.feature-caption {
+  display: grid;
+  grid-template-columns: 24px minmax(0, 1fr);
+  gap: 9px;
+  min-height: 77px;
+  padding: 13px 14px;
+  border-top: 1px solid var(--line);
+}
+
+.feature-caption > span {
+  color: var(--accent);
+  font: 9px var(--mono);
+}
+
+.feature-caption h4 {
+  margin: 0 0 5px;
+  font: 600 13px var(--sans);
+}
+
+.feature-caption p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.5;
+}
+
 .feature-list {
   margin: 10px 0 0;
   color: var(--muted);
@@ -1316,12 +1388,12 @@ h2 {
   color: var(--accent);
 }
 
-.site-footer {
+.footer.closing {
   min-height: 87px;
   color: var(--muted);
 }
 
-.site-footer .wrap {
+.footer.closing .wrap {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -1335,7 +1407,7 @@ h2 {
   gap: 18px;
 }
 
-.site-footer .wordmark {
+.footer .wordmark {
   color: var(--ink);
   font-size: 23px;
 }
@@ -1747,8 +1819,9 @@ h2 {
    A wrapped gift covers the page on the first visit of a browser session. The inline
    script in <head> adds .gift-pending to <html> before the first paint; script.js opens it
    by itself a moment later, then removes the class and the overlay.
-   On load the ribbon and bow draw themselves in (0–0.9s). Then .is-opening: the bow
-   undraws (0–0.45s), the ribbon slides away (0.2–0.8s) and the panels part (0.65–1.55s). */
+   On load the ribbon and bow draw themselves in (0–0.9s). Then .is-opening fires everything
+   at once as a single quick motion: the bow undraws (0–0.42s), the ribbon slides away
+   (0–0.42s) and the panels part (0.1–0.65s), finishing well under a second. */
 .gift {
   display: none;
 }
@@ -1789,7 +1862,7 @@ html.gift-pending:not(.gift-opening) {
   z-index: 1;
   width: 50%;
   overflow: hidden;
-  transition: transform 900ms var(--ease-in-out) 650ms;
+  transition: transform 550ms var(--ease-in-out) 100ms;
 }
 
 .gift-half--left {
@@ -1809,7 +1882,7 @@ html.gift-pending:not(.gift-opening) {
   width: 1px;
   background: var(--accent);
   opacity: 0;
-  transition: opacity 200ms ease 650ms;
+  transition: opacity 150ms ease 100ms;
 }
 
 .gift-half--left::after {
@@ -1854,7 +1927,7 @@ html.gift-pending:not(.gift-opening) {
   height: 50%;
   margin-left: calc(var(--band) / -2);
   border-inline: 1px solid var(--accent);
-  animation: gift-grow-y 700ms var(--ease-out) both;
+  animation: gift-grow-y 350ms var(--ease-out) both;
 }
 
 .gift-ribbon--top {
@@ -1874,7 +1947,7 @@ html.gift-pending:not(.gift-opening) {
   height: var(--band);
   margin-top: calc(var(--band) / -2);
   border-block: 1px solid var(--accent);
-  animation: gift-grow-x 700ms var(--ease-out) 80ms both;
+  animation: gift-grow-x 350ms var(--ease-out) 40ms both;
 }
 
 .gift-ribbon--left {
@@ -1925,21 +1998,21 @@ html.gift-pending:not(.gift-opening) {
   fill: #1c1a15;
   fill-opacity: 0;
   stroke-width: 2;
-  animation: bow-draw 750ms var(--ease-out) 200ms forwards;
+  animation: bow-draw 380ms var(--ease-out) 100ms forwards;
 }
 
 .bow-fold {
   fill: none;
   stroke-opacity: 0.45;
   stroke-width: 1.5;
-  animation: bow-draw 600ms var(--ease-out) 450ms forwards;
+  animation: bow-draw 300ms var(--ease-out) 220ms forwards;
 }
 
 .bow-knot {
   transform-box: fill-box;
   transform-origin: center;
   transform: scale(0);
-  animation: bow-knot-in 450ms cubic-bezier(0.34, 1.56, 0.64, 1) 600ms forwards;
+  animation: bow-knot-in 280ms cubic-bezier(0.34, 1.56, 0.64, 1) 300ms forwards;
 }
 
 .bow-knot rect {
@@ -1964,60 +2037,6 @@ html.gift-pending:not(.gift-opening) {
   }
 }
 
-/* Corner labels, in the same mono style as the site's section labels. */
-.gift-label {
-  position: absolute;
-  z-index: 4;
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  margin: 0;
-  color: var(--muted);
-  font: 500 11px/1 var(--mono);
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  animation: gift-label-in 600ms var(--ease-out) 300ms both;
-}
-
-.gift-label--tl,
-.gift-label--tr {
-  top: clamp(22px, 4vh, 40px);
-}
-
-.gift-label--bl,
-.gift-label--br {
-  bottom: clamp(22px, 4vh, 40px);
-}
-
-.gift-label--tl,
-.gift-label--bl {
-  left: clamp(20px, 4vw, 48px);
-}
-
-.gift-label--tr,
-.gift-label--br {
-  right: clamp(20px, 4vw, 48px);
-}
-
-.gift-label--tl {
-  color: var(--ink);
-}
-
-.gift-label-dot {
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: var(--accent);
-  box-shadow: 0 0 0 4px rgb(var(--accent-rgb) / 12%);
-}
-
-@keyframes gift-label-in {
-  from {
-    opacity: 0;
-    transform: translateY(6px);
-  }
-}
-
 /* ---- Unwrapping ---- */
 .gift.is-opening .bow-stroke,
 .gift.is-opening .bow-fold {
@@ -2028,14 +2047,10 @@ html.gift-pending:not(.gift-opening) {
   animation: bow-knot-out 380ms var(--ease-in-out) forwards;
 }
 
-.gift.is-opening .gift-label {
-  animation: gift-label-out 250ms ease forwards;
-}
-
 .gift.is-opening .gift-ribbon {
-  animation-duration: 600ms;
+  animation-duration: 420ms;
   animation-timing-function: var(--ease-in-out);
-  animation-delay: 200ms;
+  animation-delay: 0ms;
   animation-fill-mode: forwards;
 }
 
@@ -2068,7 +2083,7 @@ html.gift-pending:not(.gift-opening) {
 }
 
 .gift.is-opening::before {
-  animation: gift-glow 800ms ease-out 650ms;
+  animation: gift-glow 450ms ease-out 100ms;
 }
 
 @keyframes bow-undraw {
@@ -2091,15 +2106,6 @@ html.gift-pending:not(.gift-opening) {
   }
   to {
     transform: scale(0) rotate(45deg);
-  }
-}
-
-@keyframes gift-label-out {
-  from {
-    opacity: 1;
-  }
-  to {
-    opacity: 0;
   }
 }
 
