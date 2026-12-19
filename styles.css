@@ -155,34 +155,27 @@ a:focus-visible {
   margin-inline: auto;
 }
 
-/* One section-height scale: every top-level section is exactly 1 or 2 screens
-   (--h), with the same top/bottom padding, so gaps between sections match and
-   nothing peeks past the fold. The header sits in normal flow above the hero,
-   so the hero alone nets its height out against --nav-h to land its own
-   bottom edge exactly on the first fold. */
+/* One section-height scale: every top-level section is at least 1 or 2 screens
+   (--h) and grows when its content needs more (zoomed or short windows), with
+   the same top/bottom padding so gaps between sections match. The header sits
+   in normal flow above the hero, so the hero nets its height out against
+   --nav-h to land its bottom edge exactly on the first fold. */
 main .section-shell {
   box-sizing: border-box;
   position: relative;
-  height: calc(var(--h, 1) * 100svh);
+  min-height: calc(var(--h, 1) * 100svh);
   padding: var(--section-padt) 0 var(--section-padb);
 }
 
 main .hero.section-shell {
   height: calc(var(--h, 1) * 100svh - var(--nav-h));
+  min-height: calc(var(--h, 1) * 100svh - var(--nav-h));
 }
 
-/* On a phone, a section is at least its screens tall but grows with what it
-   holds, so nothing collides or clips — a fixed height only holds on wider
-   screens where the content budget was tuned to fit it. */
+/* On a phone the hero grows with what it holds too. */
 @media (max-width: 639px) {
-  main .section-shell {
-    height: auto;
-    min-height: calc(var(--h, 1) * 100svh);
-  }
-
   main .hero.section-shell {
     height: auto;
-    min-height: calc(var(--h, 1) * 100svh - var(--nav-h));
   }
 }
 
@@ -456,11 +449,7 @@ h2 {
   position: relative;
 }
 
-/* Each .work-section has a fixed height (--h × screen heights, see .section-shell above),
-   not one that grows with its content. On a short viewport, a project whose feature tour
-   runs long can overflow that budget and spill into the next section, since nothing here
-   clips it. This fixed gap keeps that overflow from visually crowding the next project's
-   card, independent of viewport height. */
+/* Breathing room between one project's feature tour and the next project's card. */
 .work-section + .work-section {
   margin-top: 96px;
 }
